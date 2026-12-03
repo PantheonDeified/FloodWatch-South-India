@@ -1,7 +1,7 @@
 # Water-observation snapshot — automated quality audit
 
-- Snapshot generation timestamp: **2026-12-02T02:43:15.597473+00:00**
-- Records in snapshot: **425**
+- Snapshot generation timestamp: **2026-12-03T07:32:27.007761+00:00**
+- Records in snapshot: **427**
 - Resource files checked: **37**
 - Report generated from this snapshot by the GitHub Actions pipeline; source records are not modified.
 
@@ -12,7 +12,7 @@
 | Reservoir/regulator discharge | 8 |
 | Reservoir level | 45 |
 | Reservoir storage | 9 |
-| River discharge | 212 |
+| River discharge | 214 |
 | River level | 151 |
 
 ## Quality indicators
@@ -23,7 +23,7 @@
 | Missing state | 34 | State coverage cannot be assigned from the record |
 | Labelled outside five core states | 16 | Review geography; do not present as an in-area station by default |
 | Missing district | 34 | District-level filtering may be incomplete |
-| Source timezone unspecified | 425 | Preserve the reported timestamp; do not assume UTC or local time |
+| Source timezone unspecified | 427 | Preserve the reported timestamp; do not assume UTC or local time |
 | Duplicate station/type/timestamp groups | 0 | Review possible overlap; records are retained in this report |
 
 ## Records by state label
@@ -31,7 +31,7 @@
 | State label | Records |
 |---|---:|
 | Andhra Pradesh | 105 |
-| Tamil Nadu | 88 |
+| Tamil Nadu | 90 |
 | Karnataka | 75 |
 | Telangana | 64 |
 | Kerala | 43 |
@@ -47,20 +47,20 @@
 |---|---:|---:|---|
 | Andhra Pradesh reservoir storage and level | 20 | 2 | 2026-11-27T08:00:00 |
 | Andhra Pradesh river discharge | 2 | 1 | 2026-11-10T08:00:00 |
-| Andhra Pradesh river telemetry | 41 | 4 | 2026-12-01T23:00:00 |
-| Central Water Commission river discharge | 210 | 5 | 2026-12-01T10:00:00 |
-| Central Water Commission river telemetry | 80 | 5 | 2026-12-01T15:30:00 |
+| Andhra Pradesh river telemetry | 41 | 4 | 2026-12-02T23:00:00 |
+| Central Water Commission river discharge | 212 | 5 | 2026-12-02T09:00:00 |
+| Central Water Commission river telemetry | 80 | 5 | 2026-12-02T23:30:00 |
 | Flood Flow Canal Head Regulator discharge | 1 | 1 | 2026-08-20T14:00:00 |
 | Kaddam head regulator release/discharge | 1 | 1 | 2026-08-20T14:00:00 |
 | Kakatiya Canal Head Regulator discharge | 1 | 1 | 2026-08-20T15:00:00 |
-| Karnataka reservoir data | 34 | 1 | 2026-12-02T12:12:00 |
+| Karnataka reservoir data | 34 | 1 | 2026-12-03T12:12:00 |
 | Lakshmi Canal Head Regulator discharge | 1 | 1 | 2026-08-20T14:00:00 |
 | Lower Manair Canal Head Regulator discharge | 1 | 1 | 2026-08-20T14:00:00 |
 | Lower Manair Dam 2 discharge | 1 | 1 | 2026-08-20T14:00:00 |
 | Saraswati Canal Head Regulator discharge | 1 | 1 | 2026-08-20T14:00:00 |
 | Sri Ram Sagar Dam release/discharge | 1 | 1 | 2026-08-20T15:00:00 |
-| Tamil Nadu river telemetry | 4 | 1 | 2026-12-01T23:00:00 |
-| Telangana river telemetry | 26 | 2 | 2026-12-01T23:00:00 |
+| Tamil Nadu river telemetry | 4 | 1 | 2026-12-02T23:00:00 |
+| Telangana river telemetry | 26 | 2 | 2026-12-02T23:00:00 |
 
 ## Collection outcomes
 
@@ -113,7 +113,7 @@ These statuses describe what the collector could retrieve during this run; they 
 | Reservoir level | m | 11 |
 | Reservoir level | source-defined | 34 |
 | Reservoir storage | source-defined | 9 |
-| River discharge | m3/s | 212 |
+| River discharge | m3/s | 214 |
 | River level | m | 151 |
 
 Unit labels such as `source-defined` are intentionally not converted or assumed equivalent. Verify them against the original resource metadata before comparing values across stations.
