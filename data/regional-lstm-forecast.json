@@ -21,14 +21,14 @@
   "forecast": [
     {
       "date": "2026-12-08",
-      "predicted_discharge_m3_s": 0.1099708303809166,
-      "lstm_discharge_m3_s": 0.3665694296360016,
+      "predicted_discharge_m3_s": 0.10997074097394943,
+      "lstm_discharge_m3_s": 0.3665691316127777,
       "persistence_baseline_discharge_m3_s": 0.0
     },
     {
       "date": "2026-12-09",
-      "predicted_discharge_m3_s": 0.13948093354701996,
-      "lstm_discharge_m3_s": 0.46493643522262573,
+      "predicted_discharge_m3_s": 0.1394808441400528,
+      "lstm_discharge_m3_s": 0.46493610739707947,
       "persistence_baseline_discharge_m3_s": 0.0
     },
     {
@@ -51,8 +51,8 @@
     },
     {
       "date": "2026-12-13",
-      "predicted_discharge_m3_s": 0.1641320288181305,
-      "lstm_discharge_m3_s": 0.5471067428588867,
+      "predicted_discharge_m3_s": 0.16413192451000214,
+      "lstm_discharge_m3_s": 0.5471063852310181,
       "persistence_baseline_discharge_m3_s": 0.0
     },
     {
@@ -86,14 +86,14 @@
       "forecast": [
         {
           "date": "2026-12-08",
-          "predicted_discharge_m3_s": 0.1099708303809166,
-          "lstm_discharge_m3_s": 0.3665694296360016,
+          "predicted_discharge_m3_s": 0.10997074097394943,
+          "lstm_discharge_m3_s": 0.3665691316127777,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-09",
-          "predicted_discharge_m3_s": 0.13948093354701996,
-          "lstm_discharge_m3_s": 0.46493643522262573,
+          "predicted_discharge_m3_s": 0.1394808441400528,
+          "lstm_discharge_m3_s": 0.46493610739707947,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -116,8 +116,8 @@
         },
         {
           "date": "2026-12-13",
-          "predicted_discharge_m3_s": 0.1641320288181305,
-          "lstm_discharge_m3_s": 0.5471067428588867,
+          "predicted_discharge_m3_s": 0.16413192451000214,
+          "lstm_discharge_m3_s": 0.5471063852310181,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -145,14 +145,14 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.20633427798748016,
+      "predicted_peak_discharge_m3_s": 0.2063344120979309,
       "peak_discharge_percentile_all_available_history": 12.965707568865948,
       "history_discharge_sample_count": 19567,
       "forecast": [
         {
           "date": "2026-12-08",
-          "predicted_discharge_m3_s": 0.11448372900485992,
-          "lstm_discharge_m3_s": 0.3816124200820923,
+          "predicted_discharge_m3_s": 0.11448363214731216,
+          "lstm_discharge_m3_s": 0.381612092256546,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -169,14 +169,14 @@
         },
         {
           "date": "2026-12-11",
-          "predicted_discharge_m3_s": 0.14313369989395142,
-          "lstm_discharge_m3_s": 0.4771122932434082,
+          "predicted_discharge_m3_s": 0.14313380420207977,
+          "lstm_discharge_m3_s": 0.47711265087127686,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-12",
-          "predicted_discharge_m3_s": 0.20633427798748016,
-          "lstm_discharge_m3_s": 0.6877809166908264,
+          "predicted_discharge_m3_s": 0.2063344120979309,
+          "lstm_discharge_m3_s": 0.6877813339233398,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -246,8 +246,8 @@
         },
         {
           "date": "2026-12-13",
-          "predicted_discharge_m3_s": 0.1662634164094925,
-          "lstm_discharge_m3_s": 0.5542113780975342,
+          "predicted_discharge_m3_s": 0.16626331210136414,
+          "lstm_discharge_m3_s": 0.5542110204696655,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -346,8 +346,8 @@
       "forecast": [
         {
           "date": "2026-12-08",
-          "predicted_discharge_m3_s": 0.11020950227975845,
-          "lstm_discharge_m3_s": 0.3673650026321411,
+          "predicted_discharge_m3_s": 0.11020960658788681,
+          "lstm_discharge_m3_s": 0.3673653304576874,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -364,8 +364,8 @@
         },
         {
           "date": "2026-12-11",
-          "predicted_discharge_m3_s": 0.14010010659694672,
-          "lstm_discharge_m3_s": 0.4670003354549408,
+          "predicted_discharge_m3_s": 0.14010021090507507,
+          "lstm_discharge_m3_s": 0.46700066328048706,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -405,7 +405,7 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.20328843593597412,
+      "predicted_peak_discharge_m3_s": 0.20328867435455322,
       "peak_discharge_percentile_all_available_history": 11.714932126696832,
       "history_discharge_sample_count": 22100,
       "forecast": [
@@ -429,20 +429,20 @@
         },
         {
           "date": "2026-12-11",
-          "predicted_discharge_m3_s": 0.14019203186035156,
-          "lstm_discharge_m3_s": 0.4673067331314087,
+          "predicted_discharge_m3_s": 0.14019213616847992,
+          "lstm_discharge_m3_s": 0.46730709075927734,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-12",
-          "predicted_discharge_m3_s": 0.20328843593597412,
-          "lstm_discharge_m3_s": 0.6776280999183655,
+          "predicted_discharge_m3_s": 0.20328867435455322,
+          "lstm_discharge_m3_s": 0.6776288747787476,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-13",
-          "predicted_discharge_m3_s": 0.163700670003891,
-          "lstm_discharge_m3_s": 0.54566890001297,
+          "predicted_discharge_m3_s": 0.16370056569576263,
+          "lstm_discharge_m3_s": 0.5456685423851013,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -470,44 +470,44 @@
       "valid_history_days": 89,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 14.828778,
-      "predicted_peak_discharge_m3_s": 14.125350717630004,
+      "predicted_peak_discharge_m3_s": 14.12535167130432,
       "peak_discharge_percentile_all_available_history": 10.110768297000657,
       "history_discharge_sample_count": 19771,
       "forecast": [
         {
           "date": "2026-12-08",
-          "predicted_discharge_m3_s": 13.824877266015624,
-          "lstm_discharge_m3_s": 11.482441902160645,
+          "predicted_discharge_m3_s": 13.824878219689941,
+          "lstm_discharge_m3_s": 11.482444763183594,
           "persistence_baseline_discharge_m3_s": 14.828778
         },
         {
           "date": "2026-12-09",
-          "predicted_discharge_m3_s": 13.919512991036987,
-          "lstm_discharge_m3_s": 11.797894477844238,
+          "predicted_discharge_m3_s": 13.919513944711303,
+          "lstm_discharge_m3_s": 11.797897338867188,
           "persistence_baseline_discharge_m3_s": 14.828778
         },
         {
           "date": "2026-12-10",
-          "predicted_discharge_m3_s": 14.125350717630004,
-          "lstm_discharge_m3_s": 12.484020233154297,
+          "predicted_discharge_m3_s": 14.12535167130432,
+          "lstm_discharge_m3_s": 12.484023094177246,
           "persistence_baseline_discharge_m3_s": 14.828778
         },
         {
           "date": "2026-12-11",
-          "predicted_discharge_m3_s": 13.93750667962036,
-          "lstm_discharge_m3_s": 11.85787296295166,
+          "predicted_discharge_m3_s": 13.937507394876098,
+          "lstm_discharge_m3_s": 11.85787582397461,
           "persistence_baseline_discharge_m3_s": 14.828778
         },
         {
           "date": "2026-12-12",
-          "predicted_discharge_m3_s": 13.602451566781616,
-          "lstm_discharge_m3_s": 10.741023063659668,
+          "predicted_discharge_m3_s": 13.602452520455932,
+          "lstm_discharge_m3_s": 10.741025924682617,
           "persistence_baseline_discharge_m3_s": 14.828778
         },
         {
           "date": "2026-12-13",
-          "predicted_discharge_m3_s": 13.981489900674438,
-          "lstm_discharge_m3_s": 12.004484176635742,
+          "predicted_discharge_m3_s": 13.981491092767333,
+          "lstm_discharge_m3_s": 12.004487991333008,
           "persistence_baseline_discharge_m3_s": 14.828778
         },
         {
@@ -535,7 +535,7 @@
       "valid_history_days": 88,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 7.3326306,
-      "predicted_peak_discharge_m3_s": 7.376117777650756,
+      "predicted_peak_discharge_m3_s": 7.376117062395019,
       "peak_discharge_percentile_all_available_history": 68.35946780708007,
       "history_discharge_sample_count": 16836,
       "forecast": [
@@ -553,8 +553,8 @@
         },
         {
           "date": "2026-12-10",
-          "predicted_discharge_m3_s": 7.376117777650756,
-          "lstm_discharge_m3_s": 7.4775872230529785,
+          "predicted_discharge_m3_s": 7.376117062395019,
+          "lstm_discharge_m3_s": 7.477585315704346,
           "persistence_baseline_discharge_m3_s": 7.3326306
         },
         {
@@ -577,8 +577,8 @@
         },
         {
           "date": "2026-12-14",
-          "predicted_discharge_m3_s": 7.2694411991290275,
-          "lstm_discharge_m3_s": 7.121999263763428,
+          "predicted_discharge_m3_s": 7.269440722291869,
+          "lstm_discharge_m3_s": 7.121997356414795,
           "persistence_baseline_discharge_m3_s": 7.3326306
         }
       ]
@@ -600,50 +600,50 @@
       "valid_history_days": 86,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 9.487,
-      "predicted_peak_discharge_m3_s": 9.416228636169432,
+      "predicted_peak_discharge_m3_s": 9.41622911300659,
       "peak_discharge_percentile_all_available_history": 64.05906377631166,
       "history_discharge_sample_count": 3183,
       "forecast": [
         {
           "date": "2026-12-08",
-          "predicted_discharge_m3_s": 9.33757339324951,
-          "lstm_discharge_m3_s": 8.988910675048828,
+          "predicted_discharge_m3_s": 9.337573870086668,
+          "lstm_discharge_m3_s": 8.988912582397461,
           "persistence_baseline_discharge_m3_s": 9.487
         },
         {
           "date": "2026-12-09",
-          "predicted_discharge_m3_s": 9.416228636169432,
-          "lstm_discharge_m3_s": 9.251094818115234,
+          "predicted_discharge_m3_s": 9.41622911300659,
+          "lstm_discharge_m3_s": 9.251096725463867,
           "persistence_baseline_discharge_m3_s": 9.487
         },
         {
           "date": "2026-12-10",
-          "predicted_discharge_m3_s": 9.309666260147093,
-          "lstm_discharge_m3_s": 8.89588737487793,
+          "predicted_discharge_m3_s": 9.30966721382141,
+          "lstm_discharge_m3_s": 8.895890235900879,
           "persistence_baseline_discharge_m3_s": 9.487
         },
         {
           "date": "2026-12-11",
-          "predicted_discharge_m3_s": 9.368392570877074,
-          "lstm_discharge_m3_s": 9.091641426086426,
+          "predicted_discharge_m3_s": 9.368394001388548,
+          "lstm_discharge_m3_s": 9.091646194458008,
           "persistence_baseline_discharge_m3_s": 9.487
         },
         {
           "date": "2026-12-12",
-          "predicted_discharge_m3_s": 9.046605213546751,
-          "lstm_discharge_m3_s": 8.019017219543457,
+          "predicted_discharge_m3_s": 9.046605928802489,
+          "lstm_discharge_m3_s": 8.01901912689209,
           "persistence_baseline_discharge_m3_s": 9.487
         },
         {
           "date": "2026-12-13",
-          "predicted_discharge_m3_s": 9.40455804672241,
-          "lstm_discharge_m3_s": 9.212193489074707,
+          "predicted_discharge_m3_s": 9.404558761978148,
+          "lstm_discharge_m3_s": 9.21219539642334,
           "persistence_baseline_discharge_m3_s": 9.487
         },
         {
           "date": "2026-12-14",
-          "predicted_discharge_m3_s": 9.313858850860594,
-          "lstm_discharge_m3_s": 8.909862518310547,
+          "predicted_discharge_m3_s": 9.313859327697752,
+          "lstm_discharge_m3_s": 8.90986442565918,
           "persistence_baseline_discharge_m3_s": 9.487
         }
       ]
@@ -665,50 +665,50 @@
       "valid_history_days": 81,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 20.213867,
-      "predicted_peak_discharge_m3_s": 18.69045978772583,
+      "predicted_peak_discharge_m3_s": 18.690460741400145,
       "peak_discharge_percentile_all_available_history": 76.07773851590106,
       "history_discharge_sample_count": 2830,
       "forecast": [
         {
           "date": "2026-12-08",
-          "predicted_discharge_m3_s": 18.242771208166502,
-          "lstm_discharge_m3_s": 13.643547058105469,
+          "predicted_discharge_m3_s": 18.24277216184082,
+          "lstm_discharge_m3_s": 13.643550872802734,
           "persistence_baseline_discharge_m3_s": 20.213867
         },
         {
           "date": "2026-12-09",
-          "predicted_discharge_m3_s": 18.37197548139038,
-          "lstm_discharge_m3_s": 14.074227333068848,
+          "predicted_discharge_m3_s": 18.371976435064695,
+          "lstm_discharge_m3_s": 14.074231147766113,
           "persistence_baseline_discharge_m3_s": 20.213867
         },
         {
           "date": "2026-12-10",
-          "predicted_discharge_m3_s": 18.69045978772583,
-          "lstm_discharge_m3_s": 15.135842323303223,
+          "predicted_discharge_m3_s": 18.690460741400145,
+          "lstm_discharge_m3_s": 15.135846138000488,
           "persistence_baseline_discharge_m3_s": 20.213867
         },
         {
           "date": "2026-12-11",
-          "predicted_discharge_m3_s": 18.43296533811035,
-          "lstm_discharge_m3_s": 14.277527809143066,
+          "predicted_discharge_m3_s": 18.432966768621824,
+          "lstm_discharge_m3_s": 14.277531623840332,
           "persistence_baseline_discharge_m3_s": 20.213867
         },
         {
           "date": "2026-12-12",
-          "predicted_discharge_m3_s": 18.067016184210203,
-          "lstm_discharge_m3_s": 13.057697296142578,
+          "predicted_discharge_m3_s": 18.0670173763031,
+          "lstm_discharge_m3_s": 13.057701110839844,
           "persistence_baseline_discharge_m3_s": 20.213867
         },
         {
           "date": "2026-12-13",
-          "predicted_discharge_m3_s": 18.41895920026245,
-          "lstm_discharge_m3_s": 14.230840682983398,
+          "predicted_discharge_m3_s": 18.418960630773924,
+          "lstm_discharge_m3_s": 14.230844497680664,
           "persistence_baseline_discharge_m3_s": 20.213867
         },
         {
           "date": "2026-12-14",
-          "predicted_discharge_m3_s": 18.407478392004393,
-          "lstm_discharge_m3_s": 14.192571640014648,
+          "predicted_discharge_m3_s": 18.407479822515867,
+          "lstm_discharge_m3_s": 14.192575454711914,
           "persistence_baseline_discharge_m3_s": 20.213867
         }
       ]
@@ -736,8 +736,8 @@
       "forecast": [
         {
           "date": "2026-12-08",
-          "predicted_discharge_m3_s": 0.4407068148192749,
-          "lstm_discharge_m3_s": 1.0342673063278198,
+          "predicted_discharge_m3_s": 0.4407067552146301,
+          "lstm_discharge_m3_s": 1.0342670679092407,
           "persistence_baseline_discharge_m3_s": 0.18632373
         },
         {
@@ -754,14 +754,14 @@
         },
         {
           "date": "2026-12-11",
-          "predicted_discharge_m3_s": 0.4571770086821899,
-          "lstm_discharge_m3_s": 1.0891679525375366,
+          "predicted_discharge_m3_s": 0.4571770682868347,
+          "lstm_discharge_m3_s": 1.0891681909561157,
           "persistence_baseline_discharge_m3_s": 0.18632373
         },
         {
           "date": "2026-12-12",
-          "predicted_discharge_m3_s": 0.5165188267764435,
-          "lstm_discharge_m3_s": 1.2869739532470703,
+          "predicted_discharge_m3_s": 0.5165188863810882,
+          "lstm_discharge_m3_s": 1.2869741916656494,
           "persistence_baseline_discharge_m3_s": 0.18632373
         },
         {
@@ -772,8 +772,8 @@
         },
         {
           "date": "2026-12-14",
-          "predicted_discharge_m3_s": 0.534776832157074,
-          "lstm_discharge_m3_s": 1.3478339910507202,
+          "predicted_discharge_m3_s": 0.5347771897849426,
+          "lstm_discharge_m3_s": 1.3478351831436157,
           "persistence_baseline_discharge_m3_s": 0.18632373
         }
       ]
@@ -801,14 +801,14 @@
       "forecast": [
         {
           "date": "2026-12-06",
-          "predicted_discharge_m3_s": 4.30177715876709,
-          "lstm_discharge_m3_s": 4.154379844665527,
+          "predicted_discharge_m3_s": 4.301777516394958,
+          "lstm_discharge_m3_s": 4.154381275177002,
           "persistence_baseline_discharge_m3_s": 4.3649473
         },
         {
           "date": "2026-12-07",
-          "predicted_discharge_m3_s": 4.405842577010498,
-          "lstm_discharge_m3_s": 4.501264572143555,
+          "predicted_discharge_m3_s": 4.405842696219787,
+          "lstm_discharge_m3_s": 4.501265048980713,
           "persistence_baseline_discharge_m3_s": 4.3649473
         },
         {
@@ -819,14 +819,14 @@
         },
         {
           "date": "2026-12-09",
-          "predicted_discharge_m3_s": 4.359596525222168,
-          "lstm_discharge_m3_s": 4.347111225128174,
+          "predicted_discharge_m3_s": 4.359596644431457,
+          "lstm_discharge_m3_s": 4.347111701965332,
           "persistence_baseline_discharge_m3_s": 4.3649473
         },
         {
           "date": "2026-12-10",
-          "predicted_discharge_m3_s": 4.248761092215881,
-          "lstm_discharge_m3_s": 3.9776597023010254,
+          "predicted_discharge_m3_s": 4.24876133063446,
+          "lstm_discharge_m3_s": 3.9776604175567627,
           "persistence_baseline_discharge_m3_s": 4.3649473
         },
         {
@@ -860,50 +860,50 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.2127557247877121,
+      "predicted_peak_discharge_m3_s": 0.21275584399700165,
       "peak_discharge_percentile_all_available_history": 64.42850934376358,
       "history_discharge_sample_count": 18408,
       "forecast": [
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 0.11369737982749939,
-          "lstm_discharge_m3_s": 0.3789912462234497,
+          "predicted_discharge_m3_s": 0.11369728296995163,
+          "lstm_discharge_m3_s": 0.37899091839790344,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-06",
-          "predicted_discharge_m3_s": 0.14703387022018433,
-          "lstm_discharge_m3_s": 0.49011287093162537,
+          "predicted_discharge_m3_s": 0.14703376591205597,
+          "lstm_discharge_m3_s": 0.4901125133037567,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-07",
-          "predicted_discharge_m3_s": 0.17328926920890808,
-          "lstm_discharge_m3_s": 0.577630877494812,
+          "predicted_discharge_m3_s": 0.17328916490077972,
+          "lstm_discharge_m3_s": 0.5776305198669434,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-08",
-          "predicted_discharge_m3_s": 0.1480012834072113,
-          "lstm_discharge_m3_s": 0.49333760142326355,
+          "predicted_discharge_m3_s": 0.14800117909908295,
+          "lstm_discharge_m3_s": 0.4933372437953949,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-09",
-          "predicted_discharge_m3_s": 0.2127557247877121,
-          "lstm_discharge_m3_s": 0.7091857194900513,
+          "predicted_discharge_m3_s": 0.21275584399700165,
+          "lstm_discharge_m3_s": 0.7091861367225647,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-10",
-          "predicted_discharge_m3_s": 0.17474806308746338,
-          "lstm_discharge_m3_s": 0.5824935436248779,
+          "predicted_discharge_m3_s": 0.17474794387817383,
+          "lstm_discharge_m3_s": 0.5824931263923645,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-11",
-          "predicted_discharge_m3_s": 0.14765183627605438,
-          "lstm_discharge_m3_s": 0.4921727478504181,
+          "predicted_discharge_m3_s": 0.14765171706676483,
+          "lstm_discharge_m3_s": 0.49217239022254944,
           "persistence_baseline_discharge_m3_s": 0.0
         }
       ]
@@ -925,20 +925,20 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 3.497,
-      "predicted_peak_discharge_m3_s": 3.7739633945465085,
+      "predicted_peak_discharge_m3_s": 3.7739639905929563,
       "peak_discharge_percentile_all_available_history": 13.822957771364626,
       "history_discharge_sample_count": 16979,
       "forecast": [
         {
           "date": "2026-12-01",
-          "predicted_discharge_m3_s": 3.6411084560394285,
-          "lstm_discharge_m3_s": 3.9773612022399902,
+          "predicted_discharge_m3_s": 3.641108813667297,
+          "lstm_discharge_m3_s": 3.9773623943328857,
           "persistence_baseline_discharge_m3_s": 3.497
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 3.750832024002075,
-          "lstm_discharge_m3_s": 4.343106746673584,
+          "predicted_discharge_m3_s": 3.750832262420654,
+          "lstm_discharge_m3_s": 4.343107223510742,
           "persistence_baseline_discharge_m3_s": 3.497
         },
         {
@@ -949,8 +949,8 @@
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 3.6906614927291868,
-          "lstm_discharge_m3_s": 4.142538070678711,
+          "predicted_discharge_m3_s": 3.690661731147766,
+          "lstm_discharge_m3_s": 4.142539024353027,
           "persistence_baseline_discharge_m3_s": 3.497
         },
         {
@@ -961,8 +961,8 @@
         },
         {
           "date": "2026-12-06",
-          "predicted_discharge_m3_s": 3.7739633945465085,
-          "lstm_discharge_m3_s": 4.420211315155029,
+          "predicted_discharge_m3_s": 3.7739639905929563,
+          "lstm_discharge_m3_s": 4.420213222503662,
           "persistence_baseline_discharge_m3_s": 3.497
         },
         {
@@ -990,20 +990,20 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 10.382,
-      "predicted_peak_discharge_m3_s": 11.528793070220946,
+      "predicted_peak_discharge_m3_s": 11.528793547058104,
       "peak_discharge_percentile_all_available_history": 26.465546794652038,
       "history_discharge_sample_count": 17502,
       "forecast": [
         {
           "date": "2026-12-01",
-          "predicted_discharge_m3_s": 11.385472509765624,
-          "lstm_discharge_m3_s": 13.726907730102539,
+          "predicted_discharge_m3_s": 11.38547346343994,
+          "lstm_discharge_m3_s": 13.726911544799805,
           "persistence_baseline_discharge_m3_s": 10.382
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 11.48583910217285,
-          "lstm_discharge_m3_s": 14.061463356018066,
+          "predicted_discharge_m3_s": 11.485840055847166,
+          "lstm_discharge_m3_s": 14.061466217041016,
           "persistence_baseline_discharge_m3_s": 10.382
         },
         {
@@ -1014,26 +1014,26 @@
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 11.462368223571776,
-          "lstm_discharge_m3_s": 13.983226776123047,
+          "predicted_discharge_m3_s": 11.462369177246092,
+          "lstm_discharge_m3_s": 13.983230590820312,
           "persistence_baseline_discharge_m3_s": 10.382
         },
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 10.970736477279662,
-          "lstm_discharge_m3_s": 12.344454765319824,
+          "predicted_discharge_m3_s": 10.970737430953978,
+          "lstm_discharge_m3_s": 12.344457626342773,
           "persistence_baseline_discharge_m3_s": 10.382
         },
         {
           "date": "2026-12-06",
-          "predicted_discharge_m3_s": 11.528793070220946,
-          "lstm_discharge_m3_s": 14.204642295837402,
+          "predicted_discharge_m3_s": 11.528793547058104,
+          "lstm_discharge_m3_s": 14.204645156860352,
           "persistence_baseline_discharge_m3_s": 10.382
         },
         {
           "date": "2026-12-07",
-          "predicted_discharge_m3_s": 11.358659956359862,
-          "lstm_discharge_m3_s": 13.637533187866211,
+          "predicted_discharge_m3_s": 11.358660910034178,
+          "lstm_discharge_m3_s": 13.63753604888916,
           "persistence_baseline_discharge_m3_s": 10.382
         }
       ]
@@ -1061,14 +1061,14 @@
       "forecast": [
         {
           "date": "2026-12-01",
-          "predicted_discharge_m3_s": 10.903780269622802,
-          "lstm_discharge_m3_s": 9.512600898742676,
+          "predicted_discharge_m3_s": 10.903780984878539,
+          "lstm_discharge_m3_s": 9.512602806091309,
           "persistence_baseline_discharge_m3_s": 11.5
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 11.024102497100829,
-          "lstm_discharge_m3_s": 9.913674354553223,
+          "predicted_discharge_m3_s": 11.024103212356566,
+          "lstm_discharge_m3_s": 9.913677215576172,
           "persistence_baseline_discharge_m3_s": 11.5
         },
         {
@@ -1079,14 +1079,14 @@
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 10.975436496734618,
-          "lstm_discharge_m3_s": 9.75145435333252,
+          "predicted_discharge_m3_s": 10.975436973571776,
+          "lstm_discharge_m3_s": 9.751456260681152,
           "persistence_baseline_discharge_m3_s": 11.5
         },
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 10.644180583953856,
-          "lstm_discharge_m3_s": 8.647268295288086,
+          "predicted_discharge_m3_s": 10.644181060791015,
+          "lstm_discharge_m3_s": 8.647270202636719,
           "persistence_baseline_discharge_m3_s": 11.5
         },
         {
@@ -1138,20 +1138,20 @@
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 94.24372619628906,
-          "lstm_discharge_m3_s": 82.67908477783203,
+          "predicted_discharge_m3_s": 94.24371475219726,
+          "lstm_discharge_m3_s": 82.67904663085938,
           "persistence_baseline_discharge_m3_s": 99.2
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 94.53587669372558,
-          "lstm_discharge_m3_s": 83.65291595458984,
+          "predicted_discharge_m3_s": 94.53588813781738,
+          "lstm_discharge_m3_s": 83.6529541015625,
           "persistence_baseline_discharge_m3_s": 99.2
         },
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 92.17785972595215,
-          "lstm_discharge_m3_s": 75.79286193847656,
+          "predicted_discharge_m3_s": 92.17786926269531,
+          "lstm_discharge_m3_s": 75.79289245605469,
           "persistence_baseline_discharge_m3_s": 99.2
         },
         {
@@ -1185,7 +1185,7 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 7.488,
-      "predicted_peak_discharge_m3_s": 7.479040586090088,
+      "predicted_peak_discharge_m3_s": 7.479041301345825,
       "peak_discharge_percentile_all_available_history": 45.99110401459854,
       "history_discharge_sample_count": 17536,
       "forecast": [
@@ -1197,38 +1197,38 @@
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 7.437493287658691,
-          "lstm_discharge_m3_s": 7.319643974304199,
+          "predicted_discharge_m3_s": 7.43749376449585,
+          "lstm_discharge_m3_s": 7.319645881652832,
           "persistence_baseline_discharge_m3_s": 7.488
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 7.35784002456665,
-          "lstm_discharge_m3_s": 7.054133415222168,
+          "predicted_discharge_m3_s": 7.357840739822388,
+          "lstm_discharge_m3_s": 7.054135799407959,
           "persistence_baseline_discharge_m3_s": 7.488
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 7.386471711730957,
-          "lstm_discharge_m3_s": 7.149572372436523,
+          "predicted_discharge_m3_s": 7.38647361907959,
+          "lstm_discharge_m3_s": 7.14957857131958,
           "persistence_baseline_discharge_m3_s": 7.488
         },
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 7.165830694770813,
-          "lstm_discharge_m3_s": 6.414102077484131,
+          "predicted_discharge_m3_s": 7.165831648445129,
+          "lstm_discharge_m3_s": 6.414105415344238,
           "persistence_baseline_discharge_m3_s": 7.488
         },
         {
           "date": "2026-12-06",
-          "predicted_discharge_m3_s": 7.479040586090088,
-          "lstm_discharge_m3_s": 7.45813512802124,
+          "predicted_discharge_m3_s": 7.479041301345825,
+          "lstm_discharge_m3_s": 7.458137512207031,
           "persistence_baseline_discharge_m3_s": 7.488
         },
         {
           "date": "2026-12-07",
-          "predicted_discharge_m3_s": 7.345727645492554,
-          "lstm_discharge_m3_s": 7.013758182525635,
+          "predicted_discharge_m3_s": 7.345728122329712,
+          "lstm_discharge_m3_s": 7.013760089874268,
           "persistence_baseline_discharge_m3_s": 7.488
         }
       ]
@@ -1262,26 +1262,26 @@
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 1.254886828804016,
-          "lstm_discharge_m3_s": 1.2032893896102905,
+          "predicted_discharge_m3_s": 1.2548870672225951,
+          "lstm_discharge_m3_s": 1.2032902240753174,
           "persistence_baseline_discharge_m3_s": 1.277
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 1.2800895203590392,
-          "lstm_discharge_m3_s": 1.287298321723938,
+          "predicted_discharge_m3_s": 1.280089430952072,
+          "lstm_discharge_m3_s": 1.2872980833053589,
           "persistence_baseline_discharge_m3_s": 1.277
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 1.2489445437431335,
-          "lstm_discharge_m3_s": 1.1834818124771118,
+          "predicted_discharge_m3_s": 1.2489446331501006,
+          "lstm_discharge_m3_s": 1.183482050895691,
           "persistence_baseline_discharge_m3_s": 1.277
         },
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 1.2800416578292846,
-          "lstm_discharge_m3_s": 1.287138819694519,
+          "predicted_discharge_m3_s": 1.2800417472362517,
+          "lstm_discharge_m3_s": 1.2871390581130981,
           "persistence_baseline_discharge_m3_s": 1.277
         },
         {
@@ -1292,8 +1292,8 @@
         },
         {
           "date": "2026-12-07",
-          "predicted_discharge_m3_s": 1.2487407852649688,
-          "lstm_discharge_m3_s": 1.1828025579452515,
+          "predicted_discharge_m3_s": 1.2487409342765807,
+          "lstm_discharge_m3_s": 1.1828030347824097,
           "persistence_baseline_discharge_m3_s": 1.277
         }
       ]
@@ -1315,50 +1315,50 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 3.466,
-      "predicted_peak_discharge_m3_s": 3.6050555383682252,
+      "predicted_peak_discharge_m3_s": 3.605055895996094,
       "peak_discharge_percentile_all_available_history": 47.39302409205322,
       "history_discharge_sample_count": 2781,
       "forecast": [
         {
           "date": "2026-12-01",
-          "predicted_discharge_m3_s": 3.4761083995819093,
-          "lstm_discharge_m3_s": 3.499694347381592,
+          "predicted_discharge_m3_s": 3.476108757209778,
+          "lstm_discharge_m3_s": 3.4996955394744873,
           "persistence_baseline_discharge_m3_s": 3.466
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 3.5782756483078004,
-          "lstm_discharge_m3_s": 3.840251922607422,
+          "predicted_discharge_m3_s": 3.578276005935669,
+          "lstm_discharge_m3_s": 3.8402531147003174,
           "persistence_baseline_discharge_m3_s": 3.466
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 3.543314782333374,
-          "lstm_discharge_m3_s": 3.7237157821655273,
+          "predicted_discharge_m3_s": 3.5433149015426637,
+          "lstm_discharge_m3_s": 3.7237162590026855,
           "persistence_baseline_discharge_m3_s": 3.466
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 3.5282580530166627,
-          "lstm_discharge_m3_s": 3.6735267639160156,
+          "predicted_discharge_m3_s": 3.5282584106445314,
+          "lstm_discharge_m3_s": 3.673527956008911,
           "persistence_baseline_discharge_m3_s": 3.466
         },
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 3.459873644065857,
-          "lstm_discharge_m3_s": 3.4455788135528564,
+          "predicted_discharge_m3_s": 3.4598740016937257,
+          "lstm_discharge_m3_s": 3.445580005645752,
           "persistence_baseline_discharge_m3_s": 3.466
         },
         {
           "date": "2026-12-06",
-          "predicted_discharge_m3_s": 3.6050555383682252,
-          "lstm_discharge_m3_s": 3.929518461227417,
+          "predicted_discharge_m3_s": 3.605055895996094,
+          "lstm_discharge_m3_s": 3.9295196533203125,
           "persistence_baseline_discharge_m3_s": 3.466
         },
         {
           "date": "2026-12-07",
-          "predicted_discharge_m3_s": 3.522930351448059,
-          "lstm_discharge_m3_s": 3.6557676792144775,
+          "predicted_discharge_m3_s": 3.52293011302948,
+          "lstm_discharge_m3_s": 3.6557669639587402,
           "persistence_baseline_discharge_m3_s": 3.466
         }
       ]
@@ -1380,32 +1380,32 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 9.19,
-      "predicted_peak_discharge_m3_s": 9.04471531677246,
+      "predicted_peak_discharge_m3_s": 9.044715793609619,
       "peak_discharge_percentile_all_available_history": 50.27258391529624,
       "history_discharge_sample_count": 22195,
       "forecast": [
         {
           "date": "2026-12-01",
-          "predicted_discharge_m3_s": 8.91490426826477,
-          "lstm_discharge_m3_s": 8.273014068603516,
+          "predicted_discharge_m3_s": 8.914905698776245,
+          "lstm_discharge_m3_s": 8.273018836975098,
           "persistence_baseline_discharge_m3_s": 9.19
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 9.028647811889648,
-          "lstm_discharge_m3_s": 8.652158737182617,
+          "predicted_discharge_m3_s": 9.028648527145386,
+          "lstm_discharge_m3_s": 8.652161598205566,
           "persistence_baseline_discharge_m3_s": 9.19
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 8.922627838134765,
-          "lstm_discharge_m3_s": 8.298759460449219,
+          "predicted_discharge_m3_s": 8.922628791809082,
+          "lstm_discharge_m3_s": 8.298762321472168,
           "persistence_baseline_discharge_m3_s": 9.19
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 8.980048330307007,
-          "lstm_discharge_m3_s": 8.490160942077637,
+          "predicted_discharge_m3_s": 8.980049760818481,
+          "lstm_discharge_m3_s": 8.490165710449219,
           "persistence_baseline_discharge_m3_s": 9.19
         },
         {
@@ -1416,14 +1416,14 @@
         },
         {
           "date": "2026-12-06",
-          "predicted_discharge_m3_s": 9.04471531677246,
-          "lstm_discharge_m3_s": 8.705717086791992,
+          "predicted_discharge_m3_s": 9.044715793609619,
+          "lstm_discharge_m3_s": 8.705718994140625,
           "persistence_baseline_discharge_m3_s": 9.19
         },
         {
           "date": "2026-12-07",
-          "predicted_discharge_m3_s": 8.930129917144775,
-          "lstm_discharge_m3_s": 8.323765754699707,
+          "predicted_discharge_m3_s": 8.930130393981933,
+          "lstm_discharge_m3_s": 8.32376766204834,
           "persistence_baseline_discharge_m3_s": 9.19
         }
       ]
@@ -1457,26 +1457,26 @@
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 1.3773523530006408,
-          "lstm_discharge_m3_s": 1.9965077638626099,
+          "predicted_discharge_m3_s": 1.37735259141922,
+          "lstm_discharge_m3_s": 1.9965084791183472,
           "persistence_baseline_discharge_m3_s": 1.112
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 1.3712979516029358,
-          "lstm_discharge_m3_s": 1.9763263463974,
+          "predicted_discharge_m3_s": 1.37129813041687,
+          "lstm_discharge_m3_s": 1.9763270616531372,
           "persistence_baseline_discharge_m3_s": 1.112
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 1.3355559071540832,
-          "lstm_discharge_m3_s": 1.8571863174438477,
+          "predicted_discharge_m3_s": 1.3355561455726623,
+          "lstm_discharge_m3_s": 1.857187032699585,
           "persistence_baseline_discharge_m3_s": 1.112
         },
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 1.351136918926239,
-          "lstm_discharge_m3_s": 1.9091230630874634,
+          "predicted_discharge_m3_s": 1.3511370977401733,
+          "lstm_discharge_m3_s": 1.9091236591339111,
           "persistence_baseline_discharge_m3_s": 1.112
         },
         {
@@ -1487,8 +1487,8 @@
         },
         {
           "date": "2026-12-07",
-          "predicted_discharge_m3_s": 1.3528394063949585,
-          "lstm_discharge_m3_s": 1.9147979021072388,
+          "predicted_discharge_m3_s": 1.3528391679763794,
+          "lstm_discharge_m3_s": 1.9147971868515015,
           "persistence_baseline_discharge_m3_s": 1.112
         }
       ]
@@ -1510,7 +1510,7 @@
       "valid_history_days": 76,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 7.8177047,
-      "predicted_peak_discharge_m3_s": 7.786605612235107,
+      "predicted_peak_discharge_m3_s": 7.786606089072265,
       "peak_discharge_percentile_all_available_history": 40.53647907431062,
       "history_discharge_sample_count": 13309,
       "forecast": [
@@ -1522,32 +1522,32 @@
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 7.705272213416137,
-          "lstm_discharge_m3_s": 7.442929744720459,
+          "predicted_discharge_m3_s": 7.705272928671874,
+          "lstm_discharge_m3_s": 7.44293212890625,
           "persistence_baseline_discharge_m3_s": 7.8177047
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 7.786605612235107,
-          "lstm_discharge_m3_s": 7.714040756225586,
+          "predicted_discharge_m3_s": 7.786606089072265,
+          "lstm_discharge_m3_s": 7.714042663574219,
           "persistence_baseline_discharge_m3_s": 7.8177047
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 7.665605322318115,
-          "lstm_discharge_m3_s": 7.310706615447998,
+          "predicted_discharge_m3_s": 7.665606037573852,
+          "lstm_discharge_m3_s": 7.310708522796631,
           "persistence_baseline_discharge_m3_s": 7.8177047
         },
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 7.524898306326904,
-          "lstm_discharge_m3_s": 6.8416829109191895,
+          "predicted_discharge_m3_s": 7.524899498419799,
+          "lstm_discharge_m3_s": 6.841686725616455,
           "persistence_baseline_discharge_m3_s": 7.8177047
         },
         {
           "date": "2026-12-06",
-          "predicted_discharge_m3_s": 7.757071987586059,
-          "lstm_discharge_m3_s": 7.61559534072876,
+          "predicted_discharge_m3_s": 7.7570731796789545,
+          "lstm_discharge_m3_s": 7.615599632263184,
           "persistence_baseline_discharge_m3_s": 7.8177047
         },
         {
@@ -1575,38 +1575,38 @@
       "valid_history_days": 74,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 4.784,
-      "predicted_peak_discharge_m3_s": 4.976072486686706,
+      "predicted_peak_discharge_m3_s": 4.976072844314575,
       "peak_discharge_percentile_all_available_history": 46.11689351481185,
       "history_discharge_sample_count": 2498,
       "forecast": [
         {
           "date": "2026-12-01",
-          "predicted_discharge_m3_s": 4.74783724193573,
-          "lstm_discharge_m3_s": 4.66345739364624,
+          "predicted_discharge_m3_s": 4.747837361145019,
+          "lstm_discharge_m3_s": 4.663457870483398,
           "persistence_baseline_discharge_m3_s": 4.784
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 4.890798863220215,
-          "lstm_discharge_m3_s": 5.13999605178833,
+          "predicted_discharge_m3_s": 4.890799340057373,
+          "lstm_discharge_m3_s": 5.139997482299805,
           "persistence_baseline_discharge_m3_s": 4.784
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 4.976072486686706,
-          "lstm_discharge_m3_s": 5.424241542816162,
+          "predicted_discharge_m3_s": 4.976072844314575,
+          "lstm_discharge_m3_s": 5.4242424964904785,
           "persistence_baseline_discharge_m3_s": 4.784
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 4.830143984603882,
-          "lstm_discharge_m3_s": 4.9378132820129395,
+          "predicted_discharge_m3_s": 4.830144699859619,
+          "lstm_discharge_m3_s": 4.9378156661987305,
           "persistence_baseline_discharge_m3_s": 4.784
         },
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 4.7625483835220335,
-          "lstm_discharge_m3_s": 4.712494373321533,
+          "predicted_discharge_m3_s": 4.762548741149902,
+          "lstm_discharge_m3_s": 4.712495803833008,
           "persistence_baseline_discharge_m3_s": 4.784
         },
         {
@@ -1640,50 +1640,50 @@
       "valid_history_days": 73,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.094,
-      "predicted_peak_discharge_m3_s": 0.4786727614879608,
+      "predicted_peak_discharge_m3_s": 0.478672701883316,
       "peak_discharge_percentile_all_available_history": 31.41470180305132,
       "history_discharge_sample_count": 1442,
       "forecast": [
         {
           "date": "2026-12-01",
-          "predicted_discharge_m3_s": 0.3660327978610992,
-          "lstm_discharge_m3_s": 1.000775933265686,
+          "predicted_discharge_m3_s": 0.3660325892448425,
+          "lstm_discharge_m3_s": 1.0007752180099487,
           "persistence_baseline_discharge_m3_s": 0.094
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 0.42690070347785947,
-          "lstm_discharge_m3_s": 1.2036689519882202,
+          "predicted_discharge_m3_s": 0.4269006140708923,
+          "lstm_discharge_m3_s": 1.2036687135696411,
           "persistence_baseline_discharge_m3_s": 0.094
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 0.4786727614879608,
-          "lstm_discharge_m3_s": 1.3762425184249878,
+          "predicted_discharge_m3_s": 0.478672701883316,
+          "lstm_discharge_m3_s": 1.3762422800064087,
           "persistence_baseline_discharge_m3_s": 0.094
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 0.39789136128425595,
-          "lstm_discharge_m3_s": 1.1069711446762085,
+          "predicted_discharge_m3_s": 0.3978912420749664,
+          "lstm_discharge_m3_s": 1.1069707870483398,
           "persistence_baseline_discharge_m3_s": 0.094
         },
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 0.46422936396598813,
-          "lstm_discharge_m3_s": 1.3280978202819824,
+          "predicted_discharge_m3_s": 0.4642292447566986,
+          "lstm_discharge_m3_s": 1.3280974626541138,
           "persistence_baseline_discharge_m3_s": 0.094
         },
         {
           "date": "2026-12-06",
-          "predicted_discharge_m3_s": 0.459565389919281,
-          "lstm_discharge_m3_s": 1.3125512599945068,
+          "predicted_discharge_m3_s": 0.45956524090766904,
+          "lstm_discharge_m3_s": 1.3125507831573486,
           "persistence_baseline_discharge_m3_s": 0.094
         },
         {
           "date": "2026-12-07",
-          "predicted_discharge_m3_s": 0.469201643037796,
-          "lstm_discharge_m3_s": 1.3446720838546753,
+          "predicted_discharge_m3_s": 0.4692014046192169,
+          "lstm_discharge_m3_s": 1.3446712493896484,
           "persistence_baseline_discharge_m3_s": 0.094
         }
       ]
@@ -1705,7 +1705,7 @@
       "valid_history_days": 73,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 7.53,
-      "predicted_peak_discharge_m3_s": 7.81844291305542,
+      "predicted_peak_discharge_m3_s": 7.818443389892578,
       "peak_discharge_percentile_all_available_history": 46.39481662010343,
       "history_discharge_sample_count": 16823,
       "forecast": [
@@ -1717,14 +1717,14 @@
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 7.706637950897217,
-          "lstm_discharge_m3_s": 8.118792533874512,
+          "predicted_discharge_m3_s": 7.706638427734375,
+          "lstm_discharge_m3_s": 8.118794441223145,
           "persistence_baseline_discharge_m3_s": 7.53
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 7.81844291305542,
-          "lstm_discharge_m3_s": 8.491476058959961,
+          "predicted_discharge_m3_s": 7.818443389892578,
+          "lstm_discharge_m3_s": 8.491477966308594,
           "persistence_baseline_discharge_m3_s": 7.53
         },
         {
@@ -1741,8 +1741,8 @@
         },
         {
           "date": "2026-12-06",
-          "predicted_discharge_m3_s": 7.763265224456787,
-          "lstm_discharge_m3_s": 8.307550430297852,
+          "predicted_discharge_m3_s": 7.763265701293945,
+          "lstm_discharge_m3_s": 8.307552337646484,
           "persistence_baseline_discharge_m3_s": 7.53
         },
         {
@@ -1800,8 +1800,8 @@
         },
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 11.857499050381469,
-          "lstm_discharge_m3_s": 9.856478691101074,
+          "predicted_discharge_m3_s": 11.857499765637206,
+          "lstm_discharge_m3_s": 9.856481552124023,
           "persistence_baseline_discharge_m3_s": 12.715079
         },
         {
@@ -1812,8 +1812,8 @@
         },
         {
           "date": "2026-12-07",
-          "predicted_discharge_m3_s": 12.118526863339232,
-          "lstm_discharge_m3_s": 10.726571083068848,
+          "predicted_discharge_m3_s": 12.118525909664916,
+          "lstm_discharge_m3_s": 10.726568222045898,
           "persistence_baseline_discharge_m3_s": 12.715079
         }
       ]
@@ -1835,7 +1835,7 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.2308332622051239,
+      "predicted_peak_discharge_m3_s": 0.23083338141441345,
       "peak_discharge_percentile_all_available_history": 71.53094462540717,
       "history_discharge_sample_count": 3070,
       "forecast": [
@@ -1847,26 +1847,26 @@
         },
         {
           "date": "2026-11-30",
-          "predicted_discharge_m3_s": 0.16152851283550262,
-          "lstm_discharge_m3_s": 0.5384283661842346,
+          "predicted_discharge_m3_s": 0.16152861714363098,
+          "lstm_discharge_m3_s": 0.5384287238121033,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-01",
-          "predicted_discharge_m3_s": 0.18403731286525726,
-          "lstm_discharge_m3_s": 0.6134576797485352,
+          "predicted_discharge_m3_s": 0.18403741717338562,
+          "lstm_discharge_m3_s": 0.6134580373764038,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 0.15910844504833221,
-          "lstm_discharge_m3_s": 0.5303614735603333,
+          "predicted_discharge_m3_s": 0.15910866856575012,
+          "lstm_discharge_m3_s": 0.5303621888160706,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 0.2308332622051239,
-          "lstm_discharge_m3_s": 0.7694441676139832,
+          "predicted_discharge_m3_s": 0.23083338141441345,
+          "lstm_discharge_m3_s": 0.7694445848464966,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -1900,20 +1900,20 @@
       "valid_history_days": 81,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 21.81775,
-      "predicted_peak_discharge_m3_s": 21.949818436431883,
+      "predicted_peak_discharge_m3_s": 21.949819866943358,
       "peak_discharge_percentile_all_available_history": 50.57471264367816,
       "history_discharge_sample_count": 2436,
       "forecast": [
         {
           "date": "2026-11-29",
-          "predicted_discharge_m3_s": 21.772181813049315,
-          "lstm_discharge_m3_s": 21.665855407714844,
+          "predicted_discharge_m3_s": 21.772185150909422,
+          "lstm_discharge_m3_s": 21.66586685180664,
           "persistence_baseline_discharge_m3_s": 21.81775
         },
         {
           "date": "2026-11-30",
-          "predicted_discharge_m3_s": 21.869241062927244,
-          "lstm_discharge_m3_s": 21.9893856048584,
+          "predicted_discharge_m3_s": 21.86924249343872,
+          "lstm_discharge_m3_s": 21.989391326904297,
           "persistence_baseline_discharge_m3_s": 21.81775
         },
         {
@@ -1924,8 +1924,8 @@
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 21.949818436431883,
-          "lstm_discharge_m3_s": 22.257976531982422,
+          "predicted_discharge_m3_s": 21.949819866943358,
+          "lstm_discharge_m3_s": 22.25798225402832,
           "persistence_baseline_discharge_m3_s": 21.81775
         },
         {
@@ -1936,8 +1936,8 @@
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 21.883095089721678,
-          "lstm_discharge_m3_s": 22.035566329956055,
+          "predicted_discharge_m3_s": 21.88309699707031,
+          "lstm_discharge_m3_s": 22.035572052001953,
           "persistence_baseline_discharge_m3_s": 21.81775
         },
         {
@@ -1965,7 +1965,7 @@
       "valid_history_days": 74,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.5158187,
-      "predicted_peak_discharge_m3_s": 0.7498467995355986,
+      "predicted_peak_discharge_m3_s": 0.749846978349533,
       "peak_discharge_percentile_all_available_history": 18.11258985125614,
       "history_discharge_sample_count": 14051,
       "forecast": [
@@ -1989,26 +1989,26 @@
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 0.7030561699102782,
-          "lstm_discharge_m3_s": 1.1399435997009277,
+          "predicted_discharge_m3_s": 0.7030559612940215,
+          "lstm_discharge_m3_s": 1.1399428844451904,
           "persistence_baseline_discharge_m3_s": 0.5158187
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 0.7498467995355986,
-          "lstm_discharge_m3_s": 1.295912265777588,
+          "predicted_discharge_m3_s": 0.749846978349533,
+          "lstm_discharge_m3_s": 1.2959128618240356,
           "persistence_baseline_discharge_m3_s": 0.5158187
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 0.7434352769087218,
-          "lstm_discharge_m3_s": 1.2745405435562134,
+          "predicted_discharge_m3_s": 0.7434351576994322,
+          "lstm_discharge_m3_s": 1.2745401859283447,
           "persistence_baseline_discharge_m3_s": 0.5158187
         },
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 0.7023372782896422,
-          "lstm_discharge_m3_s": 1.137547254562378,
+          "predicted_discharge_m3_s": 0.7023371292780303,
+          "lstm_discharge_m3_s": 1.1375467777252197,
           "persistence_baseline_discharge_m3_s": 0.5158187
         }
       ]
@@ -2030,7 +2030,7 @@
       "valid_history_days": 72,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 22.199,
-      "predicted_peak_discharge_m3_s": 22.362655674743653,
+      "predicted_peak_discharge_m3_s": 22.362657582092286,
       "peak_discharge_percentile_all_available_history": 19.491525423728813,
       "history_discharge_sample_count": 118,
       "forecast": [
@@ -2042,38 +2042,38 @@
         },
         {
           "date": "2026-11-30",
-          "predicted_discharge_m3_s": 22.362655674743653,
-          "lstm_discharge_m3_s": 22.744518280029297,
+          "predicted_discharge_m3_s": 22.362657582092286,
+          "lstm_discharge_m3_s": 22.744524002075195,
           "persistence_baseline_discharge_m3_s": 22.199
         },
         {
           "date": "2026-12-01",
-          "predicted_discharge_m3_s": 22.149515663909913,
-          "lstm_discharge_m3_s": 22.0340518951416,
+          "predicted_discharge_m3_s": 22.149517571258546,
+          "lstm_discharge_m3_s": 22.0340576171875,
           "persistence_baseline_discharge_m3_s": 22.199
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 22.354349171447755,
-          "lstm_discharge_m3_s": 22.716829299926758,
+          "predicted_discharge_m3_s": 22.35435060195923,
+          "lstm_discharge_m3_s": 22.716835021972656,
           "persistence_baseline_discharge_m3_s": 22.199
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 21.566544567871095,
-          "lstm_discharge_m3_s": 20.0908145904541,
+          "predicted_discharge_m3_s": 21.566546475219727,
+          "lstm_discharge_m3_s": 20.0908203125,
           "persistence_baseline_discharge_m3_s": 22.199
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 22.357294594573975,
-          "lstm_discharge_m3_s": 22.726648330688477,
+          "predicted_discharge_m3_s": 22.35729840927124,
+          "lstm_discharge_m3_s": 22.726659774780273,
           "persistence_baseline_discharge_m3_s": 22.199
         },
         {
           "date": "2026-12-05",
-          "predicted_discharge_m3_s": 22.046691929626466,
-          "lstm_discharge_m3_s": 21.69130516052246,
+          "predicted_discharge_m3_s": 22.04669336013794,
+          "lstm_discharge_m3_s": 21.69131088256836,
           "persistence_baseline_discharge_m3_s": 22.199
         }
       ]
@@ -2101,8 +2101,8 @@
       "forecast": [
         {
           "date": "2026-11-28",
-          "predicted_discharge_m3_s": 0.12232215702533722,
-          "lstm_discharge_m3_s": 0.4077405035495758,
+          "predicted_discharge_m3_s": 0.12232206016778946,
+          "lstm_discharge_m3_s": 0.40774017572402954,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -2113,8 +2113,8 @@
         },
         {
           "date": "2026-11-30",
-          "predicted_discharge_m3_s": 0.1860588788986206,
-          "lstm_discharge_m3_s": 0.6201962232589722,
+          "predicted_discharge_m3_s": 0.1860586404800415,
+          "lstm_discharge_m3_s": 0.6201954483985901,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -2160,14 +2160,14 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.23304226994514465,
+      "predicted_peak_discharge_m3_s": 0.23304246366024017,
       "peak_discharge_percentile_all_available_history": 14.273397084182474,
       "history_discharge_sample_count": 12758,
       "forecast": [
         {
           "date": "2026-11-28",
-          "predicted_discharge_m3_s": 0.1227215826511383,
-          "lstm_discharge_m3_s": 0.4090719223022461,
+          "predicted_discharge_m3_s": 0.12272147089242935,
+          "lstm_discharge_m3_s": 0.40907156467437744,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -2190,20 +2190,20 @@
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 0.23304226994514465,
-          "lstm_discharge_m3_s": 0.7768075466156006,
+          "predicted_discharge_m3_s": 0.23304246366024017,
+          "lstm_discharge_m3_s": 0.7768082022666931,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 0.19238504767417908,
-          "lstm_discharge_m3_s": 0.6412834525108337,
+          "predicted_discharge_m3_s": 0.19238491356372833,
+          "lstm_discharge_m3_s": 0.6412830352783203,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 0.16773636639118195,
-          "lstm_discharge_m3_s": 0.5591211915016174,
+          "predicted_discharge_m3_s": 0.16773657500743866,
+          "lstm_discharge_m3_s": 0.5591219067573547,
           "persistence_baseline_discharge_m3_s": 0.0
         }
       ]
@@ -2225,50 +2225,50 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 5.793,
-      "predicted_peak_discharge_m3_s": 5.976390040016174,
+      "predicted_peak_discharge_m3_s": 5.976389563179016,
       "peak_discharge_percentile_all_available_history": 9.151629410180448,
       "history_discharge_sample_count": 18565,
       "forecast": [
         {
           "date": "2026-11-28",
-          "predicted_discharge_m3_s": 5.820853149986267,
-          "lstm_discharge_m3_s": 5.885843753814697,
+          "predicted_discharge_m3_s": 5.820852792358398,
+          "lstm_discharge_m3_s": 5.885842323303223,
           "persistence_baseline_discharge_m3_s": 5.793
         },
         {
           "date": "2026-11-29",
-          "predicted_discharge_m3_s": 5.937032139396667,
-          "lstm_discharge_m3_s": 6.273107051849365,
+          "predicted_discharge_m3_s": 5.937031662559509,
+          "lstm_discharge_m3_s": 6.273105144500732,
           "persistence_baseline_discharge_m3_s": 5.793
         },
         {
           "date": "2026-11-30",
-          "predicted_discharge_m3_s": 5.854477560615539,
-          "lstm_discharge_m3_s": 5.9979248046875,
+          "predicted_discharge_m3_s": 5.85447720298767,
+          "lstm_discharge_m3_s": 5.997923851013184,
           "persistence_baseline_discharge_m3_s": 5.793
         },
         {
           "date": "2026-12-01",
-          "predicted_discharge_m3_s": 5.908692872619628,
-          "lstm_discharge_m3_s": 6.178642749786377,
+          "predicted_discharge_m3_s": 5.908692634201049,
+          "lstm_discharge_m3_s": 6.1786417961120605,
           "persistence_baseline_discharge_m3_s": 5.793
         },
         {
           "date": "2026-12-02",
-          "predicted_discharge_m3_s": 5.74048761138916,
-          "lstm_discharge_m3_s": 5.6179585456848145,
+          "predicted_discharge_m3_s": 5.74048749217987,
+          "lstm_discharge_m3_s": 5.617958068847656,
           "persistence_baseline_discharge_m3_s": 5.793
         },
         {
           "date": "2026-12-03",
-          "predicted_discharge_m3_s": 5.976390040016174,
-          "lstm_discharge_m3_s": 6.404299736022949,
+          "predicted_discharge_m3_s": 5.976389563179016,
+          "lstm_discharge_m3_s": 6.404298305511475,
           "persistence_baseline_discharge_m3_s": 5.793
         },
         {
           "date": "2026-12-04",
-          "predicted_discharge_m3_s": 5.855379140472412,
-          "lstm_discharge_m3_s": 6.000930309295654,
+          "predicted_discharge_m3_s": 5.8553789020538325,
+          "lstm_discharge_m3_s": 6.000929355621338,
           "persistence_baseline_discharge_m3_s": 5.793
         }
       ]
@@ -2290,38 +2290,38 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.23659048974514008,
+      "predicted_peak_discharge_m3_s": 0.23659062385559082,
       "peak_discharge_percentile_all_available_history": 61.48148148148148,
       "history_discharge_sample_count": 1890,
       "forecast": [
         {
           "date": "2026-11-27",
-          "predicted_discharge_m3_s": 0.12465399503707886,
-          "lstm_discharge_m3_s": 0.4155133068561554,
+          "predicted_discharge_m3_s": 0.12465419620275497,
+          "lstm_discharge_m3_s": 0.4155139625072479,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-11-28",
-          "predicted_discharge_m3_s": 0.1658409684896469,
-          "lstm_discharge_m3_s": 0.5528032183647156,
+          "predicted_discharge_m3_s": 0.16584107279777527,
+          "lstm_discharge_m3_s": 0.5528035759925842,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-11-29",
-          "predicted_discharge_m3_s": 0.18754006922245026,
-          "lstm_discharge_m3_s": 0.6251335144042969,
+          "predicted_discharge_m3_s": 0.1875399500131607,
+          "lstm_discharge_m3_s": 0.6251331567764282,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-11-30",
-          "predicted_discharge_m3_s": 0.16270409524440765,
-          "lstm_discharge_m3_s": 0.5423469543457031,
+          "predicted_discharge_m3_s": 0.162704199552536,
+          "lstm_discharge_m3_s": 0.5423473119735718,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-12-01",
-          "predicted_discharge_m3_s": 0.23659048974514008,
-          "lstm_discharge_m3_s": 0.7886349558830261,
+          "predicted_discharge_m3_s": 0.23659062385559082,
+          "lstm_discharge_m3_s": 0.7886353731155396,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -2355,7 +2355,7 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 2.5,
-      "predicted_peak_discharge_m3_s": 2.6410606503486633,
+      "predicted_peak_discharge_m3_s": 2.641060471534729,
       "peak_discharge_percentile_all_available_history": 47.57085020242915,
       "history_discharge_sample_count": 1976,
       "forecast": [
@@ -2379,8 +2379,8 @@
         },
         {
           "date": "2026-11-28",
-          "predicted_discharge_m3_s": 2.5726919174194336,
-          "lstm_discharge_m3_s": 2.7423062324523926,
+          "predicted_discharge_m3_s": 2.572692096233368,
+          "lstm_discharge_m3_s": 2.74230694770813,
           "persistence_baseline_discharge_m3_s": 2.5
         },
         {
@@ -2391,14 +2391,14 @@
         },
         {
           "date": "2026-11-30",
-          "predicted_discharge_m3_s": 2.6410606503486633,
-          "lstm_discharge_m3_s": 2.9702019691467285,
+          "predicted_discharge_m3_s": 2.641060471534729,
+          "lstm_discharge_m3_s": 2.9702014923095703,
           "persistence_baseline_discharge_m3_s": 2.5
         },
         {
           "date": "2026-12-01",
-          "predicted_discharge_m3_s": 2.5813909769058228,
-          "lstm_discharge_m3_s": 2.771303176879883,
+          "predicted_discharge_m3_s": 2.581390857696533,
+          "lstm_discharge_m3_s": 2.7713027000427246,
           "persistence_baseline_discharge_m3_s": 2.5
         }
       ]
@@ -2420,7 +2420,7 @@
       "valid_history_days": 75,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 27.186756,
-      "predicted_peak_discharge_m3_s": 27.44215097581787,
+      "predicted_peak_discharge_m3_s": 27.442152883166504,
       "peak_discharge_percentile_all_available_history": 65.3928380545163,
       "history_discharge_sample_count": 7484,
       "forecast": [
@@ -2432,8 +2432,8 @@
         },
         {
           "date": "2026-11-22",
-          "predicted_discharge_m3_s": 27.19794454729004,
-          "lstm_discharge_m3_s": 27.224050521850586,
+          "predicted_discharge_m3_s": 27.19794645463867,
+          "lstm_discharge_m3_s": 27.224056243896484,
           "persistence_baseline_discharge_m3_s": 27.186756
         },
         {
@@ -2444,8 +2444,8 @@
         },
         {
           "date": "2026-11-24",
-          "predicted_discharge_m3_s": 27.44215097581787,
-          "lstm_discharge_m3_s": 28.038070678710938,
+          "predicted_discharge_m3_s": 27.442152883166504,
+          "lstm_discharge_m3_s": 28.03807830810547,
           "persistence_baseline_discharge_m3_s": 27.186756
         },
         {
@@ -2485,20 +2485,20 @@
       "valid_history_days": 84,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 2.1935005,
-      "predicted_peak_discharge_m3_s": 2.3747325646415707,
+      "predicted_peak_discharge_m3_s": 2.3747326838508602,
       "peak_discharge_percentile_all_available_history": 43.15436241610738,
       "history_discharge_sample_count": 1490,
       "forecast": [
         {
           "date": "2026-11-20",
-          "predicted_discharge_m3_s": 2.229129146291351,
-          "lstm_discharge_m3_s": 2.312262535095215,
+          "predicted_discharge_m3_s": 2.2291293251052853,
+          "lstm_discharge_m3_s": 2.312263250350952,
           "persistence_baseline_discharge_m3_s": 2.1935005
         },
         {
           "date": "2026-11-21",
-          "predicted_discharge_m3_s": 2.330547820283508,
-          "lstm_discharge_m3_s": 2.650324821472168,
+          "predicted_discharge_m3_s": 2.330548058702087,
+          "lstm_discharge_m3_s": 2.6503255367279053,
           "persistence_baseline_discharge_m3_s": 2.1935005
         },
         {
@@ -2509,26 +2509,26 @@
         },
         {
           "date": "2026-11-23",
-          "predicted_discharge_m3_s": 2.300963233663177,
-          "lstm_discharge_m3_s": 2.5517094135284424,
+          "predicted_discharge_m3_s": 2.3009633528724667,
+          "lstm_discharge_m3_s": 2.5517098903656006,
           "persistence_baseline_discharge_m3_s": 2.1935005
         },
         {
           "date": "2026-11-24",
-          "predicted_discharge_m3_s": 2.2993595110908505,
-          "lstm_discharge_m3_s": 2.5463638305664062,
+          "predicted_discharge_m3_s": 2.29935963030014,
+          "lstm_discharge_m3_s": 2.5463640689849854,
           "persistence_baseline_discharge_m3_s": 2.1935005
         },
         {
           "date": "2026-11-25",
-          "predicted_discharge_m3_s": 2.3747325646415707,
-          "lstm_discharge_m3_s": 2.797607183456421,
+          "predicted_discharge_m3_s": 2.3747326838508602,
+          "lstm_discharge_m3_s": 2.797607660293579,
           "persistence_baseline_discharge_m3_s": 2.1935005
         },
         {
           "date": "2026-11-26",
-          "predicted_discharge_m3_s": 2.3061397778526302,
-          "lstm_discharge_m3_s": 2.568964719772339,
+          "predicted_discharge_m3_s": 2.3061396586433407,
+          "lstm_discharge_m3_s": 2.5689642429351807,
           "persistence_baseline_discharge_m3_s": 2.1935005
         }
       ]
@@ -2550,50 +2550,50 @@
       "valid_history_days": 73,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 9.629129,
-      "predicted_peak_discharge_m3_s": 9.714497565472413,
+      "predicted_peak_discharge_m3_s": 9.714498042309572,
       "peak_discharge_percentile_all_available_history": 46.97401774397972,
       "history_discharge_sample_count": 6312,
       "forecast": [
         {
           "date": "2026-11-20",
-          "predicted_discharge_m3_s": 9.446664809429933,
-          "lstm_discharge_m3_s": 9.020915031433105,
+          "predicted_discharge_m3_s": 9.44666552468567,
+          "lstm_discharge_m3_s": 9.020916938781738,
           "persistence_baseline_discharge_m3_s": 9.629129
         },
         {
           "date": "2026-11-21",
-          "predicted_discharge_m3_s": 9.620082854473878,
-          "lstm_discharge_m3_s": 9.59897518157959,
+          "predicted_discharge_m3_s": 9.620084761822511,
+          "lstm_discharge_m3_s": 9.598980903625488,
           "persistence_baseline_discharge_m3_s": 9.629129
         },
         {
           "date": "2026-11-22",
-          "predicted_discharge_m3_s": 9.524733542645265,
-          "lstm_discharge_m3_s": 9.281144142150879,
+          "predicted_discharge_m3_s": 9.524734257901002,
+          "lstm_discharge_m3_s": 9.281146049499512,
           "persistence_baseline_discharge_m3_s": 9.629129
         },
         {
           "date": "2026-11-23",
-          "predicted_discharge_m3_s": 9.639740466320802,
-          "lstm_discharge_m3_s": 9.66450023651123,
+          "predicted_discharge_m3_s": 9.639741896832277,
+          "lstm_discharge_m3_s": 9.664505004882812,
           "persistence_baseline_discharge_m3_s": 9.629129
         },
         {
           "date": "2026-11-24",
-          "predicted_discharge_m3_s": 9.35857868119507,
-          "lstm_discharge_m3_s": 8.727293968200684,
+          "predicted_discharge_m3_s": 9.358580111706544,
+          "lstm_discharge_m3_s": 8.727298736572266,
           "persistence_baseline_discharge_m3_s": 9.629129
         },
         {
           "date": "2026-11-25",
-          "predicted_discharge_m3_s": 9.714497565472413,
-          "lstm_discharge_m3_s": 9.913690567016602,
+          "predicted_discharge_m3_s": 9.714498042309572,
+          "lstm_discharge_m3_s": 9.913692474365234,
           "persistence_baseline_discharge_m3_s": 9.629129
         },
         {
           "date": "2026-11-26",
-          "predicted_discharge_m3_s": 9.487464188778688,
-          "lstm_discharge_m3_s": 9.156912803649902,
+          "predicted_discharge_m3_s": 9.487465142453004,
+          "lstm_discharge_m3_s": 9.156915664672852,
           "persistence_baseline_discharge_m3_s": 9.629129
         }
       ]
@@ -2615,20 +2615,20 @@
       "valid_history_days": 72,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 24.3,
-      "predicted_peak_discharge_m3_s": 27.87566925048828,
+      "predicted_peak_discharge_m3_s": 27.875673065185545,
       "peak_discharge_percentile_all_available_history": 17.56206756206756,
       "history_discharge_sample_count": 19656,
       "forecast": [
         {
           "date": "2026-11-18",
-          "predicted_discharge_m3_s": 27.328037033081053,
-          "lstm_discharge_m3_s": 34.393455505371094,
+          "predicted_discharge_m3_s": 27.328041801452635,
+          "lstm_discharge_m3_s": 34.393470764160156,
           "persistence_baseline_discharge_m3_s": 24.3
         },
         {
           "date": "2026-11-19",
-          "predicted_discharge_m3_s": 27.435478935241697,
-          "lstm_discharge_m3_s": 34.75159454345703,
+          "predicted_discharge_m3_s": 27.43548084259033,
+          "lstm_discharge_m3_s": 34.75160217285156,
           "persistence_baseline_discharge_m3_s": 24.3
         },
         {
@@ -2639,26 +2639,26 @@
         },
         {
           "date": "2026-11-21",
-          "predicted_discharge_m3_s": 27.87566925048828,
-          "lstm_discharge_m3_s": 36.218894958496094,
+          "predicted_discharge_m3_s": 27.875673065185545,
+          "lstm_discharge_m3_s": 36.218910217285156,
           "persistence_baseline_discharge_m3_s": 24.3
         },
         {
           "date": "2026-11-22",
-          "predicted_discharge_m3_s": 26.834830055236814,
-          "lstm_discharge_m3_s": 32.74943161010742,
+          "predicted_discharge_m3_s": 26.834834823608396,
+          "lstm_discharge_m3_s": 32.749446868896484,
           "persistence_baseline_discharge_m3_s": 24.3
         },
         {
           "date": "2026-11-23",
-          "predicted_discharge_m3_s": 27.599536666870115,
-          "lstm_discharge_m3_s": 35.29845428466797,
+          "predicted_discharge_m3_s": 27.599538574218748,
+          "lstm_discharge_m3_s": 35.2984619140625,
           "persistence_baseline_discharge_m3_s": 24.3
         },
         {
           "date": "2026-11-24",
-          "predicted_discharge_m3_s": 27.177380332946775,
-          "lstm_discharge_m3_s": 33.891265869140625,
+          "predicted_discharge_m3_s": 27.177382240295408,
+          "lstm_discharge_m3_s": 33.891273498535156,
           "persistence_baseline_discharge_m3_s": 24.3
         }
       ]
@@ -2680,44 +2680,44 @@
       "valid_history_days": 79,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.3434596359729767,
+      "predicted_peak_discharge_m3_s": 0.34345969557762146,
       "peak_discharge_percentile_all_available_history": 14.235268152725668,
       "history_discharge_sample_count": 18124,
       "forecast": [
         {
           "date": "2026-11-17",
-          "predicted_discharge_m3_s": 0.21485286951065063,
-          "lstm_discharge_m3_s": 0.7161762118339539,
+          "predicted_discharge_m3_s": 0.2148529291152954,
+          "lstm_discharge_m3_s": 0.7161763906478882,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-11-18",
-          "predicted_discharge_m3_s": 0.28502798080444336,
-          "lstm_discharge_m3_s": 0.9500932693481445,
+          "predicted_discharge_m3_s": 0.2850281298160553,
+          "lstm_discharge_m3_s": 0.9500937461853027,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-11-19",
-          "predicted_discharge_m3_s": 0.2862105369567871,
-          "lstm_discharge_m3_s": 0.9540350437164307,
+          "predicted_discharge_m3_s": 0.28621044754981995,
+          "lstm_discharge_m3_s": 0.9540348052978516,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-11-20",
-          "predicted_discharge_m3_s": 0.26779279112815857,
-          "lstm_discharge_m3_s": 0.8926425576210022,
+          "predicted_discharge_m3_s": 0.26779285073280334,
+          "lstm_discharge_m3_s": 0.8926427960395813,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-11-21",
-          "predicted_discharge_m3_s": 0.3434596359729767,
-          "lstm_discharge_m3_s": 1.1448653936386108,
+          "predicted_discharge_m3_s": 0.34345969557762146,
+          "lstm_discharge_m3_s": 1.14486563205719,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-11-22",
-          "predicted_discharge_m3_s": 0.31068313121795654,
-          "lstm_discharge_m3_s": 1.0356104373931885,
+          "predicted_discharge_m3_s": 0.3106832802295685,
+          "lstm_discharge_m3_s": 1.0356109142303467,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -2745,7 +2745,7 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.7859035730361938,
+      "predicted_peak_discharge_m3_s": 0.785903811454773,
       "peak_discharge_percentile_all_available_history": 78.8704692329306,
       "history_discharge_sample_count": 3559,
       "forecast": [
@@ -2769,26 +2769,26 @@
         },
         {
           "date": "2026-11-14",
-          "predicted_discharge_m3_s": 0.6921970844268799,
-          "lstm_discharge_m3_s": 2.307323455810547,
+          "predicted_discharge_m3_s": 0.6921971440315247,
+          "lstm_discharge_m3_s": 2.307323694229126,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-11-15",
-          "predicted_discharge_m3_s": 0.7814275026321411,
-          "lstm_discharge_m3_s": 2.6047582626342773,
+          "predicted_discharge_m3_s": 0.7814273834228516,
+          "lstm_discharge_m3_s": 2.604757785797119,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-11-16",
-          "predicted_discharge_m3_s": 0.7859035730361938,
-          "lstm_discharge_m3_s": 2.619678497314453,
+          "predicted_discharge_m3_s": 0.785903811454773,
+          "lstm_discharge_m3_s": 2.6196792125701904,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-11-17",
-          "predicted_discharge_m3_s": 0.7087401151657104,
-          "lstm_discharge_m3_s": 2.362467050552368,
+          "predicted_discharge_m3_s": 0.7087404727935791,
+          "lstm_discharge_m3_s": 2.3624682426452637,
           "persistence_baseline_discharge_m3_s": 0.0
         }
       ]
@@ -2810,20 +2810,20 @@
       "valid_history_days": 86,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 2.390295,
-      "predicted_peak_discharge_m3_s": 2.9579948701324463,
+      "predicted_peak_discharge_m3_s": 2.9579951085510254,
       "peak_discharge_percentile_all_available_history": 50.41265474552957,
       "history_discharge_sample_count": 2908,
       "forecast": [
         {
           "date": "2026-11-11",
-          "predicted_discharge_m3_s": 2.7391524829330445,
-          "lstm_discharge_m3_s": 3.5531532764434814,
+          "predicted_discharge_m3_s": 2.739152840560913,
+          "lstm_discharge_m3_s": 3.553154468536377,
           "persistence_baseline_discharge_m3_s": 2.390295
         },
         {
           "date": "2026-11-12",
-          "predicted_discharge_m3_s": 2.9136702336730957,
-          "lstm_discharge_m3_s": 4.134879112243652,
+          "predicted_discharge_m3_s": 2.9136708297195435,
+          "lstm_discharge_m3_s": 4.134881019592285,
           "persistence_baseline_discharge_m3_s": 2.390295
         },
         {
@@ -2834,26 +2834,26 @@
         },
         {
           "date": "2026-11-14",
-          "predicted_discharge_m3_s": 2.849331191963196,
-          "lstm_discharge_m3_s": 3.9204154014587402,
+          "predicted_discharge_m3_s": 2.8493317880096436,
+          "lstm_discharge_m3_s": 3.920417308807373,
           "persistence_baseline_discharge_m3_s": 2.390295
         },
         {
           "date": "2026-11-15",
-          "predicted_discharge_m3_s": 2.8692303218307496,
-          "lstm_discharge_m3_s": 3.986746072769165,
+          "predicted_discharge_m3_s": 2.8692305602493287,
+          "lstm_discharge_m3_s": 3.9867467880249023,
           "persistence_baseline_discharge_m3_s": 2.390295
         },
         {
           "date": "2026-11-16",
-          "predicted_discharge_m3_s": 2.9579948701324463,
-          "lstm_discharge_m3_s": 4.282627582550049,
+          "predicted_discharge_m3_s": 2.9579951085510254,
+          "lstm_discharge_m3_s": 4.282628536224365,
           "persistence_baseline_discharge_m3_s": 2.390295
         },
         {
           "date": "2026-11-17",
-          "predicted_discharge_m3_s": 2.8716180839004517,
-          "lstm_discharge_m3_s": 3.9947052001953125,
+          "predicted_discharge_m3_s": 2.871618322319031,
+          "lstm_discharge_m3_s": 3.99470591545105,
           "persistence_baseline_discharge_m3_s": 2.390295
         }
       ]
@@ -2875,20 +2875,20 @@
       "valid_history_days": 85,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 7.7833576,
-      "predicted_peak_discharge_m3_s": 8.270806441444702,
+      "predicted_peak_discharge_m3_s": 8.270807395119018,
       "peak_discharge_percentile_all_available_history": 41.948900772430186,
       "history_discharge_sample_count": 1683,
       "forecast": [
         {
           "date": "2026-11-10",
-          "predicted_discharge_m3_s": 7.917213330406494,
-          "lstm_discharge_m3_s": 8.22954273223877,
+          "predicted_discharge_m3_s": 7.917213807243653,
+          "lstm_discharge_m3_s": 8.229544639587402,
           "persistence_baseline_discharge_m3_s": 7.7833576
         },
         {
           "date": "2026-11-11",
-          "predicted_discharge_m3_s": 8.13857830538208,
-          "lstm_discharge_m3_s": 8.967426300048828,
+          "predicted_discharge_m3_s": 8.138578782219238,
+          "lstm_discharge_m3_s": 8.967428207397461,
           "persistence_baseline_discharge_m3_s": 7.7833576
         },
         {
@@ -2899,26 +2899,26 @@
         },
         {
           "date": "2026-11-13",
-          "predicted_discharge_m3_s": 8.156520733970947,
-          "lstm_discharge_m3_s": 9.027234077453613,
+          "predicted_discharge_m3_s": 8.156521210808105,
+          "lstm_discharge_m3_s": 9.027235984802246,
           "persistence_baseline_discharge_m3_s": 7.7833576
         },
         {
           "date": "2026-11-14",
-          "predicted_discharge_m3_s": 8.040281663078613,
-          "lstm_discharge_m3_s": 8.6397705078125,
+          "predicted_discharge_m3_s": 8.040283093590087,
+          "lstm_discharge_m3_s": 8.639775276184082,
           "persistence_baseline_discharge_m3_s": 7.7833576
         },
         {
           "date": "2026-11-15",
-          "predicted_discharge_m3_s": 8.270806441444702,
-          "lstm_discharge_m3_s": 9.408186912536621,
+          "predicted_discharge_m3_s": 8.270807395119018,
+          "lstm_discharge_m3_s": 9.40818977355957,
           "persistence_baseline_discharge_m3_s": 7.7833576
         },
         {
           "date": "2026-11-16",
-          "predicted_discharge_m3_s": 8.160225758690185,
-          "lstm_discharge_m3_s": 9.039584159851074,
+          "predicted_discharge_m3_s": 8.160226473945922,
+          "lstm_discharge_m3_s": 9.039587020874023,
           "persistence_baseline_discharge_m3_s": 7.7833576
         }
       ]
@@ -2946,8 +2946,8 @@
       "forecast": [
         {
           "date": "2026-11-02",
-          "predicted_discharge_m3_s": 0.15754540264606476,
-          "lstm_discharge_m3_s": 0.5251513123512268,
+          "predicted_discharge_m3_s": 0.15754550695419312,
+          "lstm_discharge_m3_s": 0.5251516699790955,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -2958,14 +2958,14 @@
         },
         {
           "date": "2026-11-04",
-          "predicted_discharge_m3_s": 0.2374894618988037,
-          "lstm_discharge_m3_s": 0.7916315197944641,
+          "predicted_discharge_m3_s": 0.23748938739299774,
+          "lstm_discharge_m3_s": 0.791631281375885,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-11-05",
-          "predicted_discharge_m3_s": 0.21100181341171265,
-          "lstm_discharge_m3_s": 0.7033393383026123,
+          "predicted_discharge_m3_s": 0.21100185811519623,
+          "lstm_discharge_m3_s": 0.7033395171165466,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -3017,8 +3017,8 @@
         },
         {
           "date": "2026-11-02",
-          "predicted_discharge_m3_s": 10.893019498825073,
-          "lstm_discharge_m3_s": 12.93006420135498,
+          "predicted_discharge_m3_s": 10.893020452499389,
+          "lstm_discharge_m3_s": 12.930068016052246,
           "persistence_baseline_discharge_m3_s": 10.02
         },
         {
@@ -3029,8 +3029,8 @@
         },
         {
           "date": "2026-11-04",
-          "predicted_discharge_m3_s": 10.996043743133544,
-          "lstm_discharge_m3_s": 13.273478507995605,
+          "predicted_discharge_m3_s": 10.996044458389282,
+          "lstm_discharge_m3_s": 13.273481369018555,
           "persistence_baseline_discharge_m3_s": 10.02
         },
         {
@@ -3076,14 +3076,14 @@
       "forecast": [
         {
           "date": "2026-11-01",
-          "predicted_discharge_m3_s": 8.372137326431275,
-          "lstm_discharge_m3_s": 11.851457595825195,
+          "predicted_discharge_m3_s": 8.37213851852417,
+          "lstm_discharge_m3_s": 11.851461410522461,
           "persistence_baseline_discharge_m3_s": 6.881
         },
         {
           "date": "2026-11-02",
-          "predicted_discharge_m3_s": 8.606607693862916,
-          "lstm_discharge_m3_s": 12.633025169372559,
+          "predicted_discharge_m3_s": 8.606608885955811,
+          "lstm_discharge_m3_s": 12.633028984069824,
           "persistence_baseline_discharge_m3_s": 6.881
         },
         {
@@ -3094,8 +3094,8 @@
         },
         {
           "date": "2026-11-04",
-          "predicted_discharge_m3_s": 8.667353171539308,
-          "lstm_discharge_m3_s": 12.83551025390625,
+          "predicted_discharge_m3_s": 8.667354363632203,
+          "lstm_discharge_m3_s": 12.835514068603516,
           "persistence_baseline_discharge_m3_s": 6.881
         },
         {
@@ -3165,8 +3165,8 @@
         },
         {
           "date": "2026-11-05",
-          "predicted_discharge_m3_s": 14.632275407409667,
-          "lstm_discharge_m3_s": 15.365583419799805,
+          "predicted_discharge_m3_s": 14.632276361083983,
+          "lstm_discharge_m3_s": 15.36558723449707,
           "persistence_baseline_discharge_m3_s": 14.318
         },
         {
@@ -3206,14 +3206,14 @@
       "forecast": [
         {
           "date": "2026-11-01",
-          "predicted_discharge_m3_s": 17.213149609375,
-          "lstm_discharge_m3_s": 19.77783203125,
+          "predicted_discharge_m3_s": 17.213151516723634,
+          "lstm_discharge_m3_s": 19.7778377532959,
           "persistence_baseline_discharge_m3_s": 16.114
         },
         {
           "date": "2026-11-02",
-          "predicted_discharge_m3_s": 17.42751127700806,
-          "lstm_discharge_m3_s": 20.49237060546875,
+          "predicted_discharge_m3_s": 17.42751318435669,
+          "lstm_discharge_m3_s": 20.49237632751465,
           "persistence_baseline_discharge_m3_s": 16.114
         },
         {
@@ -3230,8 +3230,8 @@
         },
         {
           "date": "2026-11-05",
-          "predicted_discharge_m3_s": 17.088279309082033,
-          "lstm_discharge_m3_s": 19.361597061157227,
+          "predicted_discharge_m3_s": 17.088281216430666,
+          "lstm_discharge_m3_s": 19.361602783203125,
           "persistence_baseline_discharge_m3_s": 16.114
         },
         {
@@ -3242,8 +3242,8 @@
         },
         {
           "date": "2026-11-07",
-          "predicted_discharge_m3_s": 17.221873822021486,
-          "lstm_discharge_m3_s": 19.80691146850586,
+          "predicted_discharge_m3_s": 17.22187525253296,
+          "lstm_discharge_m3_s": 19.806917190551758,
           "persistence_baseline_discharge_m3_s": 16.114
         }
       ]
@@ -3265,32 +3265,32 @@
       "valid_history_days": 72,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 12.418613,
-      "predicted_peak_discharge_m3_s": 13.847391778527832,
+      "predicted_peak_discharge_m3_s": 13.847392732202149,
       "peak_discharge_percentile_all_available_history": 80.69429684732555,
       "history_discharge_sample_count": 2823,
       "forecast": [
         {
           "date": "2026-10-13",
-          "predicted_discharge_m3_s": 13.131887132226563,
-          "lstm_discharge_m3_s": 14.79619312286377,
+          "predicted_discharge_m3_s": 13.131889516412354,
+          "lstm_discharge_m3_s": 14.7962007522583,
           "persistence_baseline_discharge_m3_s": 12.418613
         },
         {
           "date": "2026-10-14",
-          "predicted_discharge_m3_s": 13.345172101556397,
-          "lstm_discharge_m3_s": 15.507143020629883,
+          "predicted_discharge_m3_s": 13.345173532067871,
+          "lstm_discharge_m3_s": 15.507146835327148,
           "persistence_baseline_discharge_m3_s": 12.418613
         },
         {
           "date": "2026-10-15",
-          "predicted_discharge_m3_s": 13.537554437219239,
-          "lstm_discharge_m3_s": 16.14841651916504,
+          "predicted_discharge_m3_s": 13.537555390893555,
+          "lstm_discharge_m3_s": 16.148420333862305,
           "persistence_baseline_discharge_m3_s": 12.418613
         },
         {
           "date": "2026-10-16",
-          "predicted_discharge_m3_s": 13.708134347497559,
-          "lstm_discharge_m3_s": 16.717016220092773,
+          "predicted_discharge_m3_s": 13.708136254846192,
+          "lstm_discharge_m3_s": 16.717023849487305,
           "persistence_baseline_discharge_m3_s": 12.418613
         },
         {
@@ -3301,14 +3301,14 @@
         },
         {
           "date": "2026-10-18",
-          "predicted_discharge_m3_s": 13.847391778527832,
-          "lstm_discharge_m3_s": 17.18120765686035,
+          "predicted_discharge_m3_s": 13.847392732202149,
+          "lstm_discharge_m3_s": 17.181211471557617,
           "persistence_baseline_discharge_m3_s": 12.418613
         },
         {
           "date": "2026-10-19",
-          "predicted_discharge_m3_s": 13.52034729152832,
-          "lstm_discharge_m3_s": 16.091060638427734,
+          "predicted_discharge_m3_s": 13.520348722039795,
+          "lstm_discharge_m3_s": 16.091064453125,
           "persistence_baseline_discharge_m3_s": 12.418613
         }
       ]
@@ -3330,7 +3330,7 @@
       "valid_history_days": 86,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 114.808,
-      "predicted_peak_discharge_m3_s": 129.37902391967773,
+      "predicted_peak_discharge_m3_s": 129.37904680786133,
       "peak_discharge_percentile_all_available_history": 66.13398107900792,
       "history_discharge_sample_count": 15644,
       "forecast": [
@@ -3342,20 +3342,20 @@
         },
         {
           "date": "2026-10-02",
-          "predicted_discharge_m3_s": 126.15718401489258,
-          "lstm_discharge_m3_s": 152.63861083984375,
+          "predicted_discharge_m3_s": 126.1572259765625,
+          "lstm_discharge_m3_s": 152.6387481689453,
           "persistence_baseline_discharge_m3_s": 114.808
         },
         {
           "date": "2026-10-03",
-          "predicted_discharge_m3_s": 126.36717928466797,
-          "lstm_discharge_m3_s": 153.33859252929688,
+          "predicted_discharge_m3_s": 126.3671983581543,
+          "lstm_discharge_m3_s": 153.33865356445312,
           "persistence_baseline_discharge_m3_s": 114.808
         },
         {
           "date": "2026-10-04",
-          "predicted_discharge_m3_s": 129.37902391967773,
-          "lstm_discharge_m3_s": 163.37806701660156,
+          "predicted_discharge_m3_s": 129.37904680786133,
+          "lstm_discharge_m3_s": 163.37814331054688,
           "persistence_baseline_discharge_m3_s": 114.808
         },
         {
@@ -3395,50 +3395,50 @@
       "valid_history_days": 81,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 3.077,
-      "predicted_peak_discharge_m3_s": 3.495514007949829,
+      "predicted_peak_discharge_m3_s": 3.4955143655776975,
       "peak_discharge_percentile_all_available_history": 79.1729550256565,
       "history_discharge_sample_count": 6626,
       "forecast": [
         {
           "date": "2026-10-01",
-          "predicted_discharge_m3_s": 3.167232962989807,
-          "lstm_discharge_m3_s": 3.3777763843536377,
+          "predicted_discharge_m3_s": 3.1672330821990964,
+          "lstm_discharge_m3_s": 3.377776861190796,
           "persistence_baseline_discharge_m3_s": 3.077
         },
         {
           "date": "2026-10-02",
-          "predicted_discharge_m3_s": 3.2972401107788083,
-          "lstm_discharge_m3_s": 3.811133623123169,
+          "predicted_discharge_m3_s": 3.297240468406677,
+          "lstm_discharge_m3_s": 3.8111348152160645,
           "persistence_baseline_discharge_m3_s": 3.077
         },
         {
           "date": "2026-10-03",
-          "predicted_discharge_m3_s": 3.2615358556747434,
-          "lstm_discharge_m3_s": 3.6921193599700928,
+          "predicted_discharge_m3_s": 3.261536213302612,
+          "lstm_discharge_m3_s": 3.6921205520629883,
           "persistence_baseline_discharge_m3_s": 3.077
         },
         {
           "date": "2026-10-04",
-          "predicted_discharge_m3_s": 3.343126388931274,
-          "lstm_discharge_m3_s": 3.964087963104248,
+          "predicted_discharge_m3_s": 3.3431267465591428,
+          "lstm_discharge_m3_s": 3.9640891551971436,
           "persistence_baseline_discharge_m3_s": 3.077
         },
         {
           "date": "2026-10-05",
-          "predicted_discharge_m3_s": 3.386761518859863,
-          "lstm_discharge_m3_s": 4.1095380783081055,
+          "predicted_discharge_m3_s": 3.3867622341156003,
+          "lstm_discharge_m3_s": 4.1095404624938965,
           "persistence_baseline_discharge_m3_s": 3.077
         },
         {
           "date": "2026-10-06",
-          "predicted_discharge_m3_s": 3.495514007949829,
-          "lstm_discharge_m3_s": 4.472046375274658,
+          "predicted_discharge_m3_s": 3.4955143655776975,
+          "lstm_discharge_m3_s": 4.472047805786133,
           "persistence_baseline_discharge_m3_s": 3.077
         },
         {
           "date": "2026-10-07",
-          "predicted_discharge_m3_s": 3.432716699981689,
-          "lstm_discharge_m3_s": 4.262722015380859,
+          "predicted_discharge_m3_s": 3.4327171768188474,
+          "lstm_discharge_m3_s": 4.262723922729492,
           "persistence_baseline_discharge_m3_s": 3.077
         }
       ]
@@ -3460,7 +3460,7 @@
       "valid_history_days": 85,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 255.63907,
-      "predicted_peak_discharge_m3_s": 202.12637274267578,
+      "predicted_peak_discharge_m3_s": 202.12638418676758,
       "peak_discharge_percentile_all_available_history": 91.28501556247221,
       "history_discharge_sample_count": 4498,
       "forecast": [
@@ -3484,8 +3484,8 @@
         },
         {
           "date": "2026-09-14",
-          "predicted_discharge_m3_s": 202.12637274267578,
-          "lstm_discharge_m3_s": 77.26341247558594,
+          "predicted_discharge_m3_s": 202.12638418676758,
+          "lstm_discharge_m3_s": 77.2634506225586,
           "persistence_baseline_discharge_m3_s": 255.63907
         },
         {
@@ -3496,8 +3496,8 @@
         },
         {
           "date": "2026-09-16",
-          "predicted_discharge_m3_s": 200.1062025308838,
-          "lstm_discharge_m3_s": 70.52951049804688,
+          "predicted_discharge_m3_s": 200.1062139749756,
+          "lstm_discharge_m3_s": 70.52954864501953,
           "persistence_baseline_discharge_m3_s": 255.63907
         },
         {
@@ -3555,8 +3555,8 @@
         },
         {
           "date": "2026-09-07",
-          "predicted_discharge_m3_s": 101.29485372875976,
-          "lstm_discharge_m3_s": 108.70321655273438,
+          "predicted_discharge_m3_s": 101.29488806103515,
+          "lstm_discharge_m3_s": 108.70332336425781,
           "persistence_baseline_discharge_m3_s": 98.11984
         },
         {
@@ -3567,8 +3567,8 @@
         },
         {
           "date": "2026-09-09",
-          "predicted_discharge_m3_s": 100.29870848034668,
-          "lstm_discharge_m3_s": 105.38272857666016,
+          "predicted_discharge_m3_s": 100.2987218317871,
+          "lstm_discharge_m3_s": 105.38277435302734,
           "persistence_baseline_discharge_m3_s": 98.11984
         }
       ]
@@ -3596,14 +3596,14 @@
       "forecast": [
         {
           "date": "2026-09-01",
-          "predicted_discharge_m3_s": 54.87514381408691,
-          "lstm_discharge_m3_s": 56.91714096069336,
+          "predicted_discharge_m3_s": 54.87515144348144,
+          "lstm_discharge_m3_s": 56.91716766357422,
           "persistence_baseline_discharge_m3_s": 54.0
         },
         {
           "date": "2026-09-02",
-          "predicted_discharge_m3_s": 53.700951385498044,
-          "lstm_discharge_m3_s": 53.003170013427734,
+          "predicted_discharge_m3_s": 53.700956153869626,
+          "lstm_discharge_m3_s": 53.0031852722168,
           "persistence_baseline_discharge_m3_s": 54.0
         },
         {
@@ -3620,8 +3620,8 @@
         },
         {
           "date": "2026-09-05",
-          "predicted_discharge_m3_s": 55.37574653625488,
-          "lstm_discharge_m3_s": 58.585819244384766,
+          "predicted_discharge_m3_s": 55.37575416564941,
+          "lstm_discharge_m3_s": 58.585845947265625,
           "persistence_baseline_discharge_m3_s": 54.0
         },
         {
@@ -3661,14 +3661,14 @@
       "forecast": [
         {
           "date": "2026-09-01",
-          "predicted_discharge_m3_s": 336.3846042602539,
-          "lstm_discharge_m3_s": 368.20098876953125,
+          "predicted_discharge_m3_s": 336.38465766601564,
+          "lstm_discharge_m3_s": 368.201171875,
           "persistence_baseline_discharge_m3_s": 322.749
         },
         {
           "date": "2026-09-02",
-          "predicted_discharge_m3_s": 331.2938220947266,
-          "lstm_discharge_m3_s": 351.2317199707031,
+          "predicted_discharge_m3_s": 331.2939212768555,
+          "lstm_discharge_m3_s": 351.2320556640625,
           "persistence_baseline_discharge_m3_s": 322.749
         },
         {
@@ -3685,8 +3685,8 @@
         },
         {
           "date": "2026-09-05",
-          "predicted_discharge_m3_s": 332.6500080078125,
-          "lstm_discharge_m3_s": 355.7523498535156,
+          "predicted_discharge_m3_s": 332.6501071899414,
+          "lstm_discharge_m3_s": 355.752685546875,
           "persistence_baseline_discharge_m3_s": 322.749
         },
         {
@@ -3720,14 +3720,14 @@
       "valid_history_days": 75,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 78.099,
-      "predicted_peak_discharge_m3_s": 77.80035583190917,
+      "predicted_peak_discharge_m3_s": 77.80036727600097,
       "peak_discharge_percentile_all_available_history": 84.65879938429964,
       "history_discharge_sample_count": 1949,
       "forecast": [
         {
           "date": "2026-09-01",
-          "predicted_discharge_m3_s": 74.15425864868163,
-          "lstm_discharge_m3_s": 64.94985961914062,
+          "predicted_discharge_m3_s": 74.1542681854248,
+          "lstm_discharge_m3_s": 64.94989013671875,
           "persistence_baseline_discharge_m3_s": 78.099
         },
         {
@@ -3738,14 +3738,14 @@
         },
         {
           "date": "2026-09-03",
-          "predicted_discharge_m3_s": 75.74805251770019,
-          "lstm_discharge_m3_s": 70.26250457763672,
+          "predicted_discharge_m3_s": 75.74804107360839,
+          "lstm_discharge_m3_s": 70.26246643066406,
           "persistence_baseline_discharge_m3_s": 78.099
         },
         {
           "date": "2026-09-04",
-          "predicted_discharge_m3_s": 77.80035583190917,
-          "lstm_discharge_m3_s": 77.103515625,
+          "predicted_discharge_m3_s": 77.80036727600097,
+          "lstm_discharge_m3_s": 77.10355377197266,
           "persistence_baseline_discharge_m3_s": 78.099
         },
         {
@@ -3791,8 +3791,8 @@
       "forecast": [
         {
           "date": "2026-09-01",
-          "predicted_discharge_m3_s": 8.973110185241698,
-          "lstm_discharge_m3_s": 10.233366966247559,
+          "predicted_discharge_m3_s": 8.973111138916014,
+          "lstm_discharge_m3_s": 10.233369827270508,
           "persistence_baseline_discharge_m3_s": 8.433
         },
         {
@@ -3809,14 +3809,14 @@
         },
         {
           "date": "2026-09-04",
-          "predicted_discharge_m3_s": 9.663254724121092,
-          "lstm_discharge_m3_s": 12.533848762512207,
+          "predicted_discharge_m3_s": 9.663255677795409,
+          "lstm_discharge_m3_s": 12.533851623535156,
           "persistence_baseline_discharge_m3_s": 8.433
         },
         {
           "date": "2026-09-05",
-          "predicted_discharge_m3_s": 9.545723901367186,
-          "lstm_discharge_m3_s": 12.14207935333252,
+          "predicted_discharge_m3_s": 9.545724855041502,
+          "lstm_discharge_m3_s": 12.142082214355469,
           "persistence_baseline_discharge_m3_s": 8.433
         },
         {
@@ -3850,50 +3850,50 @@
       "valid_history_days": 74,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.241,
-      "predicted_peak_discharge_m3_s": 1.014406045627594,
+      "predicted_peak_discharge_m3_s": 1.0144061648368836,
       "peak_discharge_percentile_all_available_history": 34.03961308152925,
       "history_discharge_sample_count": 13026,
       "forecast": [
         {
           "date": "2026-09-01",
-          "predicted_discharge_m3_s": 0.6362003588199615,
-          "lstm_discharge_m3_s": 1.558334469795227,
+          "predicted_discharge_m3_s": 0.6362008356571197,
+          "lstm_discharge_m3_s": 1.5583360195159912,
           "persistence_baseline_discharge_m3_s": 0.241
         },
         {
           "date": "2026-09-02",
-          "predicted_discharge_m3_s": 0.7286227547645568,
-          "lstm_discharge_m3_s": 1.8664090633392334,
+          "predicted_discharge_m3_s": 0.7286229335784912,
+          "lstm_discharge_m3_s": 1.8664097785949707,
           "persistence_baseline_discharge_m3_s": 0.241
         },
         {
           "date": "2026-09-03",
-          "predicted_discharge_m3_s": 0.7461682760238647,
-          "lstm_discharge_m3_s": 1.924894094467163,
+          "predicted_discharge_m3_s": 0.746168454837799,
+          "lstm_discharge_m3_s": 1.9248948097229004,
           "persistence_baseline_discharge_m3_s": 0.241
         },
         {
           "date": "2026-09-04",
-          "predicted_discharge_m3_s": 0.758755763721466,
-          "lstm_discharge_m3_s": 1.9668525457382202,
+          "predicted_discharge_m3_s": 0.7587558829307556,
+          "lstm_discharge_m3_s": 1.9668529033660889,
           "persistence_baseline_discharge_m3_s": 0.241
         },
         {
           "date": "2026-09-05",
-          "predicted_discharge_m3_s": 0.9232109987258911,
-          "lstm_discharge_m3_s": 2.5150365829467773,
+          "predicted_discharge_m3_s": 0.9232111775398254,
+          "lstm_discharge_m3_s": 2.5150370597839355,
           "persistence_baseline_discharge_m3_s": 0.241
         },
         {
           "date": "2026-09-06",
-          "predicted_discharge_m3_s": 0.9247293674468994,
-          "lstm_discharge_m3_s": 2.5200977325439453,
+          "predicted_discharge_m3_s": 0.9247297846794128,
+          "lstm_discharge_m3_s": 2.52009916305542,
           "persistence_baseline_discharge_m3_s": 0.241
         },
         {
           "date": "2026-09-07",
-          "predicted_discharge_m3_s": 1.014406045627594,
-          "lstm_discharge_m3_s": 2.8190200328826904,
+          "predicted_discharge_m3_s": 1.0144061648368836,
+          "lstm_discharge_m3_s": 2.8190205097198486,
           "persistence_baseline_discharge_m3_s": 0.241
         }
       ]
@@ -3933,8 +3933,8 @@
         },
         {
           "date": "2026-09-03",
-          "predicted_discharge_m3_s": 46.37816961517334,
-          "lstm_discharge_m3_s": 46.2525634765625,
+          "predicted_discharge_m3_s": 46.378176290893556,
+          "lstm_discharge_m3_s": 46.252586364746094,
           "persistence_baseline_discharge_m3_s": 46.432
         },
         {
@@ -3951,14 +3951,14 @@
         },
         {
           "date": "2026-09-06",
-          "predicted_discharge_m3_s": 47.78151853790283,
-          "lstm_discharge_m3_s": 50.93039321899414,
+          "predicted_discharge_m3_s": 47.7815223526001,
+          "lstm_discharge_m3_s": 50.93040466308594,
           "persistence_baseline_discharge_m3_s": 46.432
         },
         {
           "date": "2026-09-07",
-          "predicted_discharge_m3_s": 46.658237059021,
-          "lstm_discharge_m3_s": 47.18612289428711,
+          "predicted_discharge_m3_s": 46.65823038330078,
+          "lstm_discharge_m3_s": 47.186100006103516,
           "persistence_baseline_discharge_m3_s": 46.432
         }
       ]
@@ -3980,20 +3980,20 @@
       "valid_history_days": 72,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 1.2355217,
-      "predicted_peak_discharge_m3_s": 3.1034482779211423,
+      "predicted_peak_discharge_m3_s": 3.1034489931768796,
       "peak_discharge_percentile_all_available_history": 56.87300574345884,
       "history_discharge_sample_count": 7835,
       "forecast": [
         {
           "date": "2026-08-20",
-          "predicted_discharge_m3_s": 2.3081096472448728,
-          "lstm_discharge_m3_s": 4.81081485748291,
+          "predicted_discharge_m3_s": 2.308110124082031,
+          "lstm_discharge_m3_s": 4.810816287994385,
           "persistence_baseline_discharge_m3_s": 1.2355217
         },
         {
           "date": "2026-08-21",
-          "predicted_discharge_m3_s": 2.440513378591003,
-          "lstm_discharge_m3_s": 5.252160549163818,
+          "predicted_discharge_m3_s": 2.440513736218872,
+          "lstm_discharge_m3_s": 5.252161502838135,
           "persistence_baseline_discharge_m3_s": 1.2355217
         },
         {
@@ -4004,14 +4004,14 @@
         },
         {
           "date": "2026-08-23",
-          "predicted_discharge_m3_s": 2.741914874524536,
-          "lstm_discharge_m3_s": 6.256832122802734,
+          "predicted_discharge_m3_s": 2.741915351361694,
+          "lstm_discharge_m3_s": 6.256833553314209,
           "persistence_baseline_discharge_m3_s": 1.2355217
         },
         {
           "date": "2026-08-24",
-          "predicted_discharge_m3_s": 2.966369992703857,
-          "lstm_discharge_m3_s": 7.005015850067139,
+          "predicted_discharge_m3_s": 2.9663707079595945,
+          "lstm_discharge_m3_s": 7.0050177574157715,
           "persistence_baseline_discharge_m3_s": 1.2355217
         },
         {
@@ -4022,8 +4022,8 @@
         },
         {
           "date": "2026-08-26",
-          "predicted_discharge_m3_s": 3.1034482779211423,
-          "lstm_discharge_m3_s": 7.461943626403809,
+          "predicted_discharge_m3_s": 3.1034489931768796,
+          "lstm_discharge_m3_s": 7.461945533752441,
           "persistence_baseline_discharge_m3_s": 1.2355217
         }
       ]
@@ -4045,7 +4045,7 @@
       "valid_history_days": 81,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 218.83032,
-      "predicted_peak_discharge_m3_s": 247.6355239267578,
+      "predicted_peak_discharge_m3_s": 247.6354781503906,
       "peak_discharge_percentile_all_available_history": 79.35944944415034,
       "history_discharge_sample_count": 18890,
       "forecast": [
@@ -4057,32 +4057,32 @@
         },
         {
           "date": "2026-08-15",
-          "predicted_discharge_m3_s": 235.788890015625,
-          "lstm_discharge_m3_s": 275.35888671875,
+          "predicted_discharge_m3_s": 235.78881372167967,
+          "lstm_discharge_m3_s": 275.3586120605469,
           "persistence_baseline_discharge_m3_s": 218.83032
         },
         {
           "date": "2026-08-16",
-          "predicted_discharge_m3_s": 245.3588363046875,
-          "lstm_discharge_m3_s": 307.2586975097656,
+          "predicted_discharge_m3_s": 245.35879815771483,
+          "lstm_discharge_m3_s": 307.2585754394531,
           "persistence_baseline_discharge_m3_s": 218.83032
         },
         {
           "date": "2026-08-17",
-          "predicted_discharge_m3_s": 247.6355239267578,
-          "lstm_discharge_m3_s": 314.84765625,
+          "predicted_discharge_m3_s": 247.6354781503906,
+          "lstm_discharge_m3_s": 314.8475036621094,
           "persistence_baseline_discharge_m3_s": 218.83032
         },
         {
           "date": "2026-08-18",
-          "predicted_discharge_m3_s": 240.3990737314453,
-          "lstm_discharge_m3_s": 290.7261657714844,
+          "predicted_discharge_m3_s": 240.39904321386717,
+          "lstm_discharge_m3_s": 290.7260437011719,
           "persistence_baseline_discharge_m3_s": 218.83032
         },
         {
           "date": "2026-08-19",
-          "predicted_discharge_m3_s": 245.37678827001952,
-          "lstm_discharge_m3_s": 307.31854248046875,
+          "predicted_discharge_m3_s": 245.3768340463867,
+          "lstm_discharge_m3_s": 307.3186950683594,
           "persistence_baseline_discharge_m3_s": 218.83032
         },
         {
@@ -4116,8 +4116,8 @@
       "forecast": [
         {
           "date": "2026-08-01",
-          "predicted_discharge_m3_s": 292.4588609375,
-          "lstm_discharge_m3_s": 283.1998596191406,
+          "predicted_discharge_m3_s": 292.4589067138672,
+          "lstm_discharge_m3_s": 283.20001220703125,
           "persistence_baseline_discharge_m3_s": 296.427
         },
         {
@@ -4128,8 +4128,8 @@
         },
         {
           "date": "2026-08-03",
-          "predicted_discharge_m3_s": 299.20614487304687,
-          "lstm_discharge_m3_s": 305.6907958984375,
+          "predicted_discharge_m3_s": 299.2061067260742,
+          "lstm_discharge_m3_s": 305.690673828125,
           "persistence_baseline_discharge_m3_s": 296.427
         },
         {
@@ -4146,14 +4146,14 @@
         },
         {
           "date": "2026-08-06",
-          "predicted_discharge_m3_s": 299.13602310791015,
-          "lstm_discharge_m3_s": 305.4570617675781,
+          "predicted_discharge_m3_s": 299.13606888427734,
+          "lstm_discharge_m3_s": 305.45721435546875,
           "persistence_baseline_discharge_m3_s": 296.427
         },
         {
           "date": "2026-08-07",
-          "predicted_discharge_m3_s": 294.2597413696289,
-          "lstm_discharge_m3_s": 289.2027893066406,
+          "predicted_discharge_m3_s": 294.2596955932617,
+          "lstm_discharge_m3_s": 289.20263671875,
           "persistence_baseline_discharge_m3_s": 296.427
         }
       ]
@@ -4252,14 +4252,14 @@
         },
         {
           "date": "2026-07-31",
-          "predicted_discharge_m3_s": 205.28113557128904,
-          "lstm_discharge_m3_s": 197.1777801513672,
+          "predicted_discharge_m3_s": 205.28116990356443,
+          "lstm_discharge_m3_s": 197.17788696289062,
           "persistence_baseline_discharge_m3_s": 208.754
         },
         {
           "date": "2026-08-01",
-          "predicted_discharge_m3_s": 216.53435517578123,
-          "lstm_discharge_m3_s": 234.68850708007812,
+          "predicted_discharge_m3_s": 216.53439332275389,
+          "lstm_discharge_m3_s": 234.68862915039062,
           "persistence_baseline_discharge_m3_s": 208.754
         },
         {
@@ -4282,8 +4282,8 @@
         },
         {
           "date": "2026-08-05",
-          "predicted_discharge_m3_s": 214.0419159057617,
-          "lstm_discharge_m3_s": 226.38038635253906,
+          "predicted_discharge_m3_s": 214.04184724121092,
+          "lstm_discharge_m3_s": 226.38015747070312,
           "persistence_baseline_discharge_m3_s": 208.754
         }
       ]
@@ -4305,20 +4305,20 @@
       "valid_history_days": 84,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.143,
-      "predicted_peak_discharge_m3_s": 0.6543835593223571,
+      "predicted_peak_discharge_m3_s": 0.6543834401130676,
       "peak_discharge_percentile_all_available_history": 27.318295739348372,
       "history_discharge_sample_count": 1197,
       "forecast": [
         {
           "date": "2026-07-03",
-          "predicted_discharge_m3_s": 0.3205978913068771,
-          "lstm_discharge_m3_s": 0.7349929213523865,
+          "predicted_discharge_m3_s": 0.32059775719642636,
+          "lstm_discharge_m3_s": 0.734992504119873,
           "persistence_baseline_discharge_m3_s": 0.143
         },
         {
           "date": "2026-07-04",
-          "predicted_discharge_m3_s": 0.3965897751808166,
-          "lstm_discharge_m3_s": 0.9882991909980774,
+          "predicted_discharge_m3_s": 0.3965896261692047,
+          "lstm_discharge_m3_s": 0.9882987141609192,
           "persistence_baseline_discharge_m3_s": 0.143
         },
         {
@@ -4329,26 +4329,26 @@
         },
         {
           "date": "2026-07-06",
-          "predicted_discharge_m3_s": 0.47744261155128476,
-          "lstm_discharge_m3_s": 1.2578086853027344,
+          "predicted_discharge_m3_s": 0.4774427009582519,
+          "lstm_discharge_m3_s": 1.2578089237213135,
           "persistence_baseline_discharge_m3_s": 0.143
         },
         {
           "date": "2026-07-07",
-          "predicted_discharge_m3_s": 0.5915976060390472,
-          "lstm_discharge_m3_s": 1.6383253335952759,
+          "predicted_discharge_m3_s": 0.5915975464344024,
+          "lstm_discharge_m3_s": 1.6383250951766968,
           "persistence_baseline_discharge_m3_s": 0.143
         },
         {
           "date": "2026-07-08",
-          "predicted_discharge_m3_s": 0.5851205481052398,
-          "lstm_discharge_m3_s": 1.6167351007461548,
+          "predicted_discharge_m3_s": 0.5851204885005951,
+          "lstm_discharge_m3_s": 1.6167348623275757,
           "persistence_baseline_discharge_m3_s": 0.143
         },
         {
           "date": "2026-07-09",
-          "predicted_discharge_m3_s": 0.6543835593223571,
-          "lstm_discharge_m3_s": 1.8476117849349976,
+          "predicted_discharge_m3_s": 0.6543834401130676,
+          "lstm_discharge_m3_s": 1.847611427307129,
           "persistence_baseline_discharge_m3_s": 0.143
         }
       ]
@@ -4370,7 +4370,7 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 12.889,
-      "predicted_peak_discharge_m3_s": 16.529124016571046,
+      "predicted_peak_discharge_m3_s": 16.52912544708252,
       "peak_discharge_percentile_all_available_history": 69.07119914346895,
       "history_discharge_sample_count": 14944,
       "forecast": [
@@ -4394,26 +4394,26 @@
         },
         {
           "date": "2026-06-10",
-          "predicted_discharge_m3_s": 15.81220602493286,
-          "lstm_discharge_m3_s": 22.633018493652344,
+          "predicted_discharge_m3_s": 15.812207455444335,
+          "lstm_discharge_m3_s": 22.633024215698242,
           "persistence_baseline_discharge_m3_s": 12.889
         },
         {
           "date": "2026-06-11",
-          "predicted_discharge_m3_s": 14.522901291656494,
-          "lstm_discharge_m3_s": 18.335336685180664,
+          "predicted_discharge_m3_s": 14.52290224533081,
+          "lstm_discharge_m3_s": 18.33534049987793,
           "persistence_baseline_discharge_m3_s": 12.889
         },
         {
           "date": "2026-06-12",
-          "predicted_discharge_m3_s": 16.529124016571046,
-          "lstm_discharge_m3_s": 25.02274513244629,
+          "predicted_discharge_m3_s": 16.52912544708252,
+          "lstm_discharge_m3_s": 25.022750854492188,
           "persistence_baseline_discharge_m3_s": 12.889
         },
         {
           "date": "2026-06-13",
-          "predicted_discharge_m3_s": 16.32719730834961,
-          "lstm_discharge_m3_s": 24.34965705871582,
+          "predicted_discharge_m3_s": 16.327199215698244,
+          "lstm_discharge_m3_s": 24.34966278076172,
           "persistence_baseline_discharge_m3_s": 12.889
         }
       ]
@@ -4441,8 +4441,8 @@
       "forecast": [
         {
           "date": "2026-06-01",
-          "predicted_discharge_m3_s": 0.05679408088326454,
-          "lstm_discharge_m3_s": 0.1893135905265808,
+          "predicted_discharge_m3_s": 0.05679433420300484,
+          "lstm_discharge_m3_s": 0.18931443989276886,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -4459,8 +4459,8 @@
         },
         {
           "date": "2026-06-04",
-          "predicted_discharge_m3_s": 0.14931625127792358,
-          "lstm_discharge_m3_s": 0.4977208077907562,
+          "predicted_discharge_m3_s": 0.14931635558605194,
+          "lstm_discharge_m3_s": 0.4977211654186249,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -4512,8 +4512,8 @@
         },
         {
           "date": "2026-06-02",
-          "predicted_discharge_m3_s": 345.22347502441403,
-          "lstm_discharge_m3_s": 394.9292297363281,
+          "predicted_discharge_m3_s": 345.22336058349606,
+          "lstm_discharge_m3_s": 394.9288635253906,
           "persistence_baseline_discharge_m3_s": 323.921
         },
         {
@@ -4530,8 +4530,8 @@
         },
         {
           "date": "2026-06-05",
-          "predicted_discharge_m3_s": 362.6064706298828,
-          "lstm_discharge_m3_s": 452.87255859375,
+          "predicted_discharge_m3_s": 362.60653166503903,
+          "lstm_discharge_m3_s": 452.8727722167969,
           "persistence_baseline_discharge_m3_s": 323.921
         },
         {
@@ -4571,26 +4571,26 @@
       "forecast": [
         {
           "date": "2026-04-06",
-          "predicted_discharge_m3_s": 0.1738161748945713,
-          "lstm_discharge_m3_s": 0.19438724219799042,
+          "predicted_discharge_m3_s": 0.17381608921289443,
+          "lstm_discharge_m3_s": 0.19438695907592773,
           "persistence_baseline_discharge_m3_s": 0.165
         },
         {
           "date": "2026-04-07",
-          "predicted_discharge_m3_s": 0.20527490663528442,
-          "lstm_discharge_m3_s": 0.29924967885017395,
+          "predicted_discharge_m3_s": 0.20527481722831725,
+          "lstm_discharge_m3_s": 0.2992493808269501,
           "persistence_baseline_discharge_m3_s": 0.165
         },
         {
           "date": "2026-04-08",
-          "predicted_discharge_m3_s": 0.1697853996157646,
-          "lstm_discharge_m3_s": 0.180951327085495,
+          "predicted_discharge_m3_s": 0.16978523197770118,
+          "lstm_discharge_m3_s": 0.18095076084136963,
           "persistence_baseline_discharge_m3_s": 0.165
         },
         {
           "date": "2026-04-09",
-          "predicted_discharge_m3_s": 0.21384736585617065,
-          "lstm_discharge_m3_s": 0.32782453298568726,
+          "predicted_discharge_m3_s": 0.2138474627137184,
+          "lstm_discharge_m3_s": 0.3278248608112335,
           "persistence_baseline_discharge_m3_s": 0.165
         },
         {
@@ -4607,8 +4607,8 @@
         },
         {
           "date": "2026-04-12",
-          "predicted_discharge_m3_s": 0.22346019434928893,
-          "lstm_discharge_m3_s": 0.35986730456352234,
+          "predicted_discharge_m3_s": 0.22346009749174117,
+          "lstm_discharge_m3_s": 0.3598669767379761,
           "persistence_baseline_discharge_m3_s": 0.165
         }
       ]
@@ -4630,14 +4630,14 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.161,
-      "predicted_peak_discharge_m3_s": 0.24031740386486053,
+      "predicted_peak_discharge_m3_s": 0.24031752307415008,
       "peak_discharge_percentile_all_available_history": 64.58699472759227,
       "history_discharge_sample_count": 7966,
       "forecast": [
         {
           "date": "2026-04-05",
-          "predicted_discharge_m3_s": 0.173757697981596,
-          "lstm_discharge_m3_s": 0.20352564752101898,
+          "predicted_discharge_m3_s": 0.17375786934494972,
+          "lstm_discharge_m3_s": 0.20352622866630554,
           "persistence_baseline_discharge_m3_s": 0.161
         },
         {
@@ -4648,8 +4648,8 @@
         },
         {
           "date": "2026-04-07",
-          "predicted_discharge_m3_s": 0.1694636266350746,
-          "lstm_discharge_m3_s": 0.18921208381652832,
+          "predicted_discharge_m3_s": 0.16946379799842834,
+          "lstm_discharge_m3_s": 0.1892126500606537,
           "persistence_baseline_discharge_m3_s": 0.161
         },
         {
@@ -4660,8 +4660,8 @@
         },
         {
           "date": "2026-04-09",
-          "predicted_discharge_m3_s": 0.24031740386486053,
-          "lstm_discharge_m3_s": 0.4253913462162018,
+          "predicted_discharge_m3_s": 0.24031752307415008,
+          "lstm_discharge_m3_s": 0.42539170384407043,
           "persistence_baseline_discharge_m3_s": 0.161
         },
         {
@@ -4695,14 +4695,14 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.08466532826423645,
+      "predicted_peak_discharge_m3_s": 0.08466541767120361,
       "peak_discharge_percentile_all_available_history": 50.57471264367816,
       "history_discharge_sample_count": 1044,
       "forecast": [
         {
           "date": "2026-04-01",
-          "predicted_discharge_m3_s": 0.02089555561542511,
-          "lstm_discharge_m3_s": 0.06965184956789017,
+          "predicted_discharge_m3_s": 0.02089547924697399,
+          "lstm_discharge_m3_s": 0.06965159624814987,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -4713,32 +4713,32 @@
         },
         {
           "date": "2026-04-03",
-          "predicted_discharge_m3_s": 0.017610954120755196,
-          "lstm_discharge_m3_s": 0.05870318040251732,
+          "predicted_discharge_m3_s": 0.017610879614949226,
+          "lstm_discharge_m3_s": 0.05870292708277702,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-04-04",
-          "predicted_discharge_m3_s": 0.04996113479137421,
-          "lstm_discharge_m3_s": 0.1665371060371399,
+          "predicted_discharge_m3_s": 0.04996104910969734,
+          "lstm_discharge_m3_s": 0.1665368229150772,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-04-05",
-          "predicted_discharge_m3_s": 0.08466532826423645,
-          "lstm_discharge_m3_s": 0.28221774101257324,
+          "predicted_discharge_m3_s": 0.08466541767120361,
+          "lstm_discharge_m3_s": 0.2822180390357971,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-04-06",
-          "predicted_discharge_m3_s": 0.0375388003885746,
-          "lstm_discharge_m3_s": 0.1251293271780014,
+          "predicted_discharge_m3_s": 0.037539042532444,
+          "lstm_discharge_m3_s": 0.12513013184070587,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-04-07",
-          "predicted_discharge_m3_s": 0.05591345205903053,
-          "lstm_discharge_m3_s": 0.18637816607952118,
+          "predicted_discharge_m3_s": 0.055913280695676804,
+          "lstm_discharge_m3_s": 0.1863775998353958,
           "persistence_baseline_discharge_m3_s": 0.0
         }
       ]
@@ -4760,20 +4760,20 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.622,
-      "predicted_peak_discharge_m3_s": 0.6141366420030594,
+      "predicted_peak_discharge_m3_s": 0.6141365078926087,
       "peak_discharge_percentile_all_available_history": 53.14846909300982,
       "history_discharge_sample_count": 1731,
       "forecast": [
         {
           "date": "2026-04-01",
-          "predicted_discharge_m3_s": 0.557775525534153,
-          "lstm_discharge_m3_s": 0.40791839361190796,
+          "predicted_discharge_m3_s": 0.5577754212260246,
+          "lstm_discharge_m3_s": 0.4079180657863617,
           "persistence_baseline_discharge_m3_s": 0.622
         },
         {
           "date": "2026-04-02",
-          "predicted_discharge_m3_s": 0.5900796411275864,
-          "lstm_discharge_m3_s": 0.5155987739562988,
+          "predicted_discharge_m3_s": 0.590079536819458,
+          "lstm_discharge_m3_s": 0.5155984163284302,
           "persistence_baseline_discharge_m3_s": 0.622
         },
         {
@@ -4784,26 +4784,26 @@
         },
         {
           "date": "2026-04-04",
-          "predicted_discharge_m3_s": 0.6010610667705536,
-          "lstm_discharge_m3_s": 0.5522035360336304,
+          "predicted_discharge_m3_s": 0.6010609624624252,
+          "lstm_discharge_m3_s": 0.5522031784057617,
           "persistence_baseline_discharge_m3_s": 0.622
         },
         {
           "date": "2026-04-05",
-          "predicted_discharge_m3_s": 0.6141366420030594,
-          "lstm_discharge_m3_s": 0.5957887768745422,
+          "predicted_discharge_m3_s": 0.6141365078926087,
+          "lstm_discharge_m3_s": 0.5957883596420288,
           "persistence_baseline_discharge_m3_s": 0.622
         },
         {
           "date": "2026-04-06",
-          "predicted_discharge_m3_s": 0.5884712842941284,
-          "lstm_discharge_m3_s": 0.5102375745773315,
+          "predicted_discharge_m3_s": 0.5884711650848389,
+          "lstm_discharge_m3_s": 0.5102372169494629,
           "persistence_baseline_discharge_m3_s": 0.622
         },
         {
           "date": "2026-04-07",
-          "predicted_discharge_m3_s": 0.605117401266098,
-          "lstm_discharge_m3_s": 0.5657246708869934,
+          "predicted_discharge_m3_s": 0.6051175204753876,
+          "lstm_discharge_m3_s": 0.5657250285148621,
           "persistence_baseline_discharge_m3_s": 0.622
         }
       ]
@@ -4837,20 +4837,20 @@
         },
         {
           "date": "2026-01-02",
-          "predicted_discharge_m3_s": 0.09227217733860016,
-          "lstm_discharge_m3_s": 0.30757391452789307,
+          "predicted_discharge_m3_s": 0.09227227419614792,
+          "lstm_discharge_m3_s": 0.30757424235343933,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-01-03",
-          "predicted_discharge_m3_s": 0.12797725200653076,
-          "lstm_discharge_m3_s": 0.42659080028533936,
+          "predicted_discharge_m3_s": 0.12797735631465912,
+          "lstm_discharge_m3_s": 0.426591157913208,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-01-04",
-          "predicted_discharge_m3_s": 0.09725136309862137,
-          "lstm_discharge_m3_s": 0.32417118549346924,
+          "predicted_discharge_m3_s": 0.09725145995616913,
+          "lstm_discharge_m3_s": 0.3241715133190155,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -4861,8 +4861,8 @@
         },
         {
           "date": "2026-01-06",
-          "predicted_discharge_m3_s": 0.10735079646110535,
-          "lstm_discharge_m3_s": 0.357835978269577,
+          "predicted_discharge_m3_s": 0.10735088586807251,
+          "lstm_discharge_m3_s": 0.3578362762928009,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -4902,8 +4902,8 @@
         },
         {
           "date": "2026-01-02",
-          "predicted_discharge_m3_s": 28.91854689331055,
-          "lstm_discharge_m3_s": 26.229488372802734,
+          "predicted_discharge_m3_s": 28.91854927749634,
+          "lstm_discharge_m3_s": 26.229496002197266,
           "persistence_baseline_discharge_m3_s": 30.071
         },
         {
@@ -4926,14 +4926,14 @@
         },
         {
           "date": "2026-01-06",
-          "predicted_discharge_m3_s": 28.870261408996583,
-          "lstm_discharge_m3_s": 26.06853675842285,
+          "predicted_discharge_m3_s": 28.870262839508058,
+          "lstm_discharge_m3_s": 26.06854248046875,
           "persistence_baseline_discharge_m3_s": 30.071
         },
         {
           "date": "2026-01-07",
-          "predicted_discharge_m3_s": 29.110810496520998,
-          "lstm_discharge_m3_s": 26.8703670501709,
+          "predicted_discharge_m3_s": 29.11081240386963,
+          "lstm_discharge_m3_s": 26.870372772216797,
           "persistence_baseline_discharge_m3_s": 30.071
         }
       ]
@@ -4955,7 +4955,7 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.14592233300209045,
+      "predicted_peak_discharge_m3_s": 0.14592254161834717,
       "peak_discharge_percentile_all_available_history": 79.32132318683026,
       "history_discharge_sample_count": 12878,
       "forecast": [
@@ -4967,38 +4967,38 @@
         },
         {
           "date": "2026-01-02",
-          "predicted_discharge_m3_s": 0.09438468515872955,
-          "lstm_discharge_m3_s": 0.3146156072616577,
+          "predicted_discharge_m3_s": 0.09438478201627731,
+          "lstm_discharge_m3_s": 0.314615935087204,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-01-03",
-          "predicted_discharge_m3_s": 0.1276402473449707,
-          "lstm_discharge_m3_s": 0.42546749114990234,
+          "predicted_discharge_m3_s": 0.12764045596122742,
+          "lstm_discharge_m3_s": 0.42546817660331726,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-01-04",
-          "predicted_discharge_m3_s": 0.09800484776496887,
-          "lstm_discharge_m3_s": 0.32668280601501465,
+          "predicted_discharge_m3_s": 0.09800513088703156,
+          "lstm_discharge_m3_s": 0.32668375968933105,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-01-05",
-          "predicted_discharge_m3_s": 0.14592233300209045,
-          "lstm_discharge_m3_s": 0.4864077568054199,
+          "predicted_discharge_m3_s": 0.14592254161834717,
+          "lstm_discharge_m3_s": 0.4864084720611572,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-01-06",
-          "predicted_discharge_m3_s": 0.10959732532501221,
-          "lstm_discharge_m3_s": 0.3653244078159332,
+          "predicted_discharge_m3_s": 0.10959752649068832,
+          "lstm_discharge_m3_s": 0.36532506346702576,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2026-01-07",
-          "predicted_discharge_m3_s": 0.09291943907737732,
-          "lstm_discharge_m3_s": 0.30973145365715027,
+          "predicted_discharge_m3_s": 0.09291972219944,
+          "lstm_discharge_m3_s": 0.3097324073314667,
           "persistence_baseline_discharge_m3_s": 0.0
         }
       ]
@@ -5020,20 +5020,20 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 10.359,
-      "predicted_peak_discharge_m3_s": 9.94239058380127,
+      "predicted_peak_discharge_m3_s": 9.942391537475586,
       "peak_discharge_percentile_all_available_history": 62.157129556685526,
       "history_discharge_sample_count": 13963,
       "forecast": [
         {
           "date": "2026-01-01",
-          "predicted_discharge_m3_s": 9.94239058380127,
-          "lstm_discharge_m3_s": 8.970301628112793,
+          "predicted_discharge_m3_s": 9.942391537475586,
+          "lstm_discharge_m3_s": 8.970304489135742,
           "persistence_baseline_discharge_m3_s": 10.359
         },
         {
           "date": "2026-01-02",
-          "predicted_discharge_m3_s": 9.88431944732666,
-          "lstm_discharge_m3_s": 8.776731491088867,
+          "predicted_discharge_m3_s": 9.884320162582398,
+          "lstm_discharge_m3_s": 8.7767333984375,
           "persistence_baseline_discharge_m3_s": 10.359
         },
         {
@@ -5044,20 +5044,20 @@
         },
         {
           "date": "2026-01-04",
-          "predicted_discharge_m3_s": 9.874618910598755,
-          "lstm_discharge_m3_s": 8.744396209716797,
+          "predicted_discharge_m3_s": 9.874619864273072,
+          "lstm_discharge_m3_s": 8.744399070739746,
           "persistence_baseline_discharge_m3_s": 10.359
         },
         {
           "date": "2026-01-05",
-          "predicted_discharge_m3_s": 9.49432101135254,
-          "lstm_discharge_m3_s": 7.476736545562744,
+          "predicted_discharge_m3_s": 9.494321726608277,
+          "lstm_discharge_m3_s": 7.476738452911377,
           "persistence_baseline_discharge_m3_s": 10.359
         },
         {
           "date": "2026-01-06",
-          "predicted_discharge_m3_s": 9.876631163406373,
-          "lstm_discharge_m3_s": 8.751103401184082,
+          "predicted_discharge_m3_s": 9.87663187866211,
+          "lstm_discharge_m3_s": 8.751106262207031,
           "persistence_baseline_discharge_m3_s": 10.359
         },
         {
@@ -5085,50 +5085,50 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.21553582,
-      "predicted_peak_discharge_m3_s": 0.33681657645189667,
+      "predicted_peak_discharge_m3_s": 0.3368166956611862,
       "peak_discharge_percentile_all_available_history": 64.02767102229055,
       "history_discharge_sample_count": 1301,
       "forecast": [
         {
           "date": "2026-01-01",
-          "predicted_discharge_m3_s": 0.2920666310497513,
-          "lstm_discharge_m3_s": 0.4706384837627411,
+          "predicted_discharge_m3_s": 0.29206694397413635,
+          "lstm_discharge_m3_s": 0.47063952684402466,
           "persistence_baseline_discharge_m3_s": 0.21553582
         },
         {
           "date": "2026-01-02",
-          "predicted_discharge_m3_s": 0.2995637926765671,
-          "lstm_discharge_m3_s": 0.49562904238700867,
+          "predicted_discharge_m3_s": 0.2995640012928238,
+          "lstm_discharge_m3_s": 0.49562975764274597,
           "persistence_baseline_discharge_m3_s": 0.21553582
         },
         {
           "date": "2026-01-03",
-          "predicted_discharge_m3_s": 0.3363722387262573,
-          "lstm_discharge_m3_s": 0.6183238625526428,
+          "predicted_discharge_m3_s": 0.3363724771448364,
+          "lstm_discharge_m3_s": 0.6183246374130249,
           "persistence_baseline_discharge_m3_s": 0.21553582
         },
         {
           "date": "2026-01-04",
-          "predicted_discharge_m3_s": 0.3008815172621002,
-          "lstm_discharge_m3_s": 0.5000214576721191,
+          "predicted_discharge_m3_s": 0.30088172587835693,
+          "lstm_discharge_m3_s": 0.5000221729278564,
           "persistence_baseline_discharge_m3_s": 0.21553582
         },
         {
           "date": "2026-01-05",
-          "predicted_discharge_m3_s": 0.33681657645189667,
-          "lstm_discharge_m3_s": 0.6198049783706665,
+          "predicted_discharge_m3_s": 0.3368166956611862,
+          "lstm_discharge_m3_s": 0.6198053956031799,
           "persistence_baseline_discharge_m3_s": 0.21553582
         },
         {
           "date": "2026-01-06",
-          "predicted_discharge_m3_s": 0.31215651068174743,
-          "lstm_discharge_m3_s": 0.5376047492027283,
+          "predicted_discharge_m3_s": 0.3121566149898758,
+          "lstm_discharge_m3_s": 0.5376051068305969,
           "persistence_baseline_discharge_m3_s": 0.21553582
         },
         {
           "date": "2026-01-07",
-          "predicted_discharge_m3_s": 0.29468250009500885,
-          "lstm_discharge_m3_s": 0.479358047246933,
+          "predicted_discharge_m3_s": 0.29468269381010437,
+          "lstm_discharge_m3_s": 0.4793587327003479,
           "persistence_baseline_discharge_m3_s": 0.21553582
         }
       ]
@@ -5150,7 +5150,7 @@
       "valid_history_days": 89,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 1.1,
-      "predicted_peak_discharge_m3_s": 1.240268726348877,
+      "predicted_peak_discharge_m3_s": 1.2402689051628113,
       "peak_discharge_percentile_all_available_history": 44.35674822415154,
       "history_discharge_sample_count": 2534,
       "forecast": [
@@ -5162,38 +5162,38 @@
         },
         {
           "date": "2026-01-02",
-          "predicted_discharge_m3_s": 1.2392566692829132,
-          "lstm_discharge_m3_s": 1.564188838005066,
+          "predicted_discharge_m3_s": 1.2392568480968476,
+          "lstm_discharge_m3_s": 1.5641894340515137,
           "persistence_baseline_discharge_m3_s": 1.1
         },
         {
           "date": "2026-01-03",
-          "predicted_discharge_m3_s": 1.2396703255176544,
-          "lstm_discharge_m3_s": 1.5655677318572998,
+          "predicted_discharge_m3_s": 1.239670444726944,
+          "lstm_discharge_m3_s": 1.5655680894851685,
           "persistence_baseline_discharge_m3_s": 1.1
         },
         {
           "date": "2026-01-04",
-          "predicted_discharge_m3_s": 1.2095061433315277,
-          "lstm_discharge_m3_s": 1.4650204181671143,
+          "predicted_discharge_m3_s": 1.2095062625408173,
+          "lstm_discharge_m3_s": 1.465020775794983,
           "persistence_baseline_discharge_m3_s": 1.1
         },
         {
           "date": "2026-01-05",
-          "predicted_discharge_m3_s": 1.2012218129634857,
-          "lstm_discharge_m3_s": 1.4374059438705444,
+          "predicted_discharge_m3_s": 1.20122199177742,
+          "lstm_discharge_m3_s": 1.4374065399169922,
           "persistence_baseline_discharge_m3_s": 1.1
         },
         {
           "date": "2026-01-06",
-          "predicted_discharge_m3_s": 1.240268726348877,
-          "lstm_discharge_m3_s": 1.5675623416900635,
+          "predicted_discharge_m3_s": 1.2402689051628113,
+          "lstm_discharge_m3_s": 1.5675629377365112,
           "persistence_baseline_discharge_m3_s": 1.1
         },
         {
           "date": "2026-01-07",
-          "predicted_discharge_m3_s": 1.207814176082611,
-          "lstm_discharge_m3_s": 1.4593805074691772,
+          "predicted_discharge_m3_s": 1.2078139078617096,
+          "lstm_discharge_m3_s": 1.4593796730041504,
           "persistence_baseline_discharge_m3_s": 1.1
         }
       ]
@@ -5215,14 +5215,14 @@
       "valid_history_days": 89,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.7184591,
-      "predicted_peak_discharge_m3_s": 0.7919913503829193,
+      "predicted_peak_discharge_m3_s": 0.7919914993945313,
       "peak_discharge_percentile_all_available_history": 90.9855272226051,
       "history_discharge_sample_count": 7255,
       "forecast": [
         {
           "date": "2026-01-01",
-          "predicted_discharge_m3_s": 0.7487644377652359,
-          "lstm_discharge_m3_s": 0.819476842880249,
+          "predicted_discharge_m3_s": 0.7487644973698807,
+          "lstm_discharge_m3_s": 0.8194770812988281,
           "persistence_baseline_discharge_m3_s": 0.7184591
         },
         {
@@ -5233,32 +5233,32 @@
         },
         {
           "date": "2026-01-03",
-          "predicted_discharge_m3_s": 0.7919913503829193,
-          "lstm_discharge_m3_s": 0.9635665416717529,
+          "predicted_discharge_m3_s": 0.7919914993945313,
+          "lstm_discharge_m3_s": 0.9635670185089111,
           "persistence_baseline_discharge_m3_s": 0.7184591
         },
         {
           "date": "2026-01-04",
-          "predicted_discharge_m3_s": 0.7535877499285889,
-          "lstm_discharge_m3_s": 0.8355545997619629,
+          "predicted_discharge_m3_s": 0.7535878095332337,
+          "lstm_discharge_m3_s": 0.8355547785758972,
           "persistence_baseline_discharge_m3_s": 0.7184591
         },
         {
           "date": "2026-01-05",
-          "predicted_discharge_m3_s": 0.7706791433993531,
-          "lstm_discharge_m3_s": 0.8925259113311768,
+          "predicted_discharge_m3_s": 0.770679292410965,
+          "lstm_discharge_m3_s": 0.8925263285636902,
           "persistence_baseline_discharge_m3_s": 0.7184591
         },
         {
           "date": "2026-01-06",
-          "predicted_discharge_m3_s": 0.7707026276293946,
-          "lstm_discharge_m3_s": 0.8926041722297668,
+          "predicted_discharge_m3_s": 0.7707024488154602,
+          "lstm_discharge_m3_s": 0.8926035165786743,
           "persistence_baseline_discharge_m3_s": 0.7184591
         },
         {
           "date": "2026-01-07",
-          "predicted_discharge_m3_s": 0.7477526787224961,
-          "lstm_discharge_m3_s": 0.8161043524742126,
+          "predicted_discharge_m3_s": 0.747752753228302,
+          "lstm_discharge_m3_s": 0.8161045908927917,
           "persistence_baseline_discharge_m3_s": 0.7184591
         }
       ]
@@ -5280,50 +5280,50 @@
       "valid_history_days": 75,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 3.612,
-      "predicted_peak_discharge_m3_s": 3.5615852436065674,
+      "predicted_peak_discharge_m3_s": 3.561585362815857,
       "peak_discharge_percentile_all_available_history": 69.79949874686717,
       "history_discharge_sample_count": 9576,
       "forecast": [
         {
           "date": "2026-01-01",
-          "predicted_discharge_m3_s": 3.541311558151245,
-          "lstm_discharge_m3_s": 3.3763718605041504,
+          "predicted_discharge_m3_s": 3.541311796569824,
+          "lstm_discharge_m3_s": 3.3763723373413086,
           "persistence_baseline_discharge_m3_s": 3.612
         },
         {
           "date": "2026-01-02",
-          "predicted_discharge_m3_s": 3.55863898601532,
-          "lstm_discharge_m3_s": 3.4341297149658203,
+          "predicted_discharge_m3_s": 3.558639224433899,
+          "lstm_discharge_m3_s": 3.4341306686401367,
           "persistence_baseline_discharge_m3_s": 3.612
         },
         {
           "date": "2026-01-03",
-          "predicted_discharge_m3_s": 3.5541036685943603,
-          "lstm_discharge_m3_s": 3.4190120697021484,
+          "predicted_discharge_m3_s": 3.55410378780365,
+          "lstm_discharge_m3_s": 3.4190125465393066,
           "persistence_baseline_discharge_m3_s": 3.612
         },
         {
           "date": "2026-01-04",
-          "predicted_discharge_m3_s": 3.516878124141693,
-          "lstm_discharge_m3_s": 3.294926881790161,
+          "predicted_discharge_m3_s": 3.5168786009788513,
+          "lstm_discharge_m3_s": 3.294928550720215,
           "persistence_baseline_discharge_m3_s": 3.612
         },
         {
           "date": "2026-01-05",
-          "predicted_discharge_m3_s": 3.409459765815735,
-          "lstm_discharge_m3_s": 2.93686580657959,
+          "predicted_discharge_m3_s": 3.409459944629669,
+          "lstm_discharge_m3_s": 2.936866283416748,
           "persistence_baseline_discharge_m3_s": 3.612
         },
         {
           "date": "2026-01-06",
-          "predicted_discharge_m3_s": 3.5615852436065674,
-          "lstm_discharge_m3_s": 3.443950653076172,
+          "predicted_discharge_m3_s": 3.561585362815857,
+          "lstm_discharge_m3_s": 3.44395112991333,
           "persistence_baseline_discharge_m3_s": 3.612
         },
         {
           "date": "2026-01-07",
-          "predicted_discharge_m3_s": 3.5137593707084656,
-          "lstm_discharge_m3_s": 3.2845311164855957,
+          "predicted_discharge_m3_s": 3.5137598475456238,
+          "lstm_discharge_m3_s": 3.2845327854156494,
           "persistence_baseline_discharge_m3_s": 3.612
         }
       ]
@@ -5375,8 +5375,8 @@
         },
         {
           "date": "2025-12-05",
-          "predicted_discharge_m3_s": 16.372774505615233,
-          "lstm_discharge_m3_s": 14.909247398376465,
+          "predicted_discharge_m3_s": 16.37277545928955,
+          "lstm_discharge_m3_s": 14.90925121307373,
           "persistence_baseline_discharge_m3_s": 17.0
         },
         {
@@ -5387,8 +5387,8 @@
         },
         {
           "date": "2025-12-07",
-          "predicted_discharge_m3_s": 16.796394252777098,
-          "lstm_discharge_m3_s": 16.321313858032227,
+          "predicted_discharge_m3_s": 16.796395683288573,
+          "lstm_discharge_m3_s": 16.321317672729492,
           "persistence_baseline_discharge_m3_s": 17.0
         }
       ]
@@ -5428,20 +5428,20 @@
         },
         {
           "date": "2025-11-23",
-          "predicted_discharge_m3_s": 9.859844122314453,
-          "lstm_discharge_m3_s": 9.598146438598633,
+          "predicted_discharge_m3_s": 9.85984483757019,
+          "lstm_discharge_m3_s": 9.598149299621582,
           "persistence_baseline_discharge_m3_s": 9.972
         },
         {
           "date": "2025-11-24",
-          "predicted_discharge_m3_s": 9.997835789108276,
-          "lstm_discharge_m3_s": 10.05811882019043,
+          "predicted_discharge_m3_s": 9.997836265945434,
+          "lstm_discharge_m3_s": 10.058120727539062,
           "persistence_baseline_discharge_m3_s": 9.972
         },
         {
           "date": "2025-11-25",
-          "predicted_discharge_m3_s": 9.695138368988037,
-          "lstm_discharge_m3_s": 9.049127578735352,
+          "predicted_discharge_m3_s": 9.695138845825195,
+          "lstm_discharge_m3_s": 9.049129486083984,
           "persistence_baseline_discharge_m3_s": 9.972
         },
         {
@@ -5540,14 +5540,14 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 1107.704,
-      "predicted_peak_discharge_m3_s": 943.7972799804687,
+      "predicted_peak_discharge_m3_s": 943.7972189453125,
       "peak_discharge_percentile_all_available_history": 99.76052001368457,
       "history_discharge_sample_count": 20461,
       "forecast": [
         {
           "date": "2025-11-01",
-          "predicted_discharge_m3_s": 943.7972799804687,
-          "lstm_discharge_m3_s": 561.3482666015625,
+          "predicted_discharge_m3_s": 943.7972189453125,
+          "lstm_discharge_m3_s": 561.3480224609375,
           "persistence_baseline_discharge_m3_s": 1107.704
         },
         {
@@ -5605,7 +5605,7 @@
       "valid_history_days": 83,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 14.049,
-      "predicted_peak_discharge_m3_s": 14.599667031097411,
+      "predicted_peak_discharge_m3_s": 14.599667984771727,
       "peak_discharge_percentile_all_available_history": 70.27276930189552,
       "history_discharge_sample_count": 2163,
       "forecast": [
@@ -5635,14 +5635,14 @@
         },
         {
           "date": "2025-11-05",
-          "predicted_discharge_m3_s": 14.093581158447265,
-          "lstm_discharge_m3_s": 14.197603225708008,
+          "predicted_discharge_m3_s": 14.093582112121581,
+          "lstm_discharge_m3_s": 14.197607040405273,
           "persistence_baseline_discharge_m3_s": 14.049
         },
         {
           "date": "2025-11-06",
-          "predicted_discharge_m3_s": 14.599667031097411,
-          "lstm_discharge_m3_s": 15.88455581665039,
+          "predicted_discharge_m3_s": 14.599667984771727,
+          "lstm_discharge_m3_s": 15.884559631347656,
           "persistence_baseline_discharge_m3_s": 14.049
         },
         {
@@ -5676,14 +5676,14 @@
       "forecast": [
         {
           "date": "2025-07-01",
-          "predicted_discharge_m3_s": 78.50731408081054,
-          "lstm_discharge_m3_s": 39.02571105957031,
+          "predicted_discharge_m3_s": 78.5073169418335,
+          "lstm_discharge_m3_s": 39.02572250366211,
           "persistence_baseline_discharge_m3_s": 95.428
         },
         {
           "date": "2025-07-02",
-          "predicted_discharge_m3_s": 77.73867928466797,
-          "lstm_discharge_m3_s": 36.46359634399414,
+          "predicted_discharge_m3_s": 77.73867737731933,
+          "lstm_discharge_m3_s": 36.46358871459961,
           "persistence_baseline_discharge_m3_s": 95.428
         },
         {
@@ -5700,8 +5700,8 @@
         },
         {
           "date": "2025-07-05",
-          "predicted_discharge_m3_s": 79.87503849945068,
-          "lstm_discharge_m3_s": 43.58479309082031,
+          "predicted_discharge_m3_s": 79.87504231414795,
+          "lstm_discharge_m3_s": 43.58480453491211,
           "persistence_baseline_discharge_m3_s": 95.428
         },
         {
@@ -5712,8 +5712,8 @@
         },
         {
           "date": "2025-07-07",
-          "predicted_discharge_m3_s": 83.00197922668457,
-          "lstm_discharge_m3_s": 54.00792694091797,
+          "predicted_discharge_m3_s": 83.0019868560791,
+          "lstm_discharge_m3_s": 54.00795364379883,
           "persistence_baseline_discharge_m3_s": 95.428
         }
       ]
@@ -5735,20 +5735,20 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.24489575624465942,
+      "predicted_peak_discharge_m3_s": 0.2448958158493042,
       "peak_discharge_percentile_all_available_history": 75.44581618655693,
       "history_discharge_sample_count": 1458,
       "forecast": [
         {
           "date": "2023-06-01",
-          "predicted_discharge_m3_s": 0.06251655519008636,
-          "lstm_discharge_m3_s": 0.20838850736618042,
+          "predicted_discharge_m3_s": 0.06251664459705353,
+          "lstm_discharge_m3_s": 0.2083888053894043,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2023-06-02",
-          "predicted_discharge_m3_s": 0.12131334841251373,
-          "lstm_discharge_m3_s": 0.404377818107605,
+          "predicted_discharge_m3_s": 0.12131325155496597,
+          "lstm_discharge_m3_s": 0.4043774902820587,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -5759,8 +5759,8 @@
         },
         {
           "date": "2023-06-04",
-          "predicted_discharge_m3_s": 0.1539040207862854,
-          "lstm_discharge_m3_s": 0.5130133628845215,
+          "predicted_discharge_m3_s": 0.15390412509441376,
+          "lstm_discharge_m3_s": 0.5130137205123901,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -5777,8 +5777,8 @@
         },
         {
           "date": "2023-06-07",
-          "predicted_discharge_m3_s": 0.24489575624465942,
-          "lstm_discharge_m3_s": 0.8163191676139832,
+          "predicted_discharge_m3_s": 0.2448958158493042,
+          "lstm_discharge_m3_s": 0.8163193464279175,
           "persistence_baseline_discharge_m3_s": 0.0
         }
       ]
@@ -5800,26 +5800,26 @@
       "valid_history_days": 89,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 15.480214,
-      "predicted_peak_discharge_m3_s": 20.712935078320314,
+      "predicted_peak_discharge_m3_s": 20.712937939343263,
       "peak_discharge_percentile_all_available_history": 83.93013100436681,
       "history_discharge_sample_count": 1145,
       "forecast": [
         {
           "date": "2021-08-03",
-          "predicted_discharge_m3_s": 17.797277558026124,
-          "lstm_discharge_m3_s": 23.203758239746094,
+          "predicted_discharge_m3_s": 17.797279465374757,
+          "lstm_discharge_m3_s": 23.203763961791992,
           "persistence_baseline_discharge_m3_s": 15.480214
         },
         {
           "date": "2021-08-04",
-          "predicted_discharge_m3_s": 17.37905513065796,
-          "lstm_discharge_m3_s": 21.809682846069336,
+          "predicted_discharge_m3_s": 17.379056561169435,
+          "lstm_discharge_m3_s": 21.809688568115234,
           "persistence_baseline_discharge_m3_s": 15.480214
         },
         {
           "date": "2021-08-05",
-          "predicted_discharge_m3_s": 18.973762142834474,
-          "lstm_discharge_m3_s": 27.1253719329834,
+          "predicted_discharge_m3_s": 18.97376309650879,
+          "lstm_discharge_m3_s": 27.125377655029297,
           "persistence_baseline_discharge_m3_s": 15.480214
         },
         {
@@ -5830,20 +5830,20 @@
         },
         {
           "date": "2021-08-07",
-          "predicted_discharge_m3_s": 19.007350552258302,
-          "lstm_discharge_m3_s": 27.237335205078125,
+          "predicted_discharge_m3_s": 19.00735341328125,
+          "lstm_discharge_m3_s": 27.237342834472656,
           "persistence_baseline_discharge_m3_s": 15.480214
         },
         {
           "date": "2021-08-08",
-          "predicted_discharge_m3_s": 20.712935078320314,
-          "lstm_discharge_m3_s": 32.92261505126953,
+          "predicted_discharge_m3_s": 20.712937939343263,
+          "lstm_discharge_m3_s": 32.92262649536133,
           "persistence_baseline_discharge_m3_s": 15.480214
         },
         {
           "date": "2021-08-09",
-          "predicted_discharge_m3_s": 20.586220371899415,
-          "lstm_discharge_m3_s": 32.5002326965332,
+          "predicted_discharge_m3_s": 20.58622418659668,
+          "lstm_discharge_m3_s": 32.500247955322266,
           "persistence_baseline_discharge_m3_s": 15.480214
         }
       ]
@@ -5865,26 +5865,26 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.25038403272628784,
+      "predicted_peak_discharge_m3_s": 0.250384122133255,
       "peak_discharge_percentile_all_available_history": 33.6231884057971,
       "history_discharge_sample_count": 345,
       "forecast": [
         {
           "date": "2015-06-01",
-          "predicted_discharge_m3_s": 0.06793708354234695,
-          "lstm_discharge_m3_s": 0.2264569252729416,
+          "predicted_discharge_m3_s": 0.06793690472841263,
+          "lstm_discharge_m3_s": 0.22645632922649384,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2015-06-02",
-          "predicted_discharge_m3_s": 0.12809991836547852,
-          "lstm_discharge_m3_s": 0.4269997179508209,
+          "predicted_discharge_m3_s": 0.12810002267360687,
+          "lstm_discharge_m3_s": 0.4270000457763672,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2015-06-03",
-          "predicted_discharge_m3_s": 0.09155764430761337,
-          "lstm_discharge_m3_s": 0.30519214272499084,
+          "predicted_discharge_m3_s": 0.09155774116516113,
+          "lstm_discharge_m3_s": 0.3051924705505371,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -5895,20 +5895,20 @@
         },
         {
           "date": "2015-06-05",
-          "predicted_discharge_m3_s": 0.23184923827648163,
-          "lstm_discharge_m3_s": 0.7728307843208313,
+          "predicted_discharge_m3_s": 0.23184911906719208,
+          "lstm_discharge_m3_s": 0.7728303670883179,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2015-06-06",
-          "predicted_discharge_m3_s": 0.18877573311328888,
-          "lstm_discharge_m3_s": 0.6292524337768555,
+          "predicted_discharge_m3_s": 0.18877597153186798,
+          "lstm_discharge_m3_s": 0.6292532086372375,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2015-06-07",
-          "predicted_discharge_m3_s": 0.25038403272628784,
-          "lstm_discharge_m3_s": 0.8346134424209595,
+          "predicted_discharge_m3_s": 0.250384122133255,
+          "lstm_discharge_m3_s": 0.8346136808395386,
           "persistence_baseline_discharge_m3_s": 0.0
         }
       ]
@@ -5930,7 +5930,7 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.24067339301109314,
+      "predicted_peak_discharge_m3_s": 0.2406734675168991,
       "peak_discharge_percentile_all_available_history": 33.45384942577626,
       "history_discharge_sample_count": 4702,
       "forecast": [
@@ -5942,26 +5942,26 @@
         },
         {
           "date": "2013-06-02",
-          "predicted_discharge_m3_s": 0.11515557020902634,
-          "lstm_discharge_m3_s": 0.38385188579559326,
+          "predicted_discharge_m3_s": 0.1151556670665741,
+          "lstm_discharge_m3_s": 0.3838522136211395,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2013-06-03",
-          "predicted_discharge_m3_s": 0.08743678033351898,
-          "lstm_discharge_m3_s": 0.2914559245109558,
+          "predicted_discharge_m3_s": 0.0874369665980339,
+          "lstm_discharge_m3_s": 0.29145655035972595,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2013-06-04",
-          "predicted_discharge_m3_s": 0.14999271929264069,
-          "lstm_discharge_m3_s": 0.49997571110725403,
+          "predicted_discharge_m3_s": 0.14999282360076904,
+          "lstm_discharge_m3_s": 0.4999760687351227,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2013-06-05",
-          "predicted_discharge_m3_s": 0.22384361922740936,
-          "lstm_discharge_m3_s": 0.7461453676223755,
+          "predicted_discharge_m3_s": 0.2238437384366989,
+          "lstm_discharge_m3_s": 0.7461457848548889,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -5972,8 +5972,8 @@
         },
         {
           "date": "2013-06-07",
-          "predicted_discharge_m3_s": 0.24067339301109314,
-          "lstm_discharge_m3_s": 0.8022446036338806,
+          "predicted_discharge_m3_s": 0.2406734675168991,
+          "lstm_discharge_m3_s": 0.8022448420524597,
           "persistence_baseline_discharge_m3_s": 0.0
         }
       ]
@@ -5995,7 +5995,7 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 0.0,
-      "predicted_peak_discharge_m3_s": 0.24681566655635834,
+      "predicted_peak_discharge_m3_s": 0.24681581556797028,
       "peak_discharge_percentile_all_available_history": 83.79415526911345,
       "history_discharge_sample_count": 10163,
       "forecast": [
@@ -6007,8 +6007,8 @@
         },
         {
           "date": "2007-06-02",
-          "predicted_discharge_m3_s": 0.12561213970184326,
-          "lstm_discharge_m3_s": 0.41870713233947754,
+          "predicted_discharge_m3_s": 0.12561234831809998,
+          "lstm_discharge_m3_s": 0.41870781779289246,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
@@ -6019,26 +6019,26 @@
         },
         {
           "date": "2007-06-04",
-          "predicted_discharge_m3_s": 0.15705716609954834,
-          "lstm_discharge_m3_s": 0.5235238671302795,
+          "predicted_discharge_m3_s": 0.15705737471580505,
+          "lstm_discharge_m3_s": 0.5235245823860168,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2007-06-05",
-          "predicted_discharge_m3_s": 0.23037347197532654,
-          "lstm_discharge_m3_s": 0.7679115533828735,
+          "predicted_discharge_m3_s": 0.23037360608577728,
+          "lstm_discharge_m3_s": 0.767911970615387,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2007-06-06",
-          "predicted_discharge_m3_s": 0.18882305920124054,
-          "lstm_discharge_m3_s": 0.6294101476669312,
+          "predicted_discharge_m3_s": 0.18882328271865845,
+          "lstm_discharge_m3_s": 0.6294109225273132,
           "persistence_baseline_discharge_m3_s": 0.0
         },
         {
           "date": "2007-06-07",
-          "predicted_discharge_m3_s": 0.24681566655635834,
-          "lstm_discharge_m3_s": 0.8227188587188721,
+          "predicted_discharge_m3_s": 0.24681581556797028,
+          "lstm_discharge_m3_s": 0.8227193355560303,
           "persistence_baseline_discharge_m3_s": 0.0
         }
       ]
@@ -6066,14 +6066,14 @@
       "forecast": [
         {
           "date": "2006-06-03",
-          "predicted_discharge_m3_s": 238.0114936738281,
-          "lstm_discharge_m3_s": 256.2452087402344,
+          "predicted_discharge_m3_s": 238.01153182080077,
+          "lstm_discharge_m3_s": 256.2453308105469,
           "persistence_baseline_discharge_m3_s": 230.19704
         },
         {
           "date": "2006-06-04",
-          "predicted_discharge_m3_s": 228.3507499604492,
-          "lstm_discharge_m3_s": 224.042724609375,
+          "predicted_discharge_m3_s": 228.35081099560546,
+          "lstm_discharge_m3_s": 224.04293823242188,
           "persistence_baseline_discharge_m3_s": 230.19704
         },
         {
@@ -6102,8 +6102,8 @@
         },
         {
           "date": "2006-06-09",
-          "predicted_discharge_m3_s": 250.0375404267578,
-          "lstm_discharge_m3_s": 296.33203125,
+          "predicted_discharge_m3_s": 250.037586203125,
+          "lstm_discharge_m3_s": 296.3321838378906,
           "persistence_baseline_discharge_m3_s": 230.19704
         }
       ]
@@ -6125,7 +6125,7 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 1.45,
-      "predicted_peak_discharge_m3_s": 2.1749289178848263,
+      "predicted_peak_discharge_m3_s": 2.174929037094116,
       "peak_discharge_percentile_all_available_history": 72.05970149253731,
       "history_discharge_sample_count": 10050,
       "forecast": [
@@ -6137,14 +6137,14 @@
         },
         {
           "date": "2006-06-02",
-          "predicted_discharge_m3_s": 1.7936170840263366,
-          "lstm_discharge_m3_s": 2.5953900814056396,
+          "predicted_discharge_m3_s": 1.7936172032356261,
+          "lstm_discharge_m3_s": 2.595390558242798,
           "persistence_baseline_discharge_m3_s": 1.45
         },
         {
           "date": "2006-06-03",
-          "predicted_discharge_m3_s": 1.7393271470069884,
-          "lstm_discharge_m3_s": 2.414423704147339,
+          "predicted_discharge_m3_s": 1.7393270874023437,
+          "lstm_discharge_m3_s": 2.4144234657287598,
           "persistence_baseline_discharge_m3_s": 1.45
         },
         {
@@ -6155,20 +6155,20 @@
         },
         {
           "date": "2006-06-05",
-          "predicted_discharge_m3_s": 1.926109149456024,
-          "lstm_discharge_m3_s": 3.0370304584503174,
+          "predicted_discharge_m3_s": 1.926109447479248,
+          "lstm_discharge_m3_s": 3.037031412124634,
           "persistence_baseline_discharge_m3_s": 1.45
         },
         {
           "date": "2006-06-06",
-          "predicted_discharge_m3_s": 2.1070020341873166,
-          "lstm_discharge_m3_s": 3.6400065422058105,
+          "predicted_discharge_m3_s": 2.107002153396606,
+          "lstm_discharge_m3_s": 3.6400070190429688,
           "persistence_baseline_discharge_m3_s": 1.45
         },
         {
           "date": "2006-06-07",
-          "predicted_discharge_m3_s": 2.1749289178848263,
-          "lstm_discharge_m3_s": 3.866429567337036,
+          "predicted_discharge_m3_s": 2.174929037094116,
+          "lstm_discharge_m3_s": 3.8664300441741943,
           "persistence_baseline_discharge_m3_s": 1.45
         }
       ]
@@ -6190,7 +6190,7 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 2.2470162,
-      "predicted_peak_discharge_m3_s": 2.155732113124695,
+      "predicted_peak_discharge_m3_s": 2.155732351543274,
       "peak_discharge_percentile_all_available_history": 0.6157415670176691,
       "history_discharge_sample_count": 11206,
       "forecast": [
@@ -6202,32 +6202,32 @@
         },
         {
           "date": "2003-03-17",
-          "predicted_discharge_m3_s": 2.1256559669989015,
-          "lstm_discharge_m3_s": 1.8424819707870483,
+          "predicted_discharge_m3_s": 2.125656145812836,
+          "lstm_discharge_m3_s": 1.8424826860427856,
           "persistence_baseline_discharge_m3_s": 2.2470162
         },
         {
           "date": "2003-03-18",
-          "predicted_discharge_m3_s": 2.0498719990270997,
-          "lstm_discharge_m3_s": 1.5898687839508057,
+          "predicted_discharge_m3_s": 2.049872088434067,
+          "lstm_discharge_m3_s": 1.5898691415786743,
           "persistence_baseline_discharge_m3_s": 2.2470162
         },
         {
           "date": "2003-03-19",
-          "predicted_discharge_m3_s": 2.155732113124695,
-          "lstm_discharge_m3_s": 1.9427359104156494,
+          "predicted_discharge_m3_s": 2.155732351543274,
+          "lstm_discharge_m3_s": 1.9427366256713867,
           "persistence_baseline_discharge_m3_s": 2.2470162
         },
         {
           "date": "2003-03-20",
-          "predicted_discharge_m3_s": 2.084568279983368,
-          "lstm_discharge_m3_s": 1.705523133277893,
+          "predicted_discharge_m3_s": 2.0845683991926576,
+          "lstm_discharge_m3_s": 1.7055234909057617,
           "persistence_baseline_discharge_m3_s": 2.2470162
         },
         {
           "date": "2003-03-21",
-          "predicted_discharge_m3_s": 2.141177374126282,
-          "lstm_discharge_m3_s": 1.894219994544983,
+          "predicted_discharge_m3_s": 2.1411776721495057,
+          "lstm_discharge_m3_s": 1.8942210674285889,
           "persistence_baseline_discharge_m3_s": 2.2470162
         },
         {
@@ -6255,14 +6255,14 @@
       "valid_history_days": 90,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 27.0,
-      "predicted_peak_discharge_m3_s": 26.276436233520506,
+      "predicted_peak_discharge_m3_s": 26.27643766403198,
       "peak_discharge_percentile_all_available_history": 78.40306423099588,
       "history_discharge_sample_count": 6788,
       "forecast": [
         {
           "date": "2001-01-01",
-          "predicted_discharge_m3_s": 26.276436233520506,
-          "lstm_discharge_m3_s": 24.588119506835938,
+          "predicted_discharge_m3_s": 26.27643766403198,
+          "lstm_discharge_m3_s": 24.588125228881836,
           "persistence_baseline_discharge_m3_s": 27.0
         },
         {
@@ -6279,14 +6279,14 @@
         },
         {
           "date": "2001-01-04",
-          "predicted_discharge_m3_s": 26.05629243850708,
-          "lstm_discharge_m3_s": 23.854307174682617,
+          "predicted_discharge_m3_s": 26.05629434585571,
+          "lstm_discharge_m3_s": 23.854312896728516,
           "persistence_baseline_discharge_m3_s": 27.0
         },
         {
           "date": "2001-01-05",
-          "predicted_discharge_m3_s": 24.930086040496825,
-          "lstm_discharge_m3_s": 20.10028648376465,
+          "predicted_discharge_m3_s": 24.9300874710083,
+          "lstm_discharge_m3_s": 20.100290298461914,
           "persistence_baseline_discharge_m3_s": 27.0
         },
         {
@@ -6297,8 +6297,8 @@
         },
         {
           "date": "2001-01-07",
-          "predicted_discharge_m3_s": 25.92028179168701,
-          "lstm_discharge_m3_s": 23.400938034057617,
+          "predicted_discharge_m3_s": 25.920283222198485,
+          "lstm_discharge_m3_s": 23.400943756103516,
           "persistence_baseline_discharge_m3_s": 27.0
         }
       ]
@@ -6317,24 +6317,24 @@
       "samples": 58506
     },
     "raw_lstm_metrics": {
-      "mae_m3s": 55.60441298381323,
-      "rmse_m3s": 683.8994237095286,
-      "nse": 0.3756218142847595,
+      "mae_m3s": 55.604415578386174,
+      "rmse_m3s": 683.8994120183905,
+      "nse": 0.37562183563202567,
       "samples": 58506
     },
     "selected_metrics": {
-      "mae_m3s": 50.53144893545901,
-      "rmse_m3s": 584.9982339739879,
-      "nse": 0.5431513394596258,
+      "mae_m3s": 50.53144981663859,
+      "rmse_m3s": 584.9982325343184,
+      "nse": 0.5431513417082177,
       "samples": 58506
     },
-    "selected_rmse_m3s": 584.9982377875691,
+    "selected_rmse_m3s": 584.9982344055801,
     "test_set_used_for_selection": false
   },
   "status": "experimental_research_only",
   "operational_status": "not_validated_for_public_warnings",
-  "model_created_at_utc": "2026-12-08T02:03:34.916762+00:00",
-  "created_at_utc": "2026-12-08T02:03:56.273528+00:00",
+  "model_created_at_utc": "2026-12-08T18:30:42.263912+00:00",
+  "created_at_utc": "2026-12-08T18:31:07.202359+00:00",
   "warning": "This is a historical-discharge-only forecast. Source-history age is not proof of a live sensor feed. Station-relative discharge percentiles are not calibrated flood probabilities or official warnings.",
   "limitations": [
     "Uses historical discharge only; no future rainfall/weather forcing.",
