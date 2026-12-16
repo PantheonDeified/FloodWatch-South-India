@@ -8,7 +8,7 @@
   "validation_blend_alpha": 0.30000000000000004,
   "forecast_is_live": true,
   "history_freshness": "recent_source_history",
-  "history_age_days": 1,
+  "history_age_days": 2,
   "forecast_origin_date": "2026-12-14",
   "history_window_start": "2026-09-16",
   "history_window_end": "2026-12-14",
@@ -73,7 +73,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": true,
       "history_freshness": "recent_source_history",
-      "history_age_days": 1,
+      "history_age_days": 2,
       "forecast_origin_date": "2026-12-14",
       "history_window_start": "2026-09-16",
       "history_window_end": "2026-12-14",
@@ -138,7 +138,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": true,
       "history_freshness": "recent_source_history",
-      "history_age_days": 1,
+      "history_age_days": 2,
       "forecast_origin_date": "2026-12-14",
       "history_window_start": "2026-09-16",
       "history_window_end": "2026-12-14",
@@ -203,7 +203,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": true,
       "history_freshness": "recent_source_history",
-      "history_age_days": 1,
+      "history_age_days": 2,
       "forecast_origin_date": "2026-12-14",
       "history_window_start": "2026-09-16",
       "history_window_end": "2026-12-14",
@@ -268,7 +268,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": true,
       "history_freshness": "recent_source_history",
-      "history_age_days": 1,
+      "history_age_days": 2,
       "forecast_origin_date": "2026-12-14",
       "history_window_start": "2026-09-16",
       "history_window_end": "2026-12-14",
@@ -333,7 +333,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": true,
       "history_freshness": "recent_source_history",
-      "history_age_days": 1,
+      "history_age_days": 2,
       "forecast_origin_date": "2026-12-14",
       "history_window_start": "2026-09-16",
       "history_window_end": "2026-12-14",
@@ -389,6 +389,396 @@
       ]
     },
     {
+      "station_id": "tamil nadu|gummanur|12.55500000|78.13833333",
+      "state": "Tamil Nadu",
+      "station_latitude": 12.554999999999998,
+      "station_longitude": 78.13833333,
+      "coordinates_available": true,
+      "model_type": "validation_selected_lstm_persistence_blend",
+      "validation_blend_alpha": 0.30000000000000004,
+      "forecast_is_live": true,
+      "history_freshness": "recent_source_history",
+      "history_age_days": 2,
+      "forecast_origin_date": "2026-12-14",
+      "history_window_start": "2026-09-16",
+      "history_window_end": "2026-12-14",
+      "valid_history_days": 87,
+      "history_days_required": 90,
+      "last_observed_discharge_m3_s": 7.527769,
+      "predicted_peak_discharge_m3_s": 7.3359935616119385,
+      "peak_discharge_percentile_all_available_history": 68.16886355539722,
+      "history_discharge_sample_count": 16842,
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "predicted_discharge_m3_s": 7.140248570309448,
+          "lstm_discharge_m3_s": 6.236033916473389,
+          "persistence_baseline_discharge_m3_s": 7.527769
+        },
+        {
+          "date": "2026-12-16",
+          "predicted_discharge_m3_s": 7.217092785702515,
+          "lstm_discharge_m3_s": 6.492181301116943,
+          "persistence_baseline_discharge_m3_s": 7.527769
+        },
+        {
+          "date": "2026-12-17",
+          "predicted_discharge_m3_s": 7.3359935616119385,
+          "lstm_discharge_m3_s": 6.888517379760742,
+          "persistence_baseline_discharge_m3_s": 7.527769
+        },
+        {
+          "date": "2026-12-18",
+          "predicted_discharge_m3_s": 7.146012101040649,
+          "lstm_discharge_m3_s": 6.255245685577393,
+          "persistence_baseline_discharge_m3_s": 7.527769
+        },
+        {
+          "date": "2026-12-19",
+          "predicted_discharge_m3_s": 7.010579738484192,
+          "lstm_discharge_m3_s": 5.803804397583008,
+          "persistence_baseline_discharge_m3_s": 7.527769
+        },
+        {
+          "date": "2026-12-20",
+          "predicted_discharge_m3_s": 7.229481015072632,
+          "lstm_discharge_m3_s": 6.533475399017334,
+          "persistence_baseline_discharge_m3_s": 7.527769
+        },
+        {
+          "date": "2026-12-21",
+          "predicted_discharge_m3_s": 7.248073015080261,
+          "lstm_discharge_m3_s": 6.595448970794678,
+          "persistence_baseline_discharge_m3_s": 7.527769
+        }
+      ]
+    },
+    {
+      "station_id": "andhra pradesh|kunturla (machkund)|18.19916667|82.64972222",
+      "state": "Andhra Pradesh",
+      "station_latitude": 18.19916667,
+      "station_longitude": 82.64972222,
+      "coordinates_available": true,
+      "model_type": "validation_selected_lstm_persistence_blend",
+      "validation_blend_alpha": 0.30000000000000004,
+      "forecast_is_live": true,
+      "history_freshness": "recent_source_history",
+      "history_age_days": 2,
+      "forecast_origin_date": "2026-12-14",
+      "history_window_start": "2026-09-16",
+      "history_window_end": "2026-12-14",
+      "valid_history_days": 87,
+      "history_days_required": 90,
+      "last_observed_discharge_m3_s": 8.002,
+      "predicted_peak_discharge_m3_s": 8.037369114303589,
+      "peak_discharge_percentile_all_available_history": 59.004071406201064,
+      "history_discharge_sample_count": 3193,
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "predicted_discharge_m3_s": 7.992656332397461,
+          "lstm_discharge_m3_s": 7.97085428237915,
+          "persistence_baseline_discharge_m3_s": 8.002
+        },
+        {
+          "date": "2026-12-16",
+          "predicted_discharge_m3_s": 8.037369114303589,
+          "lstm_discharge_m3_s": 8.11989688873291,
+          "persistence_baseline_discharge_m3_s": 8.002
+        },
+        {
+          "date": "2026-12-17",
+          "predicted_discharge_m3_s": 7.94375405921936,
+          "lstm_discharge_m3_s": 7.807846546173096,
+          "persistence_baseline_discharge_m3_s": 8.002
+        },
+        {
+          "date": "2026-12-18",
+          "predicted_discharge_m3_s": 7.945141655349731,
+          "lstm_discharge_m3_s": 7.812471866607666,
+          "persistence_baseline_discharge_m3_s": 8.002
+        },
+        {
+          "date": "2026-12-19",
+          "predicted_discharge_m3_s": 7.678069216156006,
+          "lstm_discharge_m3_s": 6.9222307205200195,
+          "persistence_baseline_discharge_m3_s": 8.002
+        },
+        {
+          "date": "2026-12-20",
+          "predicted_discharge_m3_s": 7.995467525863647,
+          "lstm_discharge_m3_s": 7.980225086212158,
+          "persistence_baseline_discharge_m3_s": 8.002
+        },
+        {
+          "date": "2026-12-21",
+          "predicted_discharge_m3_s": 7.937288147354126,
+          "lstm_discharge_m3_s": 7.7862935066223145,
+          "persistence_baseline_discharge_m3_s": 8.002
+        }
+      ]
+    },
+    {
+      "station_id": "tamil nadu|musiri|10.93805556|78.44027778",
+      "state": "Tamil Nadu",
+      "station_latitude": 10.93805556,
+      "station_longitude": 78.44027778,
+      "coordinates_available": true,
+      "model_type": "validation_selected_lstm_persistence_blend",
+      "validation_blend_alpha": 0.30000000000000004,
+      "forecast_is_live": true,
+      "history_freshness": "recent_source_history",
+      "history_age_days": 2,
+      "forecast_origin_date": "2026-12-14",
+      "history_window_start": "2026-09-16",
+      "history_window_end": "2026-12-14",
+      "valid_history_days": 85,
+      "history_days_required": 90,
+      "last_observed_discharge_m3_s": 8.858464,
+      "predicted_peak_discharge_m3_s": 8.59156029041748,
+      "peak_discharge_percentile_all_available_history": 18.212744351358214,
+      "history_discharge_sample_count": 19695,
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "predicted_discharge_m3_s": 8.375172780117797,
+          "lstm_discharge_m3_s": 7.247493267059326,
+          "persistence_baseline_discharge_m3_s": 8.858464
+        },
+        {
+          "date": "2026-12-16",
+          "predicted_discharge_m3_s": 8.45624534901123,
+          "lstm_discharge_m3_s": 7.517734527587891,
+          "persistence_baseline_discharge_m3_s": 8.858464
+        },
+        {
+          "date": "2026-12-17",
+          "predicted_discharge_m3_s": 8.59156029041748,
+          "lstm_discharge_m3_s": 7.968784332275391,
+          "persistence_baseline_discharge_m3_s": 8.858464
+        },
+        {
+          "date": "2026-12-18",
+          "predicted_discharge_m3_s": 8.370299027523803,
+          "lstm_discharge_m3_s": 7.231247425079346,
+          "persistence_baseline_discharge_m3_s": 8.858464
+        },
+        {
+          "date": "2026-12-19",
+          "predicted_discharge_m3_s": 8.204231665692138,
+          "lstm_discharge_m3_s": 6.677689552307129,
+          "persistence_baseline_discharge_m3_s": 8.858464
+        },
+        {
+          "date": "2026-12-20",
+          "predicted_discharge_m3_s": 8.464506552777099,
+          "lstm_discharge_m3_s": 7.545271873474121,
+          "persistence_baseline_discharge_m3_s": 8.858464
+        },
+        {
+          "date": "2026-12-21",
+          "predicted_discharge_m3_s": 8.490688012203979,
+          "lstm_discharge_m3_s": 7.632544040679932,
+          "persistence_baseline_discharge_m3_s": 8.858464
+        }
+      ]
+    },
+    {
+      "station_id": "tamil nadu|kallidaikurichhi|8.69333333|77.46583333",
+      "state": "Tamil Nadu",
+      "station_latitude": 8.69333333,
+      "station_longitude": 77.46583333,
+      "coordinates_available": true,
+      "model_type": "validation_selected_lstm_persistence_blend",
+      "validation_blend_alpha": 0.30000000000000004,
+      "forecast_is_live": true,
+      "history_freshness": "recent_source_history",
+      "history_age_days": 2,
+      "forecast_origin_date": "2026-12-14",
+      "history_window_start": "2026-09-16",
+      "history_window_end": "2026-12-14",
+      "valid_history_days": 72,
+      "history_days_required": 90,
+      "last_observed_discharge_m3_s": 6.8571544,
+      "predicted_peak_discharge_m3_s": 6.796955845350341,
+      "peak_discharge_percentile_all_available_history": 18.37959489872468,
+      "history_discharge_sample_count": 2666,
+      "forecast": [
+        {
+          "date": "2026-12-15",
+          "predicted_discharge_m3_s": 6.588410160535888,
+          "lstm_discharge_m3_s": 5.961339950561523,
+          "persistence_baseline_discharge_m3_s": 6.8571544
+        },
+        {
+          "date": "2026-12-16",
+          "predicted_discharge_m3_s": 6.67057099103363,
+          "lstm_discharge_m3_s": 6.2352094650268555,
+          "persistence_baseline_discharge_m3_s": 6.8571544
+        },
+        {
+          "date": "2026-12-17",
+          "predicted_discharge_m3_s": 6.796955845350341,
+          "lstm_discharge_m3_s": 6.656492233276367,
+          "persistence_baseline_discharge_m3_s": 6.8571544
+        },
+        {
+          "date": "2026-12-18",
+          "predicted_discharge_m3_s": 6.593221089834289,
+          "lstm_discharge_m3_s": 5.977376461029053,
+          "persistence_baseline_discharge_m3_s": 6.8571544
+        },
+        {
+          "date": "2026-12-19",
+          "predicted_discharge_m3_s": 6.464851281637268,
+          "lstm_discharge_m3_s": 5.5494771003723145,
+          "persistence_baseline_discharge_m3_s": 6.8571544
+        },
+        {
+          "date": "2026-12-20",
+          "predicted_discharge_m3_s": 6.690821192258911,
+          "lstm_discharge_m3_s": 6.302710056304932,
+          "persistence_baseline_discharge_m3_s": 6.8571544
+        },
+        {
+          "date": "2026-12-21",
+          "predicted_discharge_m3_s": 6.701902291769104,
+          "lstm_discharge_m3_s": 6.33964729309082,
+          "persistence_baseline_discharge_m3_s": 6.8571544
+        }
+      ]
+    },
+    {
+      "station_id": "tamil nadu|kodumudi|11.08000000|77.89000000",
+      "state": "Tamil Nadu",
+      "station_latitude": 11.08,
+      "station_longitude": 77.89,
+      "coordinates_available": true,
+      "model_type": "validation_selected_lstm_persistence_blend",
+      "validation_blend_alpha": 0.30000000000000004,
+      "forecast_is_live": false,
+      "history_freshness": "stale_historical_replay",
+      "history_age_days": 4,
+      "forecast_origin_date": "2026-12-12",
+      "history_window_start": "2026-09-14",
+      "history_window_end": "2026-12-12",
+      "valid_history_days": 89,
+      "history_days_required": 90,
+      "last_observed_discharge_m3_s": 3.9708292,
+      "predicted_peak_discharge_m3_s": 5.073644246533814,
+      "peak_discharge_percentile_all_available_history": 4.439724919093851,
+      "history_discharge_sample_count": 19776,
+      "forecast": [
+        {
+          "date": "2026-12-13",
+          "predicted_discharge_m3_s": 4.9851921457800294,
+          "lstm_discharge_m3_s": 7.352038860321045,
+          "persistence_baseline_discharge_m3_s": 3.9708292
+        },
+        {
+          "date": "2026-12-14",
+          "predicted_discharge_m3_s": 5.073644246533814,
+          "lstm_discharge_m3_s": 7.646878719329834,
+          "persistence_baseline_discharge_m3_s": 3.9708292
+        },
+        {
+          "date": "2026-12-15",
+          "predicted_discharge_m3_s": 4.974618043378296,
+          "lstm_discharge_m3_s": 7.316792011260986,
+          "persistence_baseline_discharge_m3_s": 3.9708292
+        },
+        {
+          "date": "2026-12-16",
+          "predicted_discharge_m3_s": 4.9601231474432375,
+          "lstm_discharge_m3_s": 7.26847505569458,
+          "persistence_baseline_discharge_m3_s": 3.9708292
+        },
+        {
+          "date": "2026-12-17",
+          "predicted_discharge_m3_s": 4.7357921261343385,
+          "lstm_discharge_m3_s": 6.520705223083496,
+          "persistence_baseline_discharge_m3_s": 3.9708292
+        },
+        {
+          "date": "2026-12-18",
+          "predicted_discharge_m3_s": 5.052740897611084,
+          "lstm_discharge_m3_s": 7.5772013664245605,
+          "persistence_baseline_discharge_m3_s": 3.9708292
+        },
+        {
+          "date": "2026-12-19",
+          "predicted_discharge_m3_s": 4.959385718778076,
+          "lstm_discharge_m3_s": 7.266017436981201,
+          "persistence_baseline_discharge_m3_s": 3.9708292
+        }
+      ]
+    },
+    {
+      "station_id": "tamil nadu|singasadanapalli|12.87000000|77.83611111",
+      "state": "Tamil Nadu",
+      "station_latitude": 12.87,
+      "station_longitude": 77.83611111,
+      "coordinates_available": true,
+      "model_type": "validation_selected_lstm_persistence_blend",
+      "validation_blend_alpha": 0.30000000000000004,
+      "forecast_is_live": false,
+      "history_freshness": "stale_historical_replay",
+      "history_age_days": 4,
+      "forecast_origin_date": "2026-12-12",
+      "history_window_start": "2026-09-14",
+      "history_window_end": "2026-12-12",
+      "valid_history_days": 86,
+      "history_days_required": 90,
+      "last_observed_discharge_m3_s": 19.815807,
+      "predicted_peak_discharge_m3_s": 19.49264693125,
+      "peak_discharge_percentile_all_available_history": 77.88732394366197,
+      "history_discharge_sample_count": 2840,
+      "forecast": [
+        {
+          "date": "2026-12-13",
+          "predicted_discharge_m3_s": 19.49264693125,
+          "lstm_discharge_m3_s": 18.738605499267578,
+          "persistence_baseline_discharge_m3_s": 19.815807
+        },
+        {
+          "date": "2026-12-14",
+          "predicted_discharge_m3_s": 19.415173767645264,
+          "lstm_discharge_m3_s": 18.480361938476562,
+          "persistence_baseline_discharge_m3_s": 19.815807
+        },
+        {
+          "date": "2026-12-15",
+          "predicted_discharge_m3_s": 19.271802662451172,
+          "lstm_discharge_m3_s": 18.002458572387695,
+          "persistence_baseline_discharge_m3_s": 19.815807
+        },
+        {
+          "date": "2026-12-16",
+          "predicted_discharge_m3_s": 19.385630367834473,
+          "lstm_discharge_m3_s": 18.38188362121582,
+          "persistence_baseline_discharge_m3_s": 19.815807
+        },
+        {
+          "date": "2026-12-17",
+          "predicted_discharge_m3_s": 18.66127657755127,
+          "lstm_discharge_m3_s": 15.967370986938477,
+          "persistence_baseline_discharge_m3_s": 19.815807
+        },
+        {
+          "date": "2026-12-18",
+          "predicted_discharge_m3_s": 19.35408615930786,
+          "lstm_discharge_m3_s": 18.276737213134766,
+          "persistence_baseline_discharge_m3_s": 19.815807
+        },
+        {
+          "date": "2026-12-19",
+          "predicted_discharge_m3_s": 19.265878437597657,
+          "lstm_discharge_m3_s": 17.982711791992188,
+          "persistence_baseline_discharge_m3_s": 19.815807
+        }
+      ]
+    },
+    {
       "station_id": "kerala|kottapuram|10.67777778|76.20055556",
       "state": "Kerala",
       "station_latitude": 10.67777778,
@@ -396,9 +786,9 @@
       "coordinates_available": true,
       "model_type": "validation_selected_lstm_persistence_blend",
       "validation_blend_alpha": 0.30000000000000004,
-      "forecast_is_live": true,
-      "history_freshness": "recent_source_history",
-      "history_age_days": 3,
+      "forecast_is_live": false,
+      "history_freshness": "stale_historical_replay",
+      "history_age_days": 4,
       "forecast_origin_date": "2026-12-12",
       "history_window_start": "2026-09-14",
       "history_window_end": "2026-12-12",
@@ -454,71 +844,6 @@
       ]
     },
     {
-      "station_id": "tamil nadu|kallidaikurichhi|8.69333333|77.46583333",
-      "state": "Tamil Nadu",
-      "station_latitude": 8.69333333,
-      "station_longitude": 77.46583333,
-      "coordinates_available": true,
-      "model_type": "validation_selected_lstm_persistence_blend",
-      "validation_blend_alpha": 0.30000000000000004,
-      "forecast_is_live": true,
-      "history_freshness": "recent_source_history",
-      "history_age_days": 3,
-      "forecast_origin_date": "2026-12-12",
-      "history_window_start": "2026-09-14",
-      "history_window_end": "2026-12-12",
-      "valid_history_days": 72,
-      "history_days_required": 90,
-      "last_observed_discharge_m3_s": 6.5413356,
-      "predicted_peak_discharge_m3_s": 6.450986993478699,
-      "peak_discharge_percentile_all_available_history": 16.172607879924954,
-      "history_discharge_sample_count": 2665,
-      "forecast": [
-        {
-          "date": "2026-12-13",
-          "predicted_discharge_m3_s": 6.366382730173035,
-          "lstm_discharge_m3_s": 5.95815896987915,
-          "persistence_baseline_discharge_m3_s": 6.5413356
-        },
-        {
-          "date": "2026-12-14",
-          "predicted_discharge_m3_s": 6.441900861429138,
-          "lstm_discharge_m3_s": 6.209886074066162,
-          "persistence_baseline_discharge_m3_s": 6.5413356
-        },
-        {
-          "date": "2026-12-15",
-          "predicted_discharge_m3_s": 6.403473746942444,
-          "lstm_discharge_m3_s": 6.081795692443848,
-          "persistence_baseline_discharge_m3_s": 6.5413356
-        },
-        {
-          "date": "2026-12-16",
-          "predicted_discharge_m3_s": 6.365629685090942,
-          "lstm_discharge_m3_s": 5.955648899078369,
-          "persistence_baseline_discharge_m3_s": 6.5413356
-        },
-        {
-          "date": "2026-12-17",
-          "predicted_discharge_m3_s": 6.173409116434021,
-          "lstm_discharge_m3_s": 5.314913749694824,
-          "persistence_baseline_discharge_m3_s": 6.5413356
-        },
-        {
-          "date": "2026-12-18",
-          "predicted_discharge_m3_s": 6.450986993478699,
-          "lstm_discharge_m3_s": 6.24017333984375,
-          "persistence_baseline_discharge_m3_s": 6.5413356
-        },
-        {
-          "date": "2026-12-19",
-          "predicted_discharge_m3_s": 6.3485424639453125,
-          "lstm_discharge_m3_s": 5.898691654205322,
-          "persistence_baseline_discharge_m3_s": 6.5413356
-        }
-      ]
-    },
-    {
       "station_id": "karnataka|sadalga (seasonal)|16.56361111|74.52750000",
       "state": "Karnataka",
       "station_latitude": 16.56361111,
@@ -528,7 +853,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 4,
+      "history_age_days": 5,
       "forecast_origin_date": "2026-12-11",
       "history_window_start": "2026-09-13",
       "history_window_end": "2026-12-11",
@@ -593,7 +918,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 4,
+      "history_age_days": 5,
       "forecast_origin_date": "2026-12-11",
       "history_window_start": "2026-09-13",
       "history_window_end": "2026-12-11",
@@ -649,266 +974,6 @@
       ]
     },
     {
-      "station_id": "tamil nadu|kodumudi|11.08000000|77.89000000",
-      "state": "Tamil Nadu",
-      "station_latitude": 11.08,
-      "station_longitude": 77.89,
-      "coordinates_available": true,
-      "model_type": "validation_selected_lstm_persistence_blend",
-      "validation_blend_alpha": 0.30000000000000004,
-      "forecast_is_live": false,
-      "history_freshness": "stale_historical_replay",
-      "history_age_days": 4,
-      "forecast_origin_date": "2026-12-11",
-      "history_window_start": "2026-09-13",
-      "history_window_end": "2026-12-11",
-      "valid_history_days": 89,
-      "history_days_required": 90,
-      "last_observed_discharge_m3_s": 14.053188,
-      "predicted_peak_discharge_m3_s": 13.549292766763305,
-      "peak_discharge_percentile_all_available_history": 9.79519595448799,
-      "history_discharge_sample_count": 19775,
-      "forecast": [
-        {
-          "date": "2026-12-12",
-          "predicted_discharge_m3_s": 13.510598146630858,
-          "lstm_discharge_m3_s": 12.24455451965332,
-          "persistence_baseline_discharge_m3_s": 14.053188
-        },
-        {
-          "date": "2026-12-13",
-          "predicted_discharge_m3_s": 13.549292766763305,
-          "lstm_discharge_m3_s": 12.373537063598633,
-          "persistence_baseline_discharge_m3_s": 14.053188
-        },
-        {
-          "date": "2026-12-14",
-          "predicted_discharge_m3_s": 13.463490450097655,
-          "lstm_discharge_m3_s": 12.087529182434082,
-          "persistence_baseline_discharge_m3_s": 14.053188
-        },
-        {
-          "date": "2026-12-15",
-          "predicted_discharge_m3_s": 13.489655935479735,
-          "lstm_discharge_m3_s": 12.174747467041016,
-          "persistence_baseline_discharge_m3_s": 14.053188
-        },
-        {
-          "date": "2026-12-16",
-          "predicted_discharge_m3_s": 13.026536428643798,
-          "lstm_discharge_m3_s": 10.63101577758789,
-          "persistence_baseline_discharge_m3_s": 14.053188
-        },
-        {
-          "date": "2026-12-17",
-          "predicted_discharge_m3_s": 13.53959199161682,
-          "lstm_discharge_m3_s": 12.341200828552246,
-          "persistence_baseline_discharge_m3_s": 14.053188
-        },
-        {
-          "date": "2026-12-18",
-          "predicted_discharge_m3_s": 13.406760418130492,
-          "lstm_discharge_m3_s": 11.898428916931152,
-          "persistence_baseline_discharge_m3_s": 14.053188
-        }
-      ]
-    },
-    {
-      "station_id": "tamil nadu|gummanur|12.55500000|78.13833333",
-      "state": "Tamil Nadu",
-      "station_latitude": 12.554999999999998,
-      "station_longitude": 78.13833333,
-      "coordinates_available": true,
-      "model_type": "validation_selected_lstm_persistence_blend",
-      "validation_blend_alpha": 0.30000000000000004,
-      "forecast_is_live": false,
-      "history_freshness": "stale_historical_replay",
-      "history_age_days": 4,
-      "forecast_origin_date": "2026-12-11",
-      "history_window_start": "2026-09-13",
-      "history_window_end": "2026-12-11",
-      "valid_history_days": 88,
-      "history_days_required": 90,
-      "last_observed_discharge_m3_s": 6.0767465,
-      "predicted_peak_discharge_m3_s": 6.192662359799193,
-      "peak_discharge_percentile_all_available_history": 64.51306413301663,
-      "history_discharge_sample_count": 16840,
-      "forecast": [
-        {
-          "date": "2026-12-12",
-          "predicted_discharge_m3_s": 6.107415558422851,
-          "lstm_discharge_m3_s": 6.178976535797119,
-          "persistence_baseline_discharge_m3_s": 6.0767465
-        },
-        {
-          "date": "2026-12-13",
-          "predicted_discharge_m3_s": 6.192662359799193,
-          "lstm_discharge_m3_s": 6.463132381439209,
-          "persistence_baseline_discharge_m3_s": 6.0767465
-        },
-        {
-          "date": "2026-12-14",
-          "predicted_discharge_m3_s": 6.135400773609923,
-          "lstm_discharge_m3_s": 6.272260665893555,
-          "persistence_baseline_discharge_m3_s": 6.0767465
-        },
-        {
-          "date": "2026-12-15",
-          "predicted_discharge_m3_s": 6.110807420338439,
-          "lstm_discharge_m3_s": 6.190282821655273,
-          "persistence_baseline_discharge_m3_s": 6.0767465
-        },
-        {
-          "date": "2026-12-16",
-          "predicted_discharge_m3_s": 5.92021024378662,
-          "lstm_discharge_m3_s": 5.554958820343018,
-          "persistence_baseline_discharge_m3_s": 6.0767465
-        },
-        {
-          "date": "2026-12-17",
-          "predicted_discharge_m3_s": 6.188440205181884,
-          "lstm_discharge_m3_s": 6.449058532714844,
-          "persistence_baseline_discharge_m3_s": 6.0767465
-        },
-        {
-          "date": "2026-12-18",
-          "predicted_discharge_m3_s": 6.085870625103759,
-          "lstm_discharge_m3_s": 6.1071600914001465,
-          "persistence_baseline_discharge_m3_s": 6.0767465
-        }
-      ]
-    },
-    {
-      "station_id": "tamil nadu|singasadanapalli|12.87000000|77.83611111",
-      "state": "Tamil Nadu",
-      "station_latitude": 12.87,
-      "station_longitude": 77.83611111,
-      "coordinates_available": true,
-      "model_type": "validation_selected_lstm_persistence_blend",
-      "validation_blend_alpha": 0.30000000000000004,
-      "forecast_is_live": false,
-      "history_freshness": "stale_historical_replay",
-      "history_age_days": 4,
-      "forecast_origin_date": "2026-12-11",
-      "history_window_start": "2026-09-13",
-      "history_window_end": "2026-12-11",
-      "valid_history_days": 86,
-      "history_days_required": 90,
-      "last_observed_discharge_m3_s": 20.086575,
-      "predicted_peak_discharge_m3_s": 19.698629691162107,
-      "peak_discharge_percentile_all_available_history": 78.58400845368088,
-      "history_discharge_sample_count": 2839,
-      "forecast": [
-        {
-          "date": "2026-12-12",
-          "predicted_discharge_m3_s": 19.698629691162107,
-          "lstm_discharge_m3_s": 18.79342269897461,
-          "persistence_baseline_discharge_m3_s": 20.086575
-        },
-        {
-          "date": "2026-12-13",
-          "predicted_discharge_m3_s": 19.644239737548826,
-          "lstm_discharge_m3_s": 18.612123489379883,
-          "persistence_baseline_discharge_m3_s": 20.086575
-        },
-        {
-          "date": "2026-12-14",
-          "predicted_discharge_m3_s": 19.50099690155029,
-          "lstm_discharge_m3_s": 18.134647369384766,
-          "persistence_baseline_discharge_m3_s": 20.086575
-        },
-        {
-          "date": "2026-12-15",
-          "predicted_discharge_m3_s": 19.611387564697264,
-          "lstm_discharge_m3_s": 18.50261688232422,
-          "persistence_baseline_discharge_m3_s": 20.086575
-        },
-        {
-          "date": "2026-12-16",
-          "predicted_discharge_m3_s": 18.8946769972229,
-          "lstm_discharge_m3_s": 16.11358070373535,
-          "persistence_baseline_discharge_m3_s": 20.086575
-        },
-        {
-          "date": "2026-12-17",
-          "predicted_discharge_m3_s": 19.574620081939695,
-          "lstm_discharge_m3_s": 18.38005828857422,
-          "persistence_baseline_discharge_m3_s": 20.086575
-        },
-        {
-          "date": "2026-12-18",
-          "predicted_discharge_m3_s": 19.473642184295652,
-          "lstm_discharge_m3_s": 18.04346466064453,
-          "persistence_baseline_discharge_m3_s": 20.086575
-        }
-      ]
-    },
-    {
-      "station_id": "tamil nadu|musiri|10.93805556|78.44027778",
-      "state": "Tamil Nadu",
-      "station_latitude": 10.93805556,
-      "station_longitude": 78.44027778,
-      "coordinates_available": true,
-      "model_type": "validation_selected_lstm_persistence_blend",
-      "validation_blend_alpha": 0.30000000000000004,
-      "forecast_is_live": false,
-      "history_freshness": "stale_historical_replay",
-      "history_age_days": 4,
-      "forecast_origin_date": "2026-12-11",
-      "history_window_start": "2026-09-13",
-      "history_window_end": "2026-12-11",
-      "valid_history_days": 86,
-      "history_days_required": 90,
-      "last_observed_discharge_m3_s": 9.134291,
-      "predicted_peak_discharge_m3_s": 8.489607642871093,
-      "peak_discharge_percentile_all_available_history": 18.02163205199817,
-      "history_discharge_sample_count": 19693,
-      "forecast": [
-        {
-          "date": "2026-12-12",
-          "predicted_discharge_m3_s": 8.405962775927733,
-          "lstm_discharge_m3_s": 6.7065300941467285,
-          "persistence_baseline_discharge_m3_s": 9.134291
-        },
-        {
-          "date": "2026-12-13",
-          "predicted_discharge_m3_s": 8.481377195101928,
-          "lstm_discharge_m3_s": 6.957911014556885,
-          "persistence_baseline_discharge_m3_s": 9.134291
-        },
-        {
-          "date": "2026-12-14",
-          "predicted_discharge_m3_s": 8.44948990223999,
-          "lstm_discharge_m3_s": 6.851620674133301,
-          "persistence_baseline_discharge_m3_s": 9.134291
-        },
-        {
-          "date": "2026-12-15",
-          "predicted_discharge_m3_s": 8.411121200305175,
-          "lstm_discharge_m3_s": 6.723724842071533,
-          "persistence_baseline_discharge_m3_s": 9.134291
-        },
-        {
-          "date": "2026-12-16",
-          "predicted_discharge_m3_s": 8.183339546900939,
-          "lstm_discharge_m3_s": 5.964452743530273,
-          "persistence_baseline_discharge_m3_s": 9.134291
-        },
-        {
-          "date": "2026-12-17",
-          "predicted_discharge_m3_s": 8.489607642871093,
-          "lstm_discharge_m3_s": 6.985345840454102,
-          "persistence_baseline_discharge_m3_s": 9.134291
-        },
-        {
-          "date": "2026-12-18",
-          "predicted_discharge_m3_s": 8.384665440303039,
-          "lstm_discharge_m3_s": 6.6355390548706055,
-          "persistence_baseline_discharge_m3_s": 9.134291
-        }
-      ]
-    },
-    {
       "station_id": "tamil nadu|thengumarahada|11.57277778|76.91916667",
       "state": "Tamil Nadu",
       "station_latitude": 11.57277778,
@@ -918,7 +983,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 5,
+      "history_age_days": 6,
       "forecast_origin_date": "2026-12-10",
       "history_window_start": "2026-09-12",
       "history_window_end": "2026-12-10",
@@ -983,7 +1048,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 5,
+      "history_age_days": 6,
       "forecast_origin_date": "2026-12-10",
       "history_window_start": "2026-09-12",
       "history_window_end": "2026-12-10",
@@ -1039,67 +1104,67 @@
       ]
     },
     {
-      "station_id": "andhra pradesh|kunturla (machkund)|18.19916667|82.64972222",
-      "state": "Andhra Pradesh",
-      "station_latitude": 18.19916667,
-      "station_longitude": 82.64972222,
+      "station_id": "karnataka|sanoor|13.18083333|74.99444444",
+      "state": "Karnataka",
+      "station_latitude": 13.180833330000002,
+      "station_longitude": 74.99444444,
       "coordinates_available": true,
       "model_type": "validation_selected_lstm_persistence_blend",
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 5,
+      "history_age_days": 6,
       "forecast_origin_date": "2026-12-10",
       "history_window_start": "2026-09-12",
       "history_window_end": "2026-12-10",
-      "valid_history_days": 87,
+      "valid_history_days": 80,
       "history_days_required": 90,
-      "last_observed_discharge_m3_s": 9.151982,
-      "predicted_peak_discharge_m3_s": 9.032935928671264,
-      "peak_discharge_percentile_all_available_history": 62.9978049545312,
-      "history_discharge_sample_count": 3189,
+      "last_observed_discharge_m3_s": 0.9441911,
+      "predicted_peak_discharge_m3_s": 1.1123011780371856,
+      "peak_discharge_percentile_all_available_history": 31.274900398406373,
+      "history_discharge_sample_count": 1506,
       "forecast": [
         {
           "date": "2026-12-11",
-          "predicted_discharge_m3_s": 8.976621460287475,
-          "lstm_discharge_m3_s": 8.5674467086792,
-          "persistence_baseline_discharge_m3_s": 9.151982
+          "predicted_discharge_m3_s": 1.0430587602248382,
+          "lstm_discharge_m3_s": 1.2737499475479126,
+          "persistence_baseline_discharge_m3_s": 0.9441911
         },
         {
           "date": "2026-12-12",
-          "predicted_discharge_m3_s": 9.032935928671264,
-          "lstm_discharge_m3_s": 8.75516128540039,
-          "persistence_baseline_discharge_m3_s": 9.151982
+          "predicted_discharge_m3_s": 1.0914901567092132,
+          "lstm_discharge_m3_s": 1.4351879358291626,
+          "persistence_baseline_discharge_m3_s": 0.9441911
         },
         {
           "date": "2026-12-13",
-          "predicted_discharge_m3_s": 8.933729957907104,
-          "lstm_discharge_m3_s": 8.424474716186523,
-          "persistence_baseline_discharge_m3_s": 9.151982
+          "predicted_discharge_m3_s": 1.1123011780371856,
+          "lstm_discharge_m3_s": 1.5045579671859741,
+          "persistence_baseline_discharge_m3_s": 0.9441911
         },
         {
           "date": "2026-12-14",
-          "predicted_discharge_m3_s": 8.94867665704956,
-          "lstm_discharge_m3_s": 8.474297523498535,
-          "persistence_baseline_discharge_m3_s": 9.151982
+          "predicted_discharge_m3_s": 1.0658186448207092,
+          "lstm_discharge_m3_s": 1.3496161699295044,
+          "persistence_baseline_discharge_m3_s": 0.9441911
         },
         {
           "date": "2026-12-15",
-          "predicted_discharge_m3_s": 8.662261080114746,
-          "lstm_discharge_m3_s": 7.519578456878662,
-          "persistence_baseline_discharge_m3_s": 9.151982
+          "predicted_discharge_m3_s": 1.0910456252684784,
+          "lstm_discharge_m3_s": 1.4337061643600464,
+          "persistence_baseline_discharge_m3_s": 0.9441911
         },
         {
           "date": "2026-12-16",
-          "predicted_discharge_m3_s": 8.99523074564209,
-          "lstm_discharge_m3_s": 8.629477500915527,
-          "persistence_baseline_discharge_m3_s": 9.151982
+          "predicted_discharge_m3_s": 1.1093144488921356,
+          "lstm_discharge_m3_s": 1.4946022033691406,
+          "persistence_baseline_discharge_m3_s": 0.9441911
         },
         {
           "date": "2026-12-17",
-          "predicted_discharge_m3_s": 8.92683679994812,
-          "lstm_discharge_m3_s": 8.401497840881348,
-          "persistence_baseline_discharge_m3_s": 9.151982
+          "predicted_discharge_m3_s": 1.0676240397086334,
+          "lstm_discharge_m3_s": 1.3556342124938965,
+          "persistence_baseline_discharge_m3_s": 0.9441911
         }
       ]
     },
@@ -1113,58 +1178,58 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 5,
+      "history_age_days": 6,
       "forecast_origin_date": "2026-12-10",
       "history_window_start": "2026-09-12",
       "history_window_end": "2026-12-10",
       "valid_history_days": 73,
       "history_days_required": 90,
-      "last_observed_discharge_m3_s": 18.832512,
-      "predicted_peak_discharge_m3_s": 18.384836265600587,
+      "last_observed_discharge_m3_s": 18.833,
+      "predicted_peak_discharge_m3_s": 18.385277524566646,
       "peak_discharge_percentile_all_available_history": 59.05449976441024,
       "history_discharge_sample_count": 12734,
       "forecast": [
         {
           "date": "2026-12-11",
-          "predicted_discharge_m3_s": 18.384836265600587,
-          "lstm_discharge_m3_s": 17.340259552001953,
-          "persistence_baseline_discharge_m3_s": 18.832512
+          "predicted_discharge_m3_s": 18.385277524566646,
+          "lstm_discharge_m3_s": 17.340591430664062,
+          "persistence_baseline_discharge_m3_s": 18.833
         },
         {
           "date": "2026-12-12",
-          "predicted_discharge_m3_s": 18.382028648413087,
-          "lstm_discharge_m3_s": 17.330900192260742,
-          "persistence_baseline_discharge_m3_s": 18.832512
+          "predicted_discharge_m3_s": 18.382467523193355,
+          "lstm_discharge_m3_s": 17.33122444152832,
+          "persistence_baseline_discharge_m3_s": 18.833
         },
         {
           "date": "2026-12-13",
-          "predicted_discharge_m3_s": 18.230499336279298,
-          "lstm_discharge_m3_s": 16.825801849365234,
-          "persistence_baseline_discharge_m3_s": 18.832512
+          "predicted_discharge_m3_s": 18.230933919525143,
+          "lstm_discharge_m3_s": 16.826112747192383,
+          "persistence_baseline_discharge_m3_s": 18.833
         },
         {
           "date": "2026-12-14",
-          "predicted_discharge_m3_s": 18.34283263400879,
-          "lstm_discharge_m3_s": 17.200246810913086,
-          "persistence_baseline_discharge_m3_s": 18.832512
+          "predicted_discharge_m3_s": 18.34327150878906,
+          "lstm_discharge_m3_s": 17.200571060180664,
+          "persistence_baseline_discharge_m3_s": 18.833
         },
         {
           "date": "2026-12-15",
-          "predicted_discharge_m3_s": 17.699252674139405,
-          "lstm_discharge_m3_s": 15.054980278015137,
-          "persistence_baseline_discharge_m3_s": 18.832512
+          "predicted_discharge_m3_s": 17.69967915115356,
+          "lstm_discharge_m3_s": 15.05526351928711,
+          "persistence_baseline_discharge_m3_s": 18.833
         },
         {
           "date": "2026-12-16",
-          "predicted_discharge_m3_s": 18.3240519256958,
-          "lstm_discharge_m3_s": 17.137643814086914,
-          "persistence_baseline_discharge_m3_s": 18.832512
+          "predicted_discharge_m3_s": 18.32448555526733,
+          "lstm_discharge_m3_s": 17.137950897216797,
+          "persistence_baseline_discharge_m3_s": 18.833
         },
         {
           "date": "2026-12-17",
-          "predicted_discharge_m3_s": 18.190139362371827,
-          "lstm_discharge_m3_s": 16.691268920898438,
-          "persistence_baseline_discharge_m3_s": 18.832512
+          "predicted_discharge_m3_s": 18.190573945617672,
+          "lstm_discharge_m3_s": 16.691579818725586,
+          "persistence_baseline_discharge_m3_s": 18.833
         }
       ]
     },
@@ -1178,7 +1243,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 7,
+      "history_age_days": 8,
       "forecast_origin_date": "2026-12-08",
       "history_window_start": "2026-09-10",
       "history_window_end": "2026-12-08",
@@ -1234,67 +1299,132 @@
       ]
     },
     {
-      "station_id": "karnataka|sanoor|13.18083333|74.99444444",
+      "station_id": "karnataka|santeguli|14.43444444|74.58888889",
       "state": "Karnataka",
-      "station_latitude": 13.180833330000002,
-      "station_longitude": 74.99444444,
+      "station_latitude": 14.43444444,
+      "station_longitude": 74.58888889,
       "coordinates_available": true,
       "model_type": "validation_selected_lstm_persistence_blend",
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 10,
+      "history_age_days": 11,
       "forecast_origin_date": "2026-12-05",
       "history_window_start": "2026-09-07",
       "history_window_end": "2026-12-05",
-      "valid_history_days": 81,
+      "valid_history_days": 77,
       "history_days_required": 90,
-      "last_observed_discharge_m3_s": 1.0312111,
-      "predicted_peak_discharge_m3_s": 1.1914011214022826,
-      "peak_discharge_percentile_all_available_history": 31.691078561917443,
-      "history_discharge_sample_count": 1502,
+      "last_observed_discharge_m3_s": 6.8249183,
+      "predicted_peak_discharge_m3_s": 6.909013626040039,
+      "peak_discharge_percentile_all_available_history": 38.41820639927896,
+      "history_discharge_sample_count": 13314,
       "forecast": [
         {
           "date": "2026-12-06",
-          "predicted_discharge_m3_s": 1.1144905660395812,
-          "lstm_discharge_m3_s": 1.3088092803955078,
-          "persistence_baseline_discharge_m3_s": 1.0312111
+          "predicted_discharge_m3_s": 6.7956556052575685,
+          "lstm_discharge_m3_s": 6.727375507354736,
+          "persistence_baseline_discharge_m3_s": 6.8249183
         },
         {
           "date": "2026-12-07",
-          "predicted_discharge_m3_s": 1.1681907150988768,
-          "lstm_discharge_m3_s": 1.4878097772598267,
-          "persistence_baseline_discharge_m3_s": 1.0312111
+          "predicted_discharge_m3_s": 6.892881271303711,
+          "lstm_discharge_m3_s": 7.051461219787598,
+          "persistence_baseline_discharge_m3_s": 6.8249183
         },
         {
           "date": "2026-12-08",
-          "predicted_discharge_m3_s": 1.1834594581370543,
-          "lstm_discharge_m3_s": 1.538705587387085,
-          "persistence_baseline_discharge_m3_s": 1.0312111
+          "predicted_discharge_m3_s": 6.807518121660767,
+          "lstm_discharge_m3_s": 6.7669172286987305,
+          "persistence_baseline_discharge_m3_s": 6.8249183
         },
         {
           "date": "2026-12-09",
-          "predicted_discharge_m3_s": 1.144599941754837,
-          "lstm_discharge_m3_s": 1.409173846244812,
-          "persistence_baseline_discharge_m3_s": 1.0312111
+          "predicted_discharge_m3_s": 6.829044935167847,
+          "lstm_discharge_m3_s": 6.8386735916137695,
+          "persistence_baseline_discharge_m3_s": 6.8249183
         },
         {
           "date": "2026-12-10",
-          "predicted_discharge_m3_s": 1.1707929346804808,
-          "lstm_discharge_m3_s": 1.4964838027954102,
-          "persistence_baseline_discharge_m3_s": 1.0312111
+          "predicted_discharge_m3_s": 6.624644038141785,
+          "lstm_discharge_m3_s": 6.157337188720703,
+          "persistence_baseline_discharge_m3_s": 6.8249183
         },
         {
           "date": "2026-12-11",
-          "predicted_discharge_m3_s": 1.1914011214022826,
-          "lstm_discharge_m3_s": 1.5651777982711792,
-          "persistence_baseline_discharge_m3_s": 1.0312111
+          "predicted_discharge_m3_s": 6.909013626040039,
+          "lstm_discharge_m3_s": 7.105235576629639,
+          "persistence_baseline_discharge_m3_s": 6.8249183
         },
         {
           "date": "2026-12-12",
-          "predicted_discharge_m3_s": 1.1476977739577483,
-          "lstm_discharge_m3_s": 1.4194999933242798,
-          "persistence_baseline_discharge_m3_s": 1.0312111
+          "predicted_discharge_m3_s": 6.783929225863037,
+          "lstm_discharge_m3_s": 6.688287734985352,
+          "persistence_baseline_discharge_m3_s": 6.8249183
+        }
+      ]
+    },
+    {
+      "station_id": "andhra pradesh|keesara|16.71472222|80.32027778",
+      "state": "Andhra Pradesh",
+      "station_latitude": 16.71472222,
+      "station_longitude": 80.32027778,
+      "coordinates_available": true,
+      "model_type": "validation_selected_lstm_persistence_blend",
+      "validation_blend_alpha": 0.30000000000000004,
+      "forecast_is_live": false,
+      "history_freshness": "stale_historical_replay",
+      "history_age_days": 13,
+      "forecast_origin_date": "2026-12-03",
+      "history_window_start": "2026-09-05",
+      "history_window_end": "2026-12-03",
+      "valid_history_days": 90,
+      "history_days_required": 90,
+      "last_observed_discharge_m3_s": 7.851586,
+      "predicted_peak_discharge_m3_s": 7.975238083911132,
+      "peak_discharge_percentile_all_available_history": 47.8331381205514,
+      "history_discharge_sample_count": 22198,
+      "forecast": [
+        {
+          "date": "2026-12-04",
+          "predicted_discharge_m3_s": 7.876547812533569,
+          "lstm_discharge_m3_s": 7.9347920417785645,
+          "persistence_baseline_discharge_m3_s": 7.851586
+        },
+        {
+          "date": "2026-12-05",
+          "predicted_discharge_m3_s": 7.975238083911132,
+          "lstm_discharge_m3_s": 8.26375961303711,
+          "persistence_baseline_discharge_m3_s": 7.851586
+        },
+        {
+          "date": "2026-12-06",
+          "predicted_discharge_m3_s": 7.867479561877441,
+          "lstm_discharge_m3_s": 7.904563903808594,
+          "persistence_baseline_discharge_m3_s": 7.851586
+        },
+        {
+          "date": "2026-12-07",
+          "predicted_discharge_m3_s": 7.888910769534301,
+          "lstm_discharge_m3_s": 7.976001739501953,
+          "persistence_baseline_discharge_m3_s": 7.851586
+        },
+        {
+          "date": "2026-12-08",
+          "predicted_discharge_m3_s": 7.651554822039794,
+          "lstm_discharge_m3_s": 7.184814929962158,
+          "persistence_baseline_discharge_m3_s": 7.851586
+        },
+        {
+          "date": "2026-12-09",
+          "predicted_discharge_m3_s": 7.961562155795288,
+          "lstm_discharge_m3_s": 8.218173027038574,
+          "persistence_baseline_discharge_m3_s": 7.851586
+        },
+        {
+          "date": "2026-12-10",
+          "predicted_discharge_m3_s": 7.865904330325317,
+          "lstm_discharge_m3_s": 7.899313449859619,
+          "persistence_baseline_discharge_m3_s": 7.851586
         }
       ]
     },
@@ -1308,7 +1438,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -1373,7 +1503,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -1438,7 +1568,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -1503,7 +1633,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -1568,7 +1698,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -1633,7 +1763,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -1689,71 +1819,6 @@
       ]
     },
     {
-      "station_id": "andhra pradesh|keesara|16.71472222|80.32027778",
-      "state": "Andhra Pradesh",
-      "station_latitude": 16.71472222,
-      "station_longitude": 80.32027778,
-      "coordinates_available": true,
-      "model_type": "validation_selected_lstm_persistence_blend",
-      "validation_blend_alpha": 0.30000000000000004,
-      "forecast_is_live": false,
-      "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
-      "forecast_origin_date": "2026-11-30",
-      "history_window_start": "2026-09-02",
-      "history_window_end": "2026-11-30",
-      "valid_history_days": 90,
-      "history_days_required": 90,
-      "last_observed_discharge_m3_s": 9.19,
-      "predicted_peak_discharge_m3_s": 9.053804071426391,
-      "peak_discharge_percentile_all_available_history": 50.27258391529624,
-      "history_discharge_sample_count": 22195,
-      "forecast": [
-        {
-          "date": "2026-12-01",
-          "predicted_discharge_m3_s": 8.94596305656433,
-          "lstm_discharge_m3_s": 8.376543045043945,
-          "persistence_baseline_discharge_m3_s": 9.19
-        },
-        {
-          "date": "2026-12-02",
-          "predicted_discharge_m3_s": 9.053804071426391,
-          "lstm_discharge_m3_s": 8.736013412475586,
-          "persistence_baseline_discharge_m3_s": 9.19
-        },
-        {
-          "date": "2026-12-03",
-          "predicted_discharge_m3_s": 8.949978979110718,
-          "lstm_discharge_m3_s": 8.38992977142334,
-          "persistence_baseline_discharge_m3_s": 9.19
-        },
-        {
-          "date": "2026-12-04",
-          "predicted_discharge_m3_s": 8.97746005821228,
-          "lstm_discharge_m3_s": 8.48153305053711,
-          "persistence_baseline_discharge_m3_s": 9.19
-        },
-        {
-          "date": "2026-12-05",
-          "predicted_discharge_m3_s": 8.723878057479858,
-          "lstm_discharge_m3_s": 7.636260032653809,
-          "persistence_baseline_discharge_m3_s": 9.19
-        },
-        {
-          "date": "2026-12-06",
-          "predicted_discharge_m3_s": 9.048958452224731,
-          "lstm_discharge_m3_s": 8.719861030578613,
-          "persistence_baseline_discharge_m3_s": 9.19
-        },
-        {
-          "date": "2026-12-07",
-          "predicted_discharge_m3_s": 8.945300491333008,
-          "lstm_discharge_m3_s": 8.374334335327148,
-          "persistence_baseline_discharge_m3_s": 9.19
-        }
-      ]
-    },
-    {
       "station_id": "andhra pradesh|alladupalli|14.71722222|78.66861111",
       "state": "Andhra Pradesh",
       "station_latitude": 14.71722222,
@@ -1763,7 +1828,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -1828,7 +1893,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -1893,7 +1958,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -1949,71 +2014,6 @@
       ]
     },
     {
-      "station_id": "karnataka|santeguli|14.43444444|74.58888889",
-      "state": "Karnataka",
-      "station_latitude": 14.43444444,
-      "station_longitude": 74.58888889,
-      "coordinates_available": true,
-      "model_type": "validation_selected_lstm_persistence_blend",
-      "validation_blend_alpha": 0.30000000000000004,
-      "forecast_is_live": false,
-      "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
-      "forecast_origin_date": "2026-11-30",
-      "history_window_start": "2026-09-02",
-      "history_window_end": "2026-11-30",
-      "valid_history_days": 76,
-      "history_days_required": 90,
-      "last_observed_discharge_m3_s": 7.8177047,
-      "predicted_peak_discharge_m3_s": 7.813930288748779,
-      "peak_discharge_percentile_all_available_history": 40.6116161995642,
-      "history_discharge_sample_count": 13309,
-      "forecast": [
-        {
-          "date": "2026-12-01",
-          "predicted_discharge_m3_s": 7.58182908673767,
-          "lstm_discharge_m3_s": 7.031452655792236,
-          "persistence_baseline_discharge_m3_s": 7.8177047
-        },
-        {
-          "date": "2026-12-02",
-          "predicted_discharge_m3_s": 7.726981655554809,
-          "lstm_discharge_m3_s": 7.515294075012207,
-          "persistence_baseline_discharge_m3_s": 7.8177047
-        },
-        {
-          "date": "2026-12-03",
-          "predicted_discharge_m3_s": 7.813930288748779,
-          "lstm_discharge_m3_s": 7.805123329162598,
-          "persistence_baseline_discharge_m3_s": 7.8177047
-        },
-        {
-          "date": "2026-12-04",
-          "predicted_discharge_m3_s": 7.670048014121093,
-          "lstm_discharge_m3_s": 7.325515270233154,
-          "persistence_baseline_discharge_m3_s": 7.8177047
-        },
-        {
-          "date": "2026-12-05",
-          "predicted_discharge_m3_s": 7.545912996726074,
-          "lstm_discharge_m3_s": 6.911732196807861,
-          "persistence_baseline_discharge_m3_s": 7.8177047
-        },
-        {
-          "date": "2026-12-06",
-          "predicted_discharge_m3_s": 7.762790218787231,
-          "lstm_discharge_m3_s": 7.634655952453613,
-          "persistence_baseline_discharge_m3_s": 7.8177047
-        },
-        {
-          "date": "2026-12-07",
-          "predicted_discharge_m3_s": 7.740839258627929,
-          "lstm_discharge_m3_s": 7.56148624420166,
-          "persistence_baseline_discharge_m3_s": 7.8177047
-        }
-      ]
-    },
-    {
       "station_id": "kerala|arkkannur|8.87250000|76.84666667",
       "state": "Kerala",
       "station_latitude": 8.8725,
@@ -2023,7 +2023,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -2088,7 +2088,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -2153,7 +2153,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -2218,7 +2218,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -2283,7 +2283,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 15,
+      "history_age_days": 16,
       "forecast_origin_date": "2026-11-30",
       "history_window_start": "2026-09-02",
       "history_window_end": "2026-11-30",
@@ -2348,7 +2348,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 17,
+      "history_age_days": 18,
       "forecast_origin_date": "2026-11-28",
       "history_window_start": "2026-08-31",
       "history_window_end": "2026-11-28",
@@ -2413,7 +2413,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 17,
+      "history_age_days": 18,
       "forecast_origin_date": "2026-11-28",
       "history_window_start": "2026-08-31",
       "history_window_end": "2026-11-28",
@@ -2478,7 +2478,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 18,
+      "history_age_days": 19,
       "forecast_origin_date": "2026-11-27",
       "history_window_start": "2026-08-30",
       "history_window_end": "2026-11-27",
@@ -2543,7 +2543,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 18,
+      "history_age_days": 19,
       "forecast_origin_date": "2026-11-27",
       "history_window_start": "2026-08-30",
       "history_window_end": "2026-11-27",
@@ -2608,7 +2608,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 18,
+      "history_age_days": 19,
       "forecast_origin_date": "2026-11-27",
       "history_window_start": "2026-08-30",
       "history_window_end": "2026-11-27",
@@ -2673,7 +2673,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 19,
+      "history_age_days": 20,
       "forecast_origin_date": "2026-11-26",
       "history_window_start": "2026-08-29",
       "history_window_end": "2026-11-26",
@@ -2738,7 +2738,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 19,
+      "history_age_days": 20,
       "forecast_origin_date": "2026-11-26",
       "history_window_start": "2026-08-29",
       "history_window_end": "2026-11-26",
@@ -2803,7 +2803,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 21,
+      "history_age_days": 22,
       "forecast_origin_date": "2026-11-24",
       "history_window_start": "2026-08-27",
       "history_window_end": "2026-11-24",
@@ -2859,6 +2859,71 @@
       ]
     },
     {
+      "station_id": "kerala|kuttyadi|11.65083333|75.75833333",
+      "state": "Kerala",
+      "station_latitude": 11.650833330000001,
+      "station_longitude": 75.75833333,
+      "coordinates_available": true,
+      "model_type": "validation_selected_lstm_persistence_blend",
+      "validation_blend_alpha": 0.30000000000000004,
+      "forecast_is_live": false,
+      "history_freshness": "stale_historical_replay",
+      "history_age_days": 23,
+      "forecast_origin_date": "2026-11-23",
+      "history_window_start": "2026-08-26",
+      "history_window_end": "2026-11-23",
+      "valid_history_days": 72,
+      "history_days_required": 90,
+      "last_observed_discharge_m3_s": 3.7583249,
+      "predicted_peak_discharge_m3_s": 4.159486416091614,
+      "peak_discharge_percentile_all_available_history": 33.446880987864596,
+      "history_discharge_sample_count": 9394,
+      "forecast": [
+        {
+          "date": "2026-11-24",
+          "predicted_discharge_m3_s": 3.952190402259521,
+          "lstm_discharge_m3_s": 4.404542922973633,
+          "persistence_baseline_discharge_m3_s": 3.7583249
+        },
+        {
+          "date": "2026-11-25",
+          "predicted_discharge_m3_s": 4.098760965575867,
+          "lstm_discharge_m3_s": 4.893111705780029,
+          "persistence_baseline_discharge_m3_s": 3.7583249
+        },
+        {
+          "date": "2026-11-26",
+          "predicted_discharge_m3_s": 4.159486416091614,
+          "lstm_discharge_m3_s": 5.095529556274414,
+          "persistence_baseline_discharge_m3_s": 3.7583249
+        },
+        {
+          "date": "2026-11-27",
+          "predicted_discharge_m3_s": 4.033453825225525,
+          "lstm_discharge_m3_s": 4.675421237945557,
+          "persistence_baseline_discharge_m3_s": 3.7583249
+        },
+        {
+          "date": "2026-11-28",
+          "predicted_discharge_m3_s": 4.0108367235562135,
+          "lstm_discharge_m3_s": 4.600030899047852,
+          "persistence_baseline_discharge_m3_s": 3.7583249
+        },
+        {
+          "date": "2026-11-29",
+          "predicted_discharge_m3_s": 4.143893125762634,
+          "lstm_discharge_m3_s": 5.043551921844482,
+          "persistence_baseline_discharge_m3_s": 3.7583249
+        },
+        {
+          "date": "2026-11-30",
+          "predicted_discharge_m3_s": 4.126035097350769,
+          "lstm_discharge_m3_s": 4.984025478363037,
+          "persistence_baseline_discharge_m3_s": 3.7583249
+        }
+      ]
+    },
+    {
       "station_id": "kerala|vandiperiyar|9.57333333|77.09055556",
       "state": "Kerala",
       "station_latitude": 9.57333333,
@@ -2868,7 +2933,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 25,
+      "history_age_days": 26,
       "forecast_origin_date": "2026-11-20",
       "history_window_start": "2026-08-23",
       "history_window_end": "2026-11-20",
@@ -2933,7 +2998,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 26,
+      "history_age_days": 27,
       "forecast_origin_date": "2026-11-19",
       "history_window_start": "2026-08-22",
       "history_window_end": "2026-11-19",
@@ -2998,7 +3063,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 28,
+      "history_age_days": 29,
       "forecast_origin_date": "2026-11-17",
       "history_window_start": "2026-08-20",
       "history_window_end": "2026-11-17",
@@ -3063,7 +3128,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 29,
+      "history_age_days": 30,
       "forecast_origin_date": "2026-11-16",
       "history_window_start": "2026-08-19",
       "history_window_end": "2026-11-16",
@@ -3119,6 +3184,71 @@
       ]
     },
     {
+      "station_id": "kerala|adkasthala|12.67500000|75.11500000",
+      "state": "Kerala",
+      "station_latitude": 12.675,
+      "station_longitude": 75.115,
+      "coordinates_available": true,
+      "model_type": "validation_selected_lstm_persistence_blend",
+      "validation_blend_alpha": 0.30000000000000004,
+      "forecast_is_live": false,
+      "history_freshness": "stale_historical_replay",
+      "history_age_days": 32,
+      "forecast_origin_date": "2026-11-14",
+      "history_window_start": "2026-08-17",
+      "history_window_end": "2026-11-14",
+      "valid_history_days": 85,
+      "history_days_required": 90,
+      "last_observed_discharge_m3_s": 6.246175,
+      "predicted_peak_discharge_m3_s": 6.576320111999512,
+      "peak_discharge_percentile_all_available_history": 38.27014218009479,
+      "history_discharge_sample_count": 1688,
+      "forecast": [
+        {
+          "date": "2026-11-15",
+          "predicted_discharge_m3_s": 6.332764566192627,
+          "lstm_discharge_m3_s": 6.534806728363037,
+          "persistence_baseline_discharge_m3_s": 6.246175
+        },
+        {
+          "date": "2026-11-16",
+          "predicted_discharge_m3_s": 6.496171891937256,
+          "lstm_discharge_m3_s": 7.079497814178467,
+          "persistence_baseline_discharge_m3_s": 6.246175
+        },
+        {
+          "date": "2026-11-17",
+          "predicted_discharge_m3_s": 6.415121257553101,
+          "lstm_discharge_m3_s": 6.809329032897949,
+          "persistence_baseline_discharge_m3_s": 6.246175
+        },
+        {
+          "date": "2026-11-18",
+          "predicted_discharge_m3_s": 6.468670308837891,
+          "lstm_discharge_m3_s": 6.987825393676758,
+          "persistence_baseline_discharge_m3_s": 6.246175
+        },
+        {
+          "date": "2026-11-19",
+          "predicted_discharge_m3_s": 6.32982879901886,
+          "lstm_discharge_m3_s": 6.525020599365234,
+          "persistence_baseline_discharge_m3_s": 6.246175
+        },
+        {
+          "date": "2026-11-20",
+          "predicted_discharge_m3_s": 6.576320111999512,
+          "lstm_discharge_m3_s": 7.346658229827881,
+          "persistence_baseline_discharge_m3_s": 6.246175
+        },
+        {
+          "date": "2026-11-21",
+          "predicted_discharge_m3_s": 6.408610284576416,
+          "lstm_discharge_m3_s": 6.787625789642334,
+          "persistence_baseline_discharge_m3_s": 6.246175
+        }
+      ]
+    },
+    {
       "station_id": "kerala|pulamanthole|10.89805556|76.19194444",
       "state": "Kerala",
       "station_latitude": 10.89805556,
@@ -3128,7 +3258,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 31,
+      "history_age_days": 32,
       "forecast_origin_date": "2026-11-14",
       "history_window_start": "2026-08-17",
       "history_window_end": "2026-11-14",
@@ -3184,6 +3314,71 @@
       ]
     },
     {
+      "station_id": "andhra pradesh|munugodu|16.55472222|80.20638889",
+      "state": "Andhra Pradesh",
+      "station_latitude": 16.55472222,
+      "station_longitude": 80.20638889,
+      "coordinates_available": true,
+      "model_type": "validation_selected_lstm_persistence_blend",
+      "validation_blend_alpha": 0.30000000000000004,
+      "forecast_is_live": false,
+      "history_freshness": "stale_historical_replay",
+      "history_age_days": 35,
+      "forecast_origin_date": "2026-11-11",
+      "history_window_start": "2026-08-14",
+      "history_window_end": "2026-11-11",
+      "valid_history_days": 86,
+      "history_days_required": 90,
+      "last_observed_discharge_m3_s": 1.6501707,
+      "predicted_peak_discharge_m3_s": 2.1679749005758664,
+      "peak_discharge_percentile_all_available_history": 45.617050532829154,
+      "history_discharge_sample_count": 2909,
+      "forecast": [
+        {
+          "date": "2026-11-12",
+          "predicted_discharge_m3_s": 1.9913267010176086,
+          "lstm_discharge_m3_s": 2.7873573303222656,
+          "persistence_baseline_discharge_m3_s": 1.6501707
+        },
+        {
+          "date": "2026-11-13",
+          "predicted_discharge_m3_s": 2.1307046526396176,
+          "lstm_discharge_m3_s": 3.25195050239563,
+          "persistence_baseline_discharge_m3_s": 1.6501707
+        },
+        {
+          "date": "2026-11-14",
+          "predicted_discharge_m3_s": 2.107475888105621,
+          "lstm_discharge_m3_s": 3.1745212078094482,
+          "persistence_baseline_discharge_m3_s": 1.6501707
+        },
+        {
+          "date": "2026-11-15",
+          "predicted_discharge_m3_s": 2.0713535660231015,
+          "lstm_discharge_m3_s": 3.0541133880615234,
+          "persistence_baseline_discharge_m3_s": 1.6501707
+        },
+        {
+          "date": "2026-11-16",
+          "predicted_discharge_m3_s": 2.111354243131866,
+          "lstm_discharge_m3_s": 3.1874489784240723,
+          "persistence_baseline_discharge_m3_s": 1.6501707
+        },
+        {
+          "date": "2026-11-17",
+          "predicted_discharge_m3_s": 2.1679749005758664,
+          "lstm_discharge_m3_s": 3.3761844635009766,
+          "persistence_baseline_discharge_m3_s": 1.6501707
+        },
+        {
+          "date": "2026-11-18",
+          "predicted_discharge_m3_s": 2.0953778141462704,
+          "lstm_discharge_m3_s": 3.1341943740844727,
+          "persistence_baseline_discharge_m3_s": 1.6501707
+        }
+      ]
+    },
+    {
       "station_id": "andhra pradesh|vijayawada|16.50111111|80.62500000",
       "state": "Andhra Pradesh",
       "station_latitude": 16.50111111,
@@ -3193,7 +3388,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 35,
+      "history_age_days": 36,
       "forecast_origin_date": "2026-11-10",
       "history_window_start": "2026-08-13",
       "history_window_end": "2026-11-10",
@@ -3249,136 +3444,6 @@
       ]
     },
     {
-      "station_id": "andhra pradesh|munugodu|16.55472222|80.20638889",
-      "state": "Andhra Pradesh",
-      "station_latitude": 16.55472222,
-      "station_longitude": 80.20638889,
-      "coordinates_available": true,
-      "model_type": "validation_selected_lstm_persistence_blend",
-      "validation_blend_alpha": 0.30000000000000004,
-      "forecast_is_live": false,
-      "history_freshness": "stale_historical_replay",
-      "history_age_days": 35,
-      "forecast_origin_date": "2026-11-10",
-      "history_window_start": "2026-08-13",
-      "history_window_end": "2026-11-10",
-      "valid_history_days": 86,
-      "history_days_required": 90,
-      "last_observed_discharge_m3_s": 2.390295,
-      "predicted_peak_discharge_m3_s": 2.9643456258239747,
-      "peak_discharge_percentile_all_available_history": 50.44704264099037,
-      "history_discharge_sample_count": 2908,
-      "forecast": [
-        {
-          "date": "2026-11-11",
-          "predicted_discharge_m3_s": 2.751119784301758,
-          "lstm_discharge_m3_s": 3.5930442810058594,
-          "persistence_baseline_discharge_m3_s": 2.390295
-        },
-        {
-          "date": "2026-11-12",
-          "predicted_discharge_m3_s": 2.9215623654785157,
-          "lstm_discharge_m3_s": 4.161186218261719,
-          "persistence_baseline_discharge_m3_s": 2.390295
-        },
-        {
-          "date": "2026-11-13",
-          "predicted_discharge_m3_s": 2.9084377803268433,
-          "lstm_discharge_m3_s": 4.117437362670898,
-          "persistence_baseline_discharge_m3_s": 2.390295
-        },
-        {
-          "date": "2026-11-14",
-          "predicted_discharge_m3_s": 2.8531996526184082,
-          "lstm_discharge_m3_s": 3.9333102703094482,
-          "persistence_baseline_discharge_m3_s": 2.390295
-        },
-        {
-          "date": "2026-11-15",
-          "predicted_discharge_m3_s": 2.8858353414001465,
-          "lstm_discharge_m3_s": 4.042096138000488,
-          "persistence_baseline_discharge_m3_s": 2.390295
-        },
-        {
-          "date": "2026-11-16",
-          "predicted_discharge_m3_s": 2.9643456258239747,
-          "lstm_discharge_m3_s": 4.303796768188477,
-          "persistence_baseline_discharge_m3_s": 2.390295
-        },
-        {
-          "date": "2026-11-17",
-          "predicted_discharge_m3_s": 2.8859638490142823,
-          "lstm_discharge_m3_s": 4.042524337768555,
-          "persistence_baseline_discharge_m3_s": 2.390295
-        }
-      ]
-    },
-    {
-      "station_id": "kerala|adkasthala|12.67500000|75.11500000",
-      "state": "Kerala",
-      "station_latitude": 12.675,
-      "station_longitude": 75.115,
-      "coordinates_available": true,
-      "model_type": "validation_selected_lstm_persistence_blend",
-      "validation_blend_alpha": 0.30000000000000004,
-      "forecast_is_live": false,
-      "history_freshness": "stale_historical_replay",
-      "history_age_days": 36,
-      "forecast_origin_date": "2026-11-09",
-      "history_window_start": "2026-08-12",
-      "history_window_end": "2026-11-09",
-      "valid_history_days": 85,
-      "history_days_required": 90,
-      "last_observed_discharge_m3_s": 7.7833576,
-      "predicted_peak_discharge_m3_s": 8.278135190147704,
-      "peak_discharge_percentile_all_available_history": 41.948900772430186,
-      "history_discharge_sample_count": 1683,
-      "forecast": [
-        {
-          "date": "2026-11-10",
-          "predicted_discharge_m3_s": 7.944719920296021,
-          "lstm_discharge_m3_s": 8.321231842041016,
-          "persistence_baseline_discharge_m3_s": 7.7833576
-        },
-        {
-          "date": "2026-11-11",
-          "predicted_discharge_m3_s": 8.16030682100708,
-          "lstm_discharge_m3_s": 9.039855003356934,
-          "persistence_baseline_discharge_m3_s": 7.7833576
-        },
-        {
-          "date": "2026-11-12",
-          "predicted_discharge_m3_s": 8.23991001619751,
-          "lstm_discharge_m3_s": 9.305198669433594,
-          "persistence_baseline_discharge_m3_s": 7.7833576
-        },
-        {
-          "date": "2026-11-13",
-          "predicted_discharge_m3_s": 8.167736182350463,
-          "lstm_discharge_m3_s": 9.064619064331055,
-          "persistence_baseline_discharge_m3_s": 7.7833576
-        },
-        {
-          "date": "2026-11-14",
-          "predicted_discharge_m3_s": 8.072307000297851,
-          "lstm_discharge_m3_s": 8.746521949768066,
-          "persistence_baseline_discharge_m3_s": 7.7833576
-        },
-        {
-          "date": "2026-11-15",
-          "predicted_discharge_m3_s": 8.278135190147704,
-          "lstm_discharge_m3_s": 9.432616233825684,
-          "persistence_baseline_discharge_m3_s": 7.7833576
-        },
-        {
-          "date": "2026-11-16",
-          "predicted_discharge_m3_s": 8.189140210289306,
-          "lstm_discharge_m3_s": 9.135966300964355,
-          "persistence_baseline_discharge_m3_s": 7.7833576
-        }
-      ]
-    },
-    {
       "station_id": "kerala|nellippalli|9.02777778|76.92472222",
       "state": "Kerala",
       "station_latitude": 9.02777778,
@@ -3388,57 +3453,57 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 45,
+      "history_age_days": 46,
       "forecast_origin_date": "2026-10-31",
       "history_window_start": "2026-08-03",
       "history_window_end": "2026-10-31",
       "valid_history_days": 76,
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 10.02,
-      "predicted_peak_discharge_m3_s": 11.166513980865478,
-      "peak_discharge_percentile_all_available_history": 38.36,
-      "history_discharge_sample_count": 2500,
+      "predicted_peak_discharge_m3_s": 11.166518272399902,
+      "peak_discharge_percentile_all_available_history": 38.3878691141261,
+      "history_discharge_sample_count": 2506,
       "forecast": [
         {
           "date": "2026-11-01",
-          "predicted_discharge_m3_s": 10.71432238960266,
-          "lstm_discharge_m3_s": 12.334407806396484,
+          "predicted_discharge_m3_s": 10.71432525062561,
+          "lstm_discharge_m3_s": 12.334417343139648,
           "persistence_baseline_discharge_m3_s": 10.02
         },
         {
           "date": "2026-11-02",
-          "predicted_discharge_m3_s": 10.927842916488647,
-          "lstm_discharge_m3_s": 13.046142578125,
+          "predicted_discharge_m3_s": 10.92784482383728,
+          "lstm_discharge_m3_s": 13.046149253845215,
           "persistence_baseline_discharge_m3_s": 10.02
         },
         {
           "date": "2026-11-03",
-          "predicted_discharge_m3_s": 10.814405740737914,
-          "lstm_discharge_m3_s": 12.668018341064453,
+          "predicted_discharge_m3_s": 10.814409317016601,
+          "lstm_discharge_m3_s": 12.668030738830566,
           "persistence_baseline_discharge_m3_s": 10.02
         },
         {
           "date": "2026-11-04",
-          "predicted_discharge_m3_s": 11.011667789459228,
-          "lstm_discharge_m3_s": 13.32555866241455,
+          "predicted_discharge_m3_s": 11.011672796249389,
+          "lstm_discharge_m3_s": 13.325575828552246,
           "persistence_baseline_discharge_m3_s": 10.02
         },
         {
           "date": "2026-11-05",
-          "predicted_discharge_m3_s": 10.73305779838562,
-          "lstm_discharge_m3_s": 12.396859169006348,
+          "predicted_discharge_m3_s": 10.733061613082885,
+          "lstm_discharge_m3_s": 12.396871566772461,
           "persistence_baseline_discharge_m3_s": 10.02
         },
         {
           "date": "2026-11-06",
-          "predicted_discharge_m3_s": 11.166513980865478,
-          "lstm_discharge_m3_s": 13.84171199798584,
+          "predicted_discharge_m3_s": 11.166518272399902,
+          "lstm_discharge_m3_s": 13.841726303100586,
           "persistence_baseline_discharge_m3_s": 10.02
         },
         {
           "date": "2026-11-07",
-          "predicted_discharge_m3_s": 10.818450035095214,
-          "lstm_discharge_m3_s": 12.681499481201172,
+          "predicted_discharge_m3_s": 10.818452896118163,
+          "lstm_discharge_m3_s": 12.681509017944336,
           "persistence_baseline_discharge_m3_s": 10.02
         }
       ]
@@ -3453,7 +3518,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 45,
+      "history_age_days": 46,
       "forecast_origin_date": "2026-10-31",
       "history_window_start": "2026-08-03",
       "history_window_end": "2026-10-31",
@@ -3461,8 +3526,8 @@
       "history_days_required": 90,
       "last_observed_discharge_m3_s": 16.358,
       "predicted_peak_discharge_m3_s": 17.01287970123291,
-      "peak_discharge_percentile_all_available_history": 84.42565186751233,
-      "history_discharge_sample_count": 2838,
+      "peak_discharge_percentile_all_available_history": 84.4311377245509,
+      "history_discharge_sample_count": 2839,
       "forecast": [
         {
           "date": "2026-11-01",
@@ -3518,7 +3583,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 45,
+      "history_age_days": 46,
       "forecast_origin_date": "2026-10-31",
       "history_window_start": "2026-08-03",
       "history_window_end": "2026-10-31",
@@ -3583,7 +3648,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 45,
+      "history_age_days": 46,
       "forecast_origin_date": "2026-10-31",
       "history_window_start": "2026-08-03",
       "history_window_end": "2026-10-31",
@@ -3648,7 +3713,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 45,
+      "history_age_days": 46,
       "forecast_origin_date": "2026-10-31",
       "history_window_start": "2026-08-03",
       "history_window_end": "2026-10-31",
@@ -3713,7 +3778,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 60,
+      "history_age_days": 61,
       "forecast_origin_date": "2026-10-16",
       "history_window_start": "2026-07-19",
       "history_window_end": "2026-10-16",
@@ -3778,7 +3843,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 73,
+      "history_age_days": 74,
       "forecast_origin_date": "2026-10-03",
       "history_window_start": "2026-07-06",
       "history_window_end": "2026-10-03",
@@ -3843,7 +3908,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 76,
+      "history_age_days": 77,
       "forecast_origin_date": "2026-09-30",
       "history_window_start": "2026-07-03",
       "history_window_end": "2026-09-30",
@@ -3908,7 +3973,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 76,
+      "history_age_days": 77,
       "forecast_origin_date": "2026-09-30",
       "history_window_start": "2026-07-03",
       "history_window_end": "2026-09-30",
@@ -3973,58 +4038,58 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 84,
-      "forecast_origin_date": "2026-09-22",
-      "history_window_start": "2026-06-25",
-      "history_window_end": "2026-09-22",
-      "valid_history_days": 73,
+      "history_age_days": 77,
+      "forecast_origin_date": "2026-09-30",
+      "history_window_start": "2026-07-03",
+      "history_window_end": "2026-09-30",
+      "valid_history_days": 74,
       "history_days_required": 90,
-      "last_observed_discharge_m3_s": 60.865,
-      "predicted_peak_discharge_m3_s": 69.24877239990235,
-      "peak_discharge_percentile_all_available_history": 50.86668614275976,
-      "history_discharge_sample_count": 20538,
+      "last_observed_discharge_m3_s": 133.001,
+      "predicted_peak_discharge_m3_s": 134.22143898315431,
+      "peak_discharge_percentile_all_available_history": 63.98637137989778,
+      "history_discharge_sample_count": 20545,
       "forecast": [
         {
-          "date": "2026-09-23",
-          "predicted_discharge_m3_s": 66.35752560424805,
-          "lstm_discharge_m3_s": 79.17341613769531,
-          "persistence_baseline_discharge_m3_s": 60.865
+          "date": "2026-10-01",
+          "predicted_discharge_m3_s": 132.66492424316408,
+          "lstm_discharge_m3_s": 131.8807373046875,
+          "persistence_baseline_discharge_m3_s": 133.001
         },
         {
-          "date": "2026-09-24",
-          "predicted_discharge_m3_s": 65.56745602416993,
-          "lstm_discharge_m3_s": 76.53984832763672,
-          "persistence_baseline_discharge_m3_s": 60.865
+          "date": "2026-10-02",
+          "predicted_discharge_m3_s": 131.45410881347658,
+          "lstm_discharge_m3_s": 127.84469604492188,
+          "persistence_baseline_discharge_m3_s": 133.001
         },
         {
-          "date": "2026-09-25",
-          "predicted_discharge_m3_s": 66.65702702331544,
-          "lstm_discharge_m3_s": 80.1717529296875,
-          "persistence_baseline_discharge_m3_s": 60.865
+          "date": "2026-10-03",
+          "predicted_discharge_m3_s": 131.19775352783205,
+          "lstm_discharge_m3_s": 126.99017333984375,
+          "persistence_baseline_discharge_m3_s": 133.001
         },
         {
-          "date": "2026-09-26",
-          "predicted_discharge_m3_s": 69.24877239990235,
-          "lstm_discharge_m3_s": 88.81090545654297,
-          "persistence_baseline_discharge_m3_s": 60.865
+          "date": "2026-10-04",
+          "predicted_discharge_m3_s": 134.22143898315431,
+          "lstm_discharge_m3_s": 137.06912231445312,
+          "persistence_baseline_discharge_m3_s": 133.001
         },
         {
-          "date": "2026-09-27",
-          "predicted_discharge_m3_s": 67.25279690551758,
-          "lstm_discharge_m3_s": 82.15765380859375,
-          "persistence_baseline_discharge_m3_s": 60.865
+          "date": "2026-10-05",
+          "predicted_discharge_m3_s": 131.81808433837892,
+          "lstm_discharge_m3_s": 129.0579376220703,
+          "persistence_baseline_discharge_m3_s": 133.001
         },
         {
-          "date": "2026-09-28",
-          "predicted_discharge_m3_s": 67.81177784729005,
-          "lstm_discharge_m3_s": 84.02091979980469,
-          "persistence_baseline_discharge_m3_s": 60.865
+          "date": "2026-10-06",
+          "predicted_discharge_m3_s": 131.2545543701172,
+          "lstm_discharge_m3_s": 127.17951202392578,
+          "persistence_baseline_discharge_m3_s": 133.001
         },
         {
-          "date": "2026-09-29",
-          "predicted_discharge_m3_s": 66.33703877258301,
-          "lstm_discharge_m3_s": 79.1051254272461,
-          "persistence_baseline_discharge_m3_s": 60.865
+          "date": "2026-10-07",
+          "predicted_discharge_m3_s": 129.3731304199219,
+          "lstm_discharge_m3_s": 120.90809631347656,
+          "persistence_baseline_discharge_m3_s": 133.001
         }
       ]
     },
@@ -4038,58 +4103,58 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 98,
-      "forecast_origin_date": "2026-09-08",
-      "history_window_start": "2026-06-11",
-      "history_window_end": "2026-09-08",
+      "history_age_days": 83,
+      "forecast_origin_date": "2026-09-24",
+      "history_window_start": "2026-06-27",
+      "history_window_end": "2026-09-24",
       "valid_history_days": 85,
       "history_days_required": 90,
-      "last_observed_discharge_m3_s": 164.78966,
-      "predicted_peak_discharge_m3_s": 170.26442887011717,
-      "peak_discharge_percentile_all_available_history": 67.4550614947966,
-      "history_discharge_sample_count": 2114,
+      "last_observed_discharge_m3_s": 96.4881,
+      "predicted_peak_discharge_m3_s": 100.36691490356445,
+      "peak_discharge_percentile_all_available_history": 55.947343676539724,
+      "history_discharge_sample_count": 2127,
       "forecast": [
         {
-          "date": "2026-09-09",
-          "predicted_discharge_m3_s": 165.3611047429199,
-          "lstm_discharge_m3_s": 166.69447326660156,
-          "persistence_baseline_discharge_m3_s": 164.78966
+          "date": "2026-09-25",
+          "predicted_discharge_m3_s": 98.0256787890625,
+          "lstm_discharge_m3_s": 101.61335754394531,
+          "persistence_baseline_discharge_m3_s": 96.4881
         },
         {
-          "date": "2026-09-10",
-          "predicted_discharge_m3_s": 162.34224869433592,
-          "lstm_discharge_m3_s": 156.63162231445312,
-          "persistence_baseline_discharge_m3_s": 164.78966
+          "date": "2026-09-26",
+          "predicted_discharge_m3_s": 96.96520630065918,
+          "lstm_discharge_m3_s": 98.07845306396484,
+          "persistence_baseline_discharge_m3_s": 96.4881
         },
         {
-          "date": "2026-09-11",
-          "predicted_discharge_m3_s": 166.31525589648436,
-          "lstm_discharge_m3_s": 169.87496948242188,
-          "persistence_baseline_discharge_m3_s": 164.78966
+          "date": "2026-09-27",
+          "predicted_discharge_m3_s": 97.32774177734375,
+          "lstm_discharge_m3_s": 99.28690338134766,
+          "persistence_baseline_discharge_m3_s": 96.4881
         },
         {
-          "date": "2026-09-12",
-          "predicted_discharge_m3_s": 170.26442887011717,
-          "lstm_discharge_m3_s": 183.03887939453125,
-          "persistence_baseline_discharge_m3_s": 164.78966
+          "date": "2026-09-28",
+          "predicted_discharge_m3_s": 100.36691490356445,
+          "lstm_discharge_m3_s": 109.41748046875,
+          "persistence_baseline_discharge_m3_s": 96.4881
         },
         {
-          "date": "2026-09-13",
-          "predicted_discharge_m3_s": 166.38134171191405,
-          "lstm_discharge_m3_s": 170.0952606201172,
-          "persistence_baseline_discharge_m3_s": 164.78966
+          "date": "2026-09-29",
+          "predicted_discharge_m3_s": 97.90601173583984,
+          "lstm_discharge_m3_s": 101.21446990966797,
+          "persistence_baseline_discharge_m3_s": 96.4881
         },
         {
-          "date": "2026-09-14",
-          "predicted_discharge_m3_s": 166.6235330266113,
-          "lstm_discharge_m3_s": 170.90255737304688,
-          "persistence_baseline_discharge_m3_s": 164.78966
+          "date": "2026-09-30",
+          "predicted_discharge_m3_s": 98.70263687316894,
+          "lstm_discharge_m3_s": 103.86988830566406,
+          "persistence_baseline_discharge_m3_s": 96.4881
         },
         {
-          "date": "2026-09-15",
-          "predicted_discharge_m3_s": 164.5486161870117,
-          "lstm_discharge_m3_s": 163.98617553710938,
-          "persistence_baseline_discharge_m3_s": 164.78966
+          "date": "2026-10-01",
+          "predicted_discharge_m3_s": 96.64764801208496,
+          "lstm_discharge_m3_s": 97.0199203491211,
+          "persistence_baseline_discharge_m3_s": 96.4881
         }
       ]
     },
@@ -4103,7 +4168,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 104,
+      "history_age_days": 105,
       "forecast_origin_date": "2026-09-02",
       "history_window_start": "2026-06-05",
       "history_window_end": "2026-09-02",
@@ -4168,7 +4233,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 106,
+      "history_age_days": 107,
       "forecast_origin_date": "2026-08-31",
       "history_window_start": "2026-06-03",
       "history_window_end": "2026-08-31",
@@ -4233,7 +4298,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 106,
+      "history_age_days": 107,
       "forecast_origin_date": "2026-08-31",
       "history_window_start": "2026-06-03",
       "history_window_end": "2026-08-31",
@@ -4298,7 +4363,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 106,
+      "history_age_days": 107,
       "forecast_origin_date": "2026-08-31",
       "history_window_start": "2026-06-03",
       "history_window_end": "2026-08-31",
@@ -4363,7 +4428,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 106,
+      "history_age_days": 107,
       "forecast_origin_date": "2026-08-31",
       "history_window_start": "2026-06-03",
       "history_window_end": "2026-08-31",
@@ -4428,7 +4493,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 106,
+      "history_age_days": 107,
       "forecast_origin_date": "2026-08-31",
       "history_window_start": "2026-06-03",
       "history_window_end": "2026-08-31",
@@ -4493,7 +4558,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 166,
+      "history_age_days": 167,
       "forecast_origin_date": "2026-07-02",
       "history_window_start": "2026-04-04",
       "history_window_end": "2026-07-02",
@@ -4558,7 +4623,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 192,
+      "history_age_days": 193,
       "forecast_origin_date": "2026-06-06",
       "history_window_start": "2026-03-09",
       "history_window_end": "2026-06-06",
@@ -4623,7 +4688,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 198,
+      "history_age_days": 199,
       "forecast_origin_date": "2026-05-31",
       "history_window_start": "2026-03-03",
       "history_window_end": "2026-05-31",
@@ -4688,7 +4753,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 198,
+      "history_age_days": 199,
       "forecast_origin_date": "2026-05-31",
       "history_window_start": "2026-03-03",
       "history_window_end": "2026-05-31",
@@ -4753,7 +4818,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 254,
+      "history_age_days": 255,
       "forecast_origin_date": "2026-04-05",
       "history_window_start": "2026-01-06",
       "history_window_end": "2026-04-05",
@@ -4818,7 +4883,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 259,
+      "history_age_days": 260,
       "forecast_origin_date": "2026-03-31",
       "history_window_start": "2026-01-01",
       "history_window_end": "2026-03-31",
@@ -4883,7 +4948,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 349,
+      "history_age_days": 350,
       "forecast_origin_date": "2025-12-31",
       "history_window_start": "2025-10-03",
       "history_window_end": "2025-12-31",
@@ -4948,7 +5013,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 349,
+      "history_age_days": 350,
       "forecast_origin_date": "2025-12-31",
       "history_window_start": "2025-10-03",
       "history_window_end": "2025-12-31",
@@ -5013,7 +5078,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 349,
+      "history_age_days": 350,
       "forecast_origin_date": "2025-12-31",
       "history_window_start": "2025-10-03",
       "history_window_end": "2025-12-31",
@@ -5078,7 +5143,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 349,
+      "history_age_days": 350,
       "forecast_origin_date": "2025-12-31",
       "history_window_start": "2025-10-03",
       "history_window_end": "2025-12-31",
@@ -5143,7 +5208,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 349,
+      "history_age_days": 350,
       "forecast_origin_date": "2025-12-31",
       "history_window_start": "2025-10-03",
       "history_window_end": "2025-12-31",
@@ -5208,7 +5273,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 349,
+      "history_age_days": 350,
       "forecast_origin_date": "2025-12-31",
       "history_window_start": "2025-10-03",
       "history_window_end": "2025-12-31",
@@ -5273,7 +5338,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 349,
+      "history_age_days": 350,
       "forecast_origin_date": "2025-12-31",
       "history_window_start": "2025-10-03",
       "history_window_end": "2025-12-31",
@@ -5338,7 +5403,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 349,
+      "history_age_days": 350,
       "forecast_origin_date": "2025-12-31",
       "history_window_start": "2025-10-03",
       "history_window_end": "2025-12-31",
@@ -5403,7 +5468,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 380,
+      "history_age_days": 381,
       "forecast_origin_date": "2025-11-30",
       "history_window_start": "2025-09-02",
       "history_window_end": "2025-11-30",
@@ -5468,7 +5533,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 390,
+      "history_age_days": 391,
       "forecast_origin_date": "2025-11-20",
       "history_window_start": "2025-08-23",
       "history_window_end": "2025-11-20",
@@ -5533,7 +5598,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 391,
+      "history_age_days": 392,
       "forecast_origin_date": "2025-11-19",
       "history_window_start": "2025-08-22",
       "history_window_end": "2025-11-19",
@@ -5598,7 +5663,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 410,
+      "history_age_days": 411,
       "forecast_origin_date": "2025-10-31",
       "history_window_start": "2025-08-03",
       "history_window_end": "2025-10-31",
@@ -5663,7 +5728,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 410,
+      "history_age_days": 411,
       "forecast_origin_date": "2025-10-31",
       "history_window_start": "2025-08-03",
       "history_window_end": "2025-10-31",
@@ -5728,7 +5793,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 533,
+      "history_age_days": 534,
       "forecast_origin_date": "2025-06-30",
       "history_window_start": "2025-04-02",
       "history_window_end": "2025-06-30",
@@ -5793,7 +5858,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 1294,
+      "history_age_days": 1295,
       "forecast_origin_date": "2023-05-31",
       "history_window_start": "2023-03-03",
       "history_window_end": "2023-05-31",
@@ -5858,7 +5923,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 1961,
+      "history_age_days": 1962,
       "forecast_origin_date": "2021-08-02",
       "history_window_start": "2021-05-05",
       "history_window_end": "2021-08-02",
@@ -5923,7 +5988,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 4216,
+      "history_age_days": 4217,
       "forecast_origin_date": "2015-05-31",
       "history_window_start": "2015-03-03",
       "history_window_end": "2015-05-31",
@@ -5988,7 +6053,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 4946,
+      "history_age_days": 4947,
       "forecast_origin_date": "2013-05-31",
       "history_window_start": "2013-03-03",
       "history_window_end": "2013-05-31",
@@ -6053,7 +6118,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 7138,
+      "history_age_days": 7139,
       "forecast_origin_date": "2007-05-31",
       "history_window_start": "2007-03-03",
       "history_window_end": "2007-05-31",
@@ -6118,7 +6183,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 7501,
+      "history_age_days": 7502,
       "forecast_origin_date": "2006-06-02",
       "history_window_start": "2006-03-05",
       "history_window_end": "2006-06-02",
@@ -6183,7 +6248,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 7503,
+      "history_age_days": 7504,
       "forecast_origin_date": "2006-05-31",
       "history_window_start": "2006-03-03",
       "history_window_end": "2006-05-31",
@@ -6248,7 +6313,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 8676,
+      "history_age_days": 8677,
       "forecast_origin_date": "2003-03-15",
       "history_window_start": "2002-12-16",
       "history_window_end": "2003-03-15",
@@ -6313,7 +6378,7 @@
       "validation_blend_alpha": 0.30000000000000004,
       "forecast_is_live": false,
       "history_freshness": "stale_historical_replay",
-      "history_age_days": 9480,
+      "history_age_days": 9481,
       "forecast_origin_date": "2000-12-31",
       "history_window_start": "2000-10-03",
       "history_window_end": "2000-12-31",
@@ -6369,7 +6434,7 @@
       ]
     }
   ],
-  "forecast_station_count": 97,
+  "forecast_station_count": 98,
   "forecast_mode": "all_eligible_stations",
   "raw_neural_network_model_type": "regional multi-station masked-input LSTM with validation-selected blend",
   "validation_blend_selection": {
@@ -6398,8 +6463,8 @@
   },
   "status": "experimental_research_only",
   "operational_status": "not_validated_for_public_warnings",
-  "model_created_at_utc": "2026-12-15T14:02:13.316791+00:00",
-  "created_at_utc": "2026-12-15T14:02:55.850058+00:00",
+  "model_created_at_utc": "2026-12-16T08:40:06.135051+00:00",
+  "created_at_utc": "2026-12-16T08:40:47.278900+00:00",
   "warning": "This is a historical-discharge-only forecast. Source-history age is not proof of a live sensor feed. Station-relative discharge percentiles are not calibrated flood probabilities or official warnings.",
   "limitations": [
     "Uses historical discharge only; no future rainfall/weather forcing.",
@@ -6410,6 +6475,6 @@
   "publication": {
     "published_by": "FloodWatch regional LSTM GitHub Actions workflow",
     "publication_note": "Scheduled station discharge inference; not a calibrated flood-probability forecast or official warning.",
-    "station_forecasts_count": 97
+    "station_forecasts_count": 98
   }
 }
