@@ -1,6 +1,6 @@
 # Water-observation snapshot — automated quality audit
 
-- Snapshot generation timestamp: **2026-12-25T22:59:14.485299+00:00**
+- Snapshot generation timestamp: **2026-12-26T05:59:27.919287+00:00**
 - Records in snapshot: **427**
 - Resource files checked: **37**
 - Report generated from this snapshot by the GitHub Actions pipeline; source records are not modified.
@@ -47,9 +47,9 @@
 |---|---:|---:|---|
 | Andhra Pradesh reservoir storage and level | 20 | 2 | 2026-11-27T08:00:00 |
 | Andhra Pradesh river discharge | 2 | 1 | 2026-11-10T08:00:00 |
-| Andhra Pradesh river telemetry | 41 | 4 | 2026-12-24T23:00:00 |
-| Central Water Commission river discharge | 212 | 5 | 2026-12-24T09:00:00 |
-| Central Water Commission river telemetry | 80 | 5 | 2026-12-24T23:30:00 |
+| Andhra Pradesh river telemetry | 41 | 4 | 2026-12-25T15:00:00 |
+| Central Water Commission river discharge | 212 | 5 | 2026-12-25T08:00:00 |
+| Central Water Commission river telemetry | 80 | 5 | 2026-12-25T08:30:00 |
 | Flood Flow Canal Head Regulator discharge | 1 | 1 | 2026-08-20T14:00:00 |
 | Kaddam head regulator release/discharge | 1 | 1 | 2026-08-20T14:00:00 |
 | Kakatiya Canal Head Regulator discharge | 1 | 1 | 2026-08-20T15:00:00 |
@@ -59,8 +59,8 @@
 | Lower Manair Dam 2 discharge | 1 | 1 | 2026-08-20T14:00:00 |
 | Saraswati Canal Head Regulator discharge | 1 | 1 | 2026-08-20T14:00:00 |
 | Sri Ram Sagar Dam release/discharge | 1 | 1 | 2026-08-20T15:00:00 |
-| Tamil Nadu river telemetry | 4 | 1 | 2026-12-24T23:00:00 |
-| Telangana river telemetry | 26 | 2 | 2026-12-24T23:00:00 |
+| Tamil Nadu river telemetry | 4 | 1 | 2026-12-25T22:00:00 |
+| Telangana river telemetry | 26 | 2 | 2026-12-25T23:00:00 |
 
 ## Collection outcomes
 
