@@ -1,17 +1,18 @@
 # Water-observation snapshot — automated quality audit
 
-- Snapshot generation timestamp: **2027-01-01T07:01:14.757517+00:00**
-- Records in snapshot: **306**
-- Resource files checked: **34**
+- Snapshot generation timestamp: **2027-01-01T19:55:21.564771+00:00**
+- Records in snapshot: **427**
+- Resource files checked: **37**
 - Report generated from this snapshot by the GitHub Actions pipeline; source records are not modified.
 
 ## Measurement types
 
 | Measurement | Records |
 |---|---:|
-| Reservoir/regulator discharge | 7 |
-| Reservoir level | 34 |
-| River discharge | 114 |
+| Reservoir/regulator discharge | 8 |
+| Reservoir level | 45 |
+| Reservoir storage | 9 |
+| River discharge | 214 |
 | River level | 151 |
 
 ## Quality indicators
@@ -22,21 +23,21 @@
 | Missing state | 34 | State coverage cannot be assigned from the record |
 | Labelled outside five core states | 16 | Review geography; do not present as an in-area station by default |
 | Missing district | 34 | District-level filtering may be incomplete |
-| Source timezone unspecified | 306 | Preserve the reported timestamp; do not assume UTC or local time |
+| Source timezone unspecified | 427 | Preserve the reported timestamp; do not assume UTC or local time |
 | Duplicate station/type/timestamp groups | 0 | Review possible overlap; records are retained in this report |
 
 ## Records by state label
 
 | State label | Records |
 |---|---:|
-| Andhra Pradesh | 83 |
+| Andhra Pradesh | 105 |
+| Tamil Nadu | 90 |
 | Karnataka | 75 |
-| Telangana | 63 |
+| Telangana | 64 |
+| Kerala | 43 |
 | Unspecified | 34 |
-| Tamil Nadu | 33 |
 | Maharashtra | 10 |
 | Chhattisgarh | 4 |
-| Kerala | 2 |
 | Dadra & Nagar Haveli | 1 |
 | Madhya Pradesh | 1 |
 
@@ -44,8 +45,10 @@
 
 | Configured source | Records | Resources represented | Latest timestamp string in snapshot |
 |---|---:|---:|---|
+| Andhra Pradesh reservoir storage and level | 20 | 2 | 2026-11-27T08:00:00 |
+| Andhra Pradesh river discharge | 2 | 1 | 2026-11-10T08:00:00 |
 | Andhra Pradesh river telemetry | 41 | 4 | 2026-12-31T23:00:00 |
-| Central Water Commission river discharge | 114 | 3 | 2026-12-31T09:00:00 |
+| Central Water Commission river discharge | 212 | 5 | 2026-12-31T09:00:00 |
 | Central Water Commission river telemetry | 80 | 5 | 2026-12-31T23:30:00 |
 | Flood Flow Canal Head Regulator discharge | 1 | 1 | 2026-08-20T14:00:00 |
 | Kaddam head regulator release/discharge | 1 | 1 | 2026-08-20T14:00:00 |
@@ -55,6 +58,7 @@
 | Lower Manair Canal Head Regulator discharge | 1 | 1 | 2026-08-20T14:00:00 |
 | Lower Manair Dam 2 discharge | 1 | 1 | 2026-08-20T14:00:00 |
 | Saraswati Canal Head Regulator discharge | 1 | 1 | 2026-08-20T14:00:00 |
+| Sri Ram Sagar Dam release/discharge | 1 | 1 | 2026-08-20T15:00:00 |
 | Tamil Nadu river telemetry | 4 | 1 | 2026-12-31T21:00:00 |
 | Telangana river telemetry | 26 | 2 | 2026-12-31T23:00:00 |
 
@@ -69,35 +73,25 @@ These statuses describe what the collector could retrieve during this run; they 
 - **No usable records — Central Water Commission river telemetry / River Water Level CWC Pennar (2026 - 2030) Telemetry Hourly CSV:** scanned 0 rows without a usable timestamped numeric record
 | Andhra Pradesh river telemetry | checked | 4 | 4 | 0 |
 | Telangana river telemetry | checked | 2 | 2 | 0 |
-| Kerala river telemetry | checked | 4 | 3 | 1 |
-
-- **Resource error — Kerala river telemetry / River Water Level Kerala_SW Narmada (2026 - 2030) Telemetry Hourly CSV:** HTTPSConnectionPool(host='nwdp.nwic.gov.in', port=443): Read timed out. (read timeout=90)
+| Kerala river telemetry | checked | 4 | 4 | 0 |
 
 - **No usable records — Kerala river telemetry / River Water Level Kerala_SW - (2026 - 2030) Telemetry Hourly CSV:** scanned 0 rows without a usable timestamped numeric record
 
 - **No usable records — Kerala river telemetry / River Water Level Kerala_SW Tapi (2026 - 2030) Telemetry Hourly CSV:** scanned 0 rows without a usable timestamped numeric record
 
+- **No usable records — Kerala river telemetry / River Water Level Kerala_SW Narmada (2026 - 2030) Telemetry Hourly CSV:** scanned 0 rows without a usable timestamped numeric record
+
 - **No usable records — Kerala river telemetry / River Water Level Kerala_SW West flowing rivers from Tapi to Tadri (2026 - 2030) Telemetry Hourly CSV:** scanned 0 rows without a usable timestamped numeric record
 | Tamil Nadu river telemetry | checked | 1 | 1 | 0 |
-| Andhra Pradesh reservoir storage and level | source_page_error | 0 | 0 | 0 |
-
-- **Source-page error — Andhra Pradesh reservoir storage and level:** HTTPSConnectionPool(host='nwdp.nwic.gov.in', port=443): Read timed out. (read timeout=45)
+| Andhra Pradesh reservoir storage and level | checked | 2 | 2 | 0 |
 | Karnataka reservoir data | checked | 1 | 1 | 0 |
-| Sri Ram Sagar Dam release/discharge | checked | 1 | 0 | 1 |
-
-- **Resource error — Sri Ram Sagar Dam release/discharge / Reservoir Discharge Telangana_SW Telangana (2026 - 2030) Telemetry Hourly CSV:** HTTPSConnectionPool(host='nwdp.nwic.gov.in', port=443): Read timed out. (read timeout=45)
+| Sri Ram Sagar Dam release/discharge | checked | 1 | 1 | 0 |
 | Kaddam head regulator release/discharge | checked | 1 | 1 | 0 |
-| Central Water Commission river discharge | checked | 5 | 3 | 2 |
+| Central Water Commission river discharge | checked | 5 | 5 | 0 |
+| Andhra Pradesh river discharge | checked | 1 | 1 | 0 |
+| Telangana river discharge | checked | 1 | 1 | 0 |
 
-- **Resource error — Central Water Commission river discharge / River Discharge CWC Kerala (2026 - 2030) Manual Daily CSV:** HTTPSConnectionPool(host='nwdp.nwic.gov.in', port=443): Read timed out. (read timeout=90)
-
-- **Resource error — Central Water Commission river discharge / River Discharge CWC Tamil Nadu (2026 - 2030) Manual Daily CSV:** HTTPSConnectionPool(host='nwdp.nwic.gov.in', port=443): Read timed out. (read timeout=90)
-| Andhra Pradesh river discharge | checked | 1 | 0 | 1 |
-
-- **Resource error — Andhra Pradesh river discharge / River Discharge Andhra_Pradesh_SW Andhra Pradesh (2026 - 2030) Manual Daily CSV:** HTTPSConnectionPool(host='nwdp.nwic.gov.in', port=443): Read timed out. (read timeout=90)
-| Telangana river discharge | source_page_error | 0 | 0 | 0 |
-
-- **Source-page error — Telangana river discharge:** HTTPSConnectionPool(host='nwdp.nwic.gov.in', port=443): Read timed out. (read timeout=45)
+- **No usable records — Telangana river discharge / River Discharge Telangana_SW Telangana (2026 - 2030) Manual Daily CSV:** scanned 0 rows without a usable timestamped numeric record
 | Kerala river discharge | checked | 1 | 1 | 0 |
 
 - **No usable records — Kerala river discharge / River Discharge Kerala_SW Kerala (2026 - 2030) Manual Daily CSV:** scanned 0 rows without a usable timestamped numeric record
@@ -115,9 +109,11 @@ These statuses describe what the collector could retrieve during this run; they 
 
 | Measurement type | Source unit label | Records |
 |---|---|---:|
-| Reservoir/regulator discharge | cusec | 7 |
+| Reservoir/regulator discharge | cusec | 8 |
+| Reservoir level | m | 11 |
 | Reservoir level | source-defined | 34 |
-| River discharge | m3/s | 114 |
+| Reservoir storage | source-defined | 9 |
+| River discharge | m3/s | 214 |
 | River level | m | 151 |
 
 Unit labels such as `source-defined` are intentionally not converted or assumed equivalent. Verify them against the original resource metadata before comparing values across stations.
